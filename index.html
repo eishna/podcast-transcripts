@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcast Transcripts</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .episode-list { list-style: none; }
+    .episode-list li {
+      display: grid;
+      grid-template-columns: 5rem 1fr;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+    .ep-date {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      color: var(--muted);
+      padding-top: 0.2rem;
+      white-space: nowrap;
+    }
+    .ep-show {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .ep-title a {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .ep-title a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Podcast Transcripts</p>
+    <h1>All Episodes</h1>
+    <p class="meta">190 transcripts &middot; sorted by most recent</p>
+  </header>
+  <hr class="divider">
+  <ul class="episode-list">
+    <li>
+      <span class="ep-date">9 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000771804161.html">Caitlin Lost the Voice in Her Head</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">8 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Esther Perel Global Media</div>
+        <a href="transcript_1000770797791.html">Are You Abandoning Me or Am I Suffocating You?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">8 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000771626663.html">Finding Purpose: Why you should stop chasing your “dream job” (w/ Emily the Recruiter)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Sarah Grynberg</div>
+        <a href="transcript_1000771204852.html">Sarah&#x27;s Thoughts: You’re Not Unlucky in Love.. You’re Repeating a Pattern</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">3 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000770866932.html">True Fun in a Fake Fun World</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">2 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000770702539.html">What is greatness? with Chuck Klosterman</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">1 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Esther Perel Global Media</div>
+        <a href="transcript_1000769844405.html">Love in the Time of AI with Kashmir Hill</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">1 Jun 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000770506924.html">Finding Purpose: How to find your purpose (w/ Master Fixer Molly Graham)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000769917277.html">When Grief Remakes You</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000769425496.html">The secret to making the right career decisions with Patty Stonesifer | from WorkLife with Molly Graham</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">21 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000768851519.html">How Adam Grant uses data and intuition to make life decisions | from WorkLife with Molly Graham</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">19 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000768485323.html">Maya’s Advice to New Grads</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Arthur Brooks</div>
+        <a href="transcript_1000768384727.html">4 Ways to Get Better at Friendship</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Esther Perel Global Media</div>
+        <a href="transcript_1000767453513.html">To Make Room for My Brother I Learned to Disappear</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000768331535.html">Unsolicited Advice: How Alex Cooper and other creators can build a psychologically safe workplace</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">12 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000767276960.html">Why We Avoid Conversations That Would Make Us Happier</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">11 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Arthur Brooks</div>
+        <a href="transcript_1000767180609.html">Stop Trying to be Perfect</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">11 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Esther Perel Global Media</div>
+        <a href="transcript_1000766471336.html">I Gave Him an Ultimatum. Now What?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">11 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000767128151.html">How to stop checking your email, avoid burnout, and build better stress habits (w/ Master Fixer Kelly McGonigal)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">7 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Lysa TerKeurst</div>
+        <a href="transcript_1000766579279.html">S12 E5 | Does Praying for Our Family Make a Difference?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000764993480.html">Going beyond &#x27;sorry for your loss&#x27; when a friend is grieving</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 May 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000765664918.html">Stressed? Try one of these quick resets</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Apr 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Lysa TerKuerst</div>
+        <a href="transcript_1000764646143.html">S12 E4 | How To Set Healthy Boundaries Without Damaging Relationships</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">23 Apr 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Lysa TerKeurst</div>
+        <a href="transcript_1000763207723.html">S12 E3 | 7 Things That Build and Break Trust in Your Marriage</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Mar 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Gimlet</div>
+        <a href="transcript_1000758166515.html">Big Lives: Emmanuel&#x27;s New Show</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Mar 2026</span>
+      <div class="ep-title">
+        <div class="ep-show">Campside Media / Sony Music Entertainment</div>
+        <a href="transcript_1000757467239.html">Out Now: Crime Scene Weekly — Unforgettable True Crime Stories</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000743105179.html">Get into strength training in 2026</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000743139838.html">Overcoming status anxiety with Alain de Botton and RaQuel Hopkins</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">21 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000742174367.html">What 2025 Taught Us—And Where 2026 Is Taking Us</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000741549806.html">AI is coming for your job. Now what? | Vlad Tenev</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">11 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">SiriusXM &amp; Day Zero Productions</div>
+        <a href="transcript_1000740725579.html">Eliza Filby: Hard Work Is a Lie, This Is What Rich People Never Tell You</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000740285851.html">How to maintain emotional intimacy in long-term relationships</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">2 Dec 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000739201163.html">Curious about investing? Here&#x27;s what to know</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">24 Nov 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000738067664.html">What sex, soap and alcohol taught me about making an impact | Myriam Sidibe</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 Nov 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">SiriusXM &amp; Day Zero Productions</div>
+        <a href="transcript_1000736499508.html">Carter Sherman: Why Gen Z Stopped Having Sex</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">2 Oct 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000729673888.html">Hasan Piker Is Flirting With the Revolution</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000728373333.html">The Grand Strategy Behind Trump’s Crackdown on Academia</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">24 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Relationscapes</div>
+        <a href="transcript_1000728098986.html">Relationscapes: “Testosterone, Y Chromosomes, and Other Manly Excuses,” with Matthew Gutmann</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">23 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000727992217.html">Matthew McConaughey on avoiding cynicism and finding gratitude</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000727318749.html">Ezra Klein Is Worried — but Not About a Radicalized Left</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Condé Nast Traveler</div>
+        <a href="transcript_1000724966789.html">Tracee Ellis Ross Loves Seeing the World Solo</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Sep 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000724956936.html">Does the Future Belong to China?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Aug 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000723539158.html">How you can do more for others with Rutger Bregman</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">12 Aug 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000720940483.html">Tiny pep talks for everyday problems</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Aug 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000720111578.html">Be a houseguest who gets invited back</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Jul 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000717494695.html">How to Keep Love Alive, With Rob Delaney of ‘Dying for Sex’</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Jul 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000716470350.html">Let Mel Robbins Share Her 5 Tips for a Healthy Relationship</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">3 Jul 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Sahaj Kaur Kohli</div>
+        <a href="transcript_1000715566044.html">Let’s Talk About Sex</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Jun 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Higher Ground</div>
+        <a href="transcript_1000714485189.html">Put The Phones Away with Jonathan Haidt</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Jun 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Sahaj Kaur Kohli</div>
+        <a href="transcript_1000713385347.html">Boundaries, Low Contact, or Estrangement: What’s Right for You?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">17 Jun 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000713258351.html">How to Get Out of the Hybrid Work Rut</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">10 Jun 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000711190110.html">Budget friendly things to do this summer</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Jun 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000712043950.html">How to love parts of yourself you may not like (w/ Heather Havrilesky)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000709855289.html">BONUS: Boost Your Resilience At Work</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000708706516.html">Is Trump Losing? A Debate</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000708298931.html">‘We Have to Really Rethink the Purpose of Education’</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000708185508.html">The connecting power of &#x27;magical questions&#x27;</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000706945015.html">Best Of: Margaret Atwood on American Myths and Authoritarianism</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000706945015.html">Best Of: Margaret Atwood on American Myths and Authoritarianism</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">6 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000706486976.html">Proxy with Yowei Shaw</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">2 May 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000705819694.html">Trump vs. the Dollar</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000705530874.html">Masculinity, Disability, and Reframing Leadership</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000705420302.html">A new vision of healthy masculinity | Davonte Green</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000705380374.html">Abundance and the Left</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000705380374.html">Abundance and the Left</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000705207095.html">How you can be more creative by taking a long walk (w/ Craig Mod)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000704875535.html">Ross Douthat on Trump, Mysticism and Psychedelics</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000704875535.html">Ross Douthat on Trump, Mysticism and Psychedelics</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000703718108.html">Hypervigilance: When Everything Feels Like a Threat</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">15 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">To The Best Of Our Knowledge</div>
+        <a href="transcript_1000681226993.html">Deep Time: Reclaim the Night</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">10 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Sarah Grynberg</div>
+        <a href="transcript_1000703064063.html">Sarah&#x27;s Thoughts: The Exhausting Dance Between Surrender and Effort</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">3 Apr 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">SiriusXM &amp; Day Zero Productions</div>
+        <a href="transcript_1000701995191.html">The Problem with Men, with Scott Galloway</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Mar 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000700759128.html">193. Conquer Questions: ADDing Value To Your Answers</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Mar 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Rachel Schwartzmann</div>
+        <a href="transcript_1000699412431.html">Caleb Femi — &quot;Poetry never leaves you.&quot;</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Mar 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The Messy Podcast</div>
+        <a href="transcript_1000695473723.html">S2 EP5 | Creating Unshakeable Friendships | The Let Them Theory by Mel Robbins</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000696389678.html">How to create your own spiritual practices</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000693291843.html">ReThinking: The importance of validation with therapist Caroline Fleck</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">15 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">To The Best Of Our Knowledge</div>
+        <a href="transcript_1000703491766.html">Deep Time: The Art of Time</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">12 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000691363735.html">How to Fall (and Stay) in Love</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">12 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Mac Prichard</div>
+        <a href="transcript_1000691345268.html">How to Automate Your Job Search And Focus on Strategy, with Danny Leonard</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">10 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000690741866.html">How to handle your office crush — and keep it professional (w/ Master Fixer Tia Silas)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Anthony Coleman</div>
+        <a href="transcript_1000690566339.html">Andrew Huberman on God</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Feb 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000688270109.html">What Happened When America Emptied Its Youth Prisons</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000686662436.html">That Time I Bought My Husband’s Girlfriend a Burial Plot</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000686269033.html">Employment Is Changing Forever</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000685949090.html">Dear Life Kit: He kissed me then took it back</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000685983331.html">Honoring the Life of Dr. Barbara Holmes and Birthing Justice with Linda Janet Holmes</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Jonathan Fields / Acast</div>
+        <a href="transcript_1000685584043.html">The Truth About Power, Money &amp; Freedom | Spotlight Convo</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">22 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000684991322.html">Neko Case: ‘If I Didn’t Yell the Truth, What Good Was I?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">Freakonomics Radio + Stitcher</div>
+        <a href="transcript_1000684405761.html">149. Stanford’s President Knows He Can’t Make Everyone Happy</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">15 Jan 2025</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000684066276.html">Hank Azaria’s Advice for Overcoming Codependency</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Dec 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000681646074.html">The Appeal of the Smaller Breasts: From ‘The Daily’</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">11 Dec 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000679994521.html">Dating Apps Suck. A.I. Clones Are Making Them Even Weirder.</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Dec 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Gimlet</div>
+        <a href="transcript_1000679316359.html">Casey Wants to Believe</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000677834409.html">How AI is changing who gets hired – and who doesn’t</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">21 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NerdWallet Personal Finance</div>
+        <a href="transcript_1000677746553.html">Maximizing Employer-Provided Perks: A Guide to Your Benefits</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000677379323.html">Working While Parenting a Teen: Not What I Expected</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000676416787.html">Rethinking Ambition</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NerdWallet Personal Finance</div>
+        <a href="transcript_1000676768873.html">Navigating Life Insurance Choices: Investing, Variable Policies, and Financial Growth</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">7 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NerdWallet Personal Finance</div>
+        <a href="transcript_1000676031031.html">Open Enrollment: Choosing a Healthcare Plan (HMO, PPO, FSA, HSA, HDHP and More)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000675773402.html">167. Hollywood Lessons For Successful Communication</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">1 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000675383690.html">Sally Rooney&#x27;s &quot;Intermezzo&quot;: Our Book Club Conversation</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">1 Nov 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000675285337.html">A special new podcast from Dr. Shoshana Ungerleider</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">31 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">LinkedIn</div>
+        <a href="transcript_1000675172322.html">Get Hired Presents: Job Search Horror Stories</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000674983565.html">Finding Healing After Layoffs</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000674865858.html">166. Why Relying on Talent Alone Will Fail You</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000674509913.html">Two Horror Authors on the Scary Books You Should Be Reading</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Jubilee Media</div>
+        <a href="transcript_1000673736733.html">#14 - One of My Kids is Fake</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Oct 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000673613489.html">The Ezra Klein Show: Salman Rushdie</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000671332845.html">How quadratic funding could finance your dreams | Kevin Owocki</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">DearYoungQueen</div>
+        <a href="transcript_1000671173369.html">Broken But Not Destroyed Feat. Kijafa Vick</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Ian Bremmer and Bilawal Sidhu</div>
+        <a href="transcript_1000671166729.html">Sunday Pick: The UN is speaking up about AI — here&#x27;s what they&#x27;re saying</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000671065327.html">What makes a good life? A neuroscientist and a global financial CEO answer | TED Intersections</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000670902935.html">Can AI preserve your most precious memories? | Pau Aleikum Garcia</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000670808539.html">Break the bad news bubble (Part 1) | Angus Hervey</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">19 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Jonathan Fields / Acast</div>
+        <a href="transcript_1000670008978.html">How to Experience Sacred, Mystical Moments in Everyday Life | Mirabai Starr</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000669919447.html">Disruptive Change and Shifting Mindsets Around GenAI</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000669690677.html">How to approach the daunting question: who am I? (w/ Brian Lowery)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">14 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000669517059.html">What makes us human in the age of AI? A psychologist and a technologist answer | TED Intersections</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Bart Campolo</div>
+        <a href="transcript_1000669453246.html">909: It&#x27;s time to say goodbye, for now</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Sep 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Rick Rubin</div>
+        <a href="transcript_1000668281764.html">Esther Perel</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Aug 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000666639187.html">How to be less cynical (w/ Jamil Zaki)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">26 Aug 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000666017609.html">What DEI gets wrong — and how to do it right | Paolo Gaudiano</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">22 Aug 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000666258419.html">Tested (Ep 1): The Choice</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">7 Aug 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Scott J. Allen</div>
+        <a href="transcript_1000664556261.html">Kate Bennis - Deeply Heard and Seen</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Aug 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Pushkin Industries</div>
+        <a href="transcript_1000663597604.html">Part 1: A Million Little Losses</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Jul 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Gimlet</div>
+        <a href="transcript_1000663766182.html">You Might Also Like: The Confessions of Anthony Raimondi</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Jul 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000662407480.html">151. Get Hired: How the Right Communication Can Advance Your Career</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">15 Jul 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000661572831.html">5 strategies to help you cope with a nagging feeling of dread</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Jul 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000661064083.html">Avoid these 6 sunscreen mistakes</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">2 Jul 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000660913616.html">149. Rethinks: How to Take Risks in Your Communication, Relationships, and Career</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Jun 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Bart Campolo</div>
+        <a href="transcript_1000660573718.html">907: What are the limits of our commitments to others?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 Jun 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000659663966.html">The Restorative Power of Love With Felicia Murrell</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">10 Jun 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000658417151.html">Dialogue 6: The Prayer in Ordinary Life</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">6 Jun 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">On Being Studios</div>
+        <a href="transcript_1000658081068.html">Janine Benyus and Azita Ardakani Walton — On Nature&#x27;s Wisdom for Humanity</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000656574824.html">Summer fun on a budget</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Candace Parker</div>
+        <a href="transcript_1000547923355.html">How to break down barriers and not accept limits | Candace Parker</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">22 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000656387226.html">Is Your Team Keeping You Up at Night?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000656145161.html">The Way of a Pilgrim: Session 5</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000655857750.html">As antisemitism grows, it is easier to condemn than define</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000655474566.html">Have the new weight-loss drugs changed what it means to be body positive?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000655379966.html">Dialogue 4: The Prayer Takes Hold</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">6 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000654639692.html">The Way of a Pilgrim: Session 4</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">3 May 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000654396267.html">Sacred Activism With Alison McCrary</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000654017037.html">5 minute walk &amp; talk: Writer Kelly Corrigan on making movement breaks productive</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">29 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Cassidy Hall, Kevin Johnson, Carl McColman</div>
+        <a href="transcript_1000653988580.html">Marilyn McEntyre: Silence, Words, and Telling the Truth</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">24 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Gimlet</div>
+        <a href="transcript_1000653495067.html">Introducing | Beyond All Repair</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">23 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000652529570.html">Kara Swisher on speaking truth to power</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Bart Campolo</div>
+        <a href="transcript_1000653059309.html">904: Cosmogenesis, with Brian Swimme</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">19 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000653003928.html">Consecrating Chaos With Rev. Otis Moss III</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">17 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000652744122.html">Are You And Your Employer In An Abusive Relationship?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000651798527.html">How to make the most of your twenties with Meg Jay</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">3 Apr 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Morra Aarons-Mele</div>
+        <a href="transcript_1000651297625.html">Think Your Family Background Doesn’t Affect You At Work? Think Again</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">30 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Shinzen Young</div>
+        <a href="transcript_1000650926853.html">Shinzen Young | Surface to Source.</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">27 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee</div>
+        <a href="transcript_1000650571631.html">The Best Of Recommendations</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">25 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Center for Action and Contemplation</div>
+        <a href="transcript_1000650325753.html">The Way of a Pilgrim: Session 1</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">23 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Thich Nhat Hanh</div>
+        <a href="transcript_1000650200119.html">Thich Nhat Hanh | Resting in God</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee</div>
+        <a href="transcript_1000649874587.html">The Best Of After Hours - TikTok &amp; Sports</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">Pravrajika Divyanandaprana</div>
+        <a href="transcript_1000649410514.html">Pravrajika Divyanandaprana | Decoding Happiness</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 Mar 2024</span>
+      <div class="ep-title">
+        <div class="ep-show">TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee</div>
+        <a href="transcript_1000649003217.html">March 13, 2024</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">21 Dec 2023</span>
+      <div class="ep-title">
+        <div class="ep-show">NPR</div>
+        <a href="transcript_1000639277147.html">Oprah&#x27;s Done with the Shame.  The New Weight Loss Drugs.</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">17 Nov 2023</span>
+      <div class="ep-title">
+        <div class="ep-show">BBC Sounds</div>
+        <a href="transcript_1000635036014.html">Tim Cook: What it takes to run Apple, the world’s largest company</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Oct 2023</span>
+      <div class="ep-title">
+        <div class="ep-show">Scott J. Allen</div>
+        <a href="transcript_1000630129003.html">Dr. Randal Pinkett - Data-Driven DEI</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">5 Dec 2022</span>
+      <div class="ep-title">
+        <div class="ep-show">Sarah Grynberg</div>
+        <a href="transcript_1000588913177.html">Esther Perel: What Makes Relationships Thrive</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Jan 2022</span>
+      <div class="ep-title">
+        <div class="ep-show">Knowledge at Wharton</div>
+        <a href="transcript_1000560827341.html">How Data Analytics Can Help Advance DEI</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">18 Oct 2021</span>
+      <div class="ep-title">
+        <div class="ep-show">TED</div>
+        <a href="transcript_1000538888282.html">When will I get over my breakup?</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">13 Apr 2021</span>
+      <div class="ep-title">
+        <div class="ep-show">New York Times Opinion</div>
+        <a href="transcript_1000516925735.html">Your Success Probably Didn’t Come From Merit Alone</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Aug 2020</span>
+      <div class="ep-title">
+        <div class="ep-show">Matt Abrahams, Think Fast Talk Smart</div>
+        <a href="transcript_1000489374709.html">18. Managing in the Moment: How to Get Comfortable with Being Uncomfortable</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">16 Jun 2020</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000478172659.html">Megan Rapinoe on Leading — On and Off the Field</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">20 May 2020</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000475238974.html">&#x27;I Release You, Fear&#x27;</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">22 Apr 2020</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000472304063.html">‘You Don’t Take Dictation. You Find the Truth.’</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">9 Apr 2020</span>
+      <div class="ep-title">
+        <div class="ep-show">On Being Studios</div>
+        <a href="transcript_1000471010594.html">David Steindl-Rast — How to Be Grateful in Every Moment (But Not for Everything)</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">4 Oct 2019</span>
+      <div class="ep-title">
+        <div class="ep-show">Harvard Business Review</div>
+        <a href="transcript_1000452289350.html">Melinda Gates on Fighting for Gender Equality</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">1 Mar 2018</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000404443096.html">Introducing: Change Agent</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">28 Feb 2018</span>
+      <div class="ep-title">
+        <div class="ep-show">The New York Times</div>
+        <a href="transcript_1000404244287.html">The Talk</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000680248760.html">Episode 1000680248760</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000678855924.html">Episode 1000678855924</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000698242790.html">Episode 1000698242790</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000678618011.html">Episode 1000678618011</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000722362048.html">Episode 1000722362048</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000700366643.html">Episode 1000700366643</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000668593545.html">Episode 1000668593545</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000676193487.html">Episode 1000676193487</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000375334486.html">Episode 1000375334486</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000681116217.html">Episode 1000681116217</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000670150840.html">Episode 1000670150840</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000679459770.html">Episode 1000679459770</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000669414948.html">Episode 1000669414948</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000677882145.html">Episode 1000677882145</a>
+      </div>
+    </li>
+    <li>
+      <span class="ep-date">—</span>
+      <div class="ep-title">
+        <div class="ep-show">Podcast Transcript</div>
+        <a href="transcript_1000692150726.html">Episode 1000692150726</a>
+      </div>
+    </li>
+
+  </ul>
+  <p class="hint">
+    Install <a href="https://web.hypothes.is/start/" target="_blank">Hypothesis</a>
+    then open any episode to annotate.
+  </p>
+</body>
+</html>
