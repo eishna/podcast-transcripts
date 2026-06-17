@@ -89,6 +89,19 @@
       outline: none;
     }
     .search-box:focus { border-color: var(--accent); }
+    .show-filter {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.85rem;
+      padding: 0.45rem 0.75rem;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink);
+      outline: none;
+      cursor: pointer;
+      max-width: 260px;
+    }
+    .show-filter:focus { border-color: var(--accent); }
     .sort-btn {
       font-family: 'Inter', system-ui, sans-serif;
       font-size: 0.72rem;
@@ -175,16 +188,65 @@
 
   <div class="controls">
     <input class="search-box" type="search" placeholder="Search episodes…" id="search" oninput="filterList()">
+    <select class="show-filter" id="show-filter" onchange="filterList()">
+      <option value="">All podcasts</option>
+      <option value="Anthony Coleman">Anthony Coleman</option>
+      <option value="Arthur Brooks">Arthur Brooks</option>
+      <option value="Bart Campolo">Bart Campolo</option>
+      <option value="BBC Sounds">BBC Sounds</option>
+      <option value="Campside Media / Sony Music Entertainment">Campside Media / Sony Music Entertainment</option>
+      <option value="Candace Parker">Candace Parker</option>
+      <option value="Cassidy Hall, Kevin Johnson, Carl McColman">Cassidy Hall, Kevin Johnson, Carl McColman</option>
+      <option value="Center for Action and Contemplation">Center for Action and Contemplation</option>
+      <option value="Condé Nast Traveler">Condé Nast Traveler</option>
+      <option value="DearYoungQueen">DearYoungQueen</option>
+      <option value="Esther Perel Global Media">Esther Perel Global Media</option>
+      <option value="Freakonomics Radio + Stitcher">Freakonomics Radio + Stitcher</option>
+      <option value="Gimlet">Gimlet</option>
+      <option value="Harvard Business Review">Harvard Business Review</option>
+      <option value="Higher Ground">Higher Ground</option>
+      <option value="Ian Bremmer and Bilawal Sidhu">Ian Bremmer and Bilawal Sidhu</option>
+      <option value="Jonathan Fields / Acast">Jonathan Fields / Acast</option>
+      <option value="Jubilee Media">Jubilee Media</option>
+      <option value="Knowledge at Wharton">Knowledge at Wharton</option>
+      <option value="LinkedIn">LinkedIn</option>
+      <option value="Lysa TerKeurst">Lysa TerKeurst</option>
+      <option value="Lysa TerKuerst">Lysa TerKuerst</option>
+      <option value="Mac Prichard">Mac Prichard</option>
+      <option value="Matt Abrahams, Think Fast Talk Smart">Matt Abrahams, Think Fast Talk Smart</option>
+      <option value="Morra Aarons-Mele">Morra Aarons-Mele</option>
+      <option value="NerdWallet Personal Finance">NerdWallet Personal Finance</option>
+      <option value="New York Times Opinion">New York Times Opinion</option>
+      <option value="NPR">NPR</option>
+      <option value="On Being Studios">On Being Studios</option>
+      <option value="Podcast Transcript">Podcast Transcript</option>
+      <option value="Pravrajika Divyanandaprana">Pravrajika Divyanandaprana</option>
+      <option value="Pushkin Industries">Pushkin Industries</option>
+      <option value="Rachel Schwartzmann">Rachel Schwartzmann</option>
+      <option value="Relationscapes">Relationscapes</option>
+      <option value="Rick Rubin">Rick Rubin</option>
+      <option value="Sahaj Kaur Kohli">Sahaj Kaur Kohli</option>
+      <option value="Sarah Grynberg">Sarah Grynberg</option>
+      <option value="Scott J. Allen">Scott J. Allen</option>
+      <option value="Shinzen Young">Shinzen Young</option>
+      <option value="SiriusXM &amp; Day Zero Productions">SiriusXM &amp; Day Zero Productions</option>
+      <option value="TED">TED</option>
+      <option value="TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee">TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee</option>
+      <option value="The Messy Podcast">The Messy Podcast</option>
+      <option value="The New York Times">The New York Times</option>
+      <option value="Thich Nhat Hanh">Thich Nhat Hanh</option>
+      <option value="To The Best Of Our Knowledge">To The Best Of Our Knowledge</option>
+    </select>
   </div>
 
   <div class="col-headers">
     <span class="col-header active" id="hdr-pub" onclick="sortBy('pub')">Published</span>
     <span class="col-header" id="hdr-played" onclick="sortBy('played')">Last Played</span>
-    <span class="col-header">Episode</span>
+    <span class="col-header" id="hdr-show" onclick="sortBy('show')">Episode / Show</span>
   </div>
 
   <ul class="episode-list" id="ep-list">
-    <li data-pub="1781499600" data-played="0" data-search="in this relationship what is &quot;i&quot; and what is &quot;we&quot;? esther perel global media">
+    <li data-pub="1781499600" data-played="0" data-show="Esther Perel Global Media" data-search="in this relationship what is &quot;i&quot; and what is &quot;we&quot;? esther perel global media">
       <span class="ep-date highlight" data-col="pub">15 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -192,7 +254,7 @@
         <a href="transcript_1000772060126.html">In This Relationship What Is &quot;I&quot; and What is &quot;We&quot;?</a>
       </div>
     </li>
-    <li data-pub="1781161200" data-played="0" data-search="s12 e6 | &quot;how to raise healthy kids, not just happy kids&quot; with sissy goff and david thomas lysa terkeurst">
+    <li data-pub="1781161200" data-played="0" data-show="Lysa TerKeurst" data-search="s12 e6 | &quot;how to raise healthy kids, not just happy kids&quot; with sissy goff and david thomas lysa terkeurst">
       <span class="ep-date highlight" data-col="pub">11 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -200,7 +262,7 @@
         <a href="transcript_1000772169890.html">S12 E6 | &quot;How To Raise Healthy Kids, Not Just Happy Kids&quot; With Sissy Goff and David Thomas</a>
       </div>
     </li>
-    <li data-pub="1780977660" data-played="0" data-search="caitlin lost the voice in her head pushkin industries">
+    <li data-pub="1780977660" data-played="0" data-show="Pushkin Industries" data-search="caitlin lost the voice in her head pushkin industries">
       <span class="ep-date highlight" data-col="pub">9 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -208,7 +270,7 @@
         <a href="transcript_1000771804161.html">Caitlin Lost the Voice in Her Head</a>
       </div>
     </li>
-    <li data-pub="1780894800" data-played="0" data-search="are you abandoning me or am i suffocating you? esther perel global media">
+    <li data-pub="1780894800" data-played="0" data-show="Esther Perel Global Media" data-search="are you abandoning me or am i suffocating you? esther perel global media">
       <span class="ep-date highlight" data-col="pub">8 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -216,7 +278,7 @@
         <a href="transcript_1000770797791.html">Are You Abandoning Me or Am I Suffocating You?</a>
       </div>
     </li>
-    <li data-pub="1780891200" data-played="0" data-search="finding purpose: why you should stop chasing your “dream job” (w/ emily the recruiter) ted">
+    <li data-pub="1780891200" data-played="0" data-show="TED" data-search="finding purpose: why you should stop chasing your “dream job” (w/ emily the recruiter) ted">
       <span class="ep-date highlight" data-col="pub">8 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -224,7 +286,7 @@
         <a href="transcript_1000771626663.html">Finding Purpose: Why you should stop chasing your “dream job” (w/ Emily the Recruiter)</a>
       </div>
     </li>
-    <li data-pub="1780599600" data-played="1781148288" data-search="sarah&#x27;s thoughts: you’re not unlucky in love.. you’re repeating a pattern sarah grynberg">
+    <li data-pub="1780599600" data-played="1781148288" data-show="Sarah Grynberg" data-search="sarah&#x27;s thoughts: you’re not unlucky in love.. you’re repeating a pattern sarah grynberg">
       <span class="ep-date highlight" data-col="pub">4 Jun 2026</span>
       <span class="ep-date" data-col="played">11 Jun 2026</span>
       <div class="ep-title">
@@ -232,7 +294,7 @@
         <a href="transcript_1000771204852.html">Sarah&#x27;s Thoughts: You’re Not Unlucky in Love.. You’re Repeating a Pattern</a>
       </div>
     </li>
-    <li data-pub="1780459260" data-played="0" data-search="the science of true fun pushkin industries">
+    <li data-pub="1780459260" data-played="0" data-show="Pushkin Industries" data-search="the science of true fun pushkin industries">
       <span class="ep-date highlight" data-col="pub">3 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -240,7 +302,7 @@
         <a href="transcript_1000770866932.html">The Science of True Fun</a>
       </div>
     </li>
-    <li data-pub="1780372800" data-played="0" data-search="what is greatness? with chuck klosterman ted">
+    <li data-pub="1780372800" data-played="0" data-show="TED" data-search="what is greatness? with chuck klosterman ted">
       <span class="ep-date highlight" data-col="pub">2 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -248,7 +310,7 @@
         <a href="transcript_1000770702539.html">What is greatness? with Chuck Klosterman</a>
       </div>
     </li>
-    <li data-pub="1780290000" data-played="0" data-search="love in the time of ai with kashmir hill esther perel global media">
+    <li data-pub="1780290000" data-played="0" data-show="Esther Perel Global Media" data-search="love in the time of ai with kashmir hill esther perel global media">
       <span class="ep-date highlight" data-col="pub">1 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -256,7 +318,7 @@
         <a href="transcript_1000769844405.html">Love in the Time of AI with Kashmir Hill</a>
       </div>
     </li>
-    <li data-pub="1780286400" data-played="0" data-search="finding purpose: how to find your purpose (w/ master fixer molly graham) ted">
+    <li data-pub="1780286400" data-played="0" data-show="TED" data-search="finding purpose: how to find your purpose (w/ master fixer molly graham) ted">
       <span class="ep-date highlight" data-col="pub">1 Jun 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -264,7 +326,7 @@
         <a href="transcript_1000770506924.html">Finding Purpose: How to find your purpose (w/ Master Fixer Molly Graham)</a>
       </div>
     </li>
-    <li data-pub="1779940860" data-played="0" data-search="when grief remakes you pushkin industries">
+    <li data-pub="1779940860" data-played="0" data-show="Pushkin Industries" data-search="when grief remakes you pushkin industries">
       <span class="ep-date highlight" data-col="pub">28 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -272,7 +334,7 @@
         <a href="transcript_1000769917277.html">When Grief Remakes You</a>
       </div>
     </li>
-    <li data-pub="1779681600" data-played="0" data-search="the secret to making the right career decisions with patty stonesifer | from worklife with molly graham ted">
+    <li data-pub="1779681600" data-played="0" data-show="TED" data-search="the secret to making the right career decisions with patty stonesifer | from worklife with molly graham ted">
       <span class="ep-date highlight" data-col="pub">25 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -280,7 +342,7 @@
         <a href="transcript_1000769425496.html">The secret to making the right career decisions with Patty Stonesifer | from WorkLife with Molly Graham</a>
       </div>
     </li>
-    <li data-pub="1779336000" data-played="1781148380" data-search="how adam grant uses data and intuition to make life decisions | from worklife with molly graham ted">
+    <li data-pub="1779336000" data-played="1781148380" data-show="TED" data-search="how adam grant uses data and intuition to make life decisions | from worklife with molly graham ted">
       <span class="ep-date highlight" data-col="pub">21 May 2026</span>
       <span class="ep-date" data-col="played">11 Jun 2026</span>
       <div class="ep-title">
@@ -288,7 +350,7 @@
         <a href="transcript_1000768851519.html">How Adam Grant uses data and intuition to make life decisions | from WorkLife with Molly Graham</a>
       </div>
     </li>
-    <li data-pub="1779163260" data-played="0" data-search="maya’s advice to new grads pushkin industries">
+    <li data-pub="1779163260" data-played="0" data-show="Pushkin Industries" data-search="maya’s advice to new grads pushkin industries">
       <span class="ep-date highlight" data-col="pub">19 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -296,7 +358,7 @@
         <a href="transcript_1000768485323.html">Maya’s Advice to New Grads</a>
       </div>
     </li>
-    <li data-pub="1779102000" data-played="0" data-search="4 ways to get better at friendship arthur brooks">
+    <li data-pub="1779102000" data-played="0" data-show="Arthur Brooks" data-search="4 ways to get better at friendship arthur brooks">
       <span class="ep-date highlight" data-col="pub">18 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -304,7 +366,7 @@
         <a href="transcript_1000768384727.html">4 Ways to Get Better at Friendship</a>
       </div>
     </li>
-    <li data-pub="1779080400" data-played="0" data-search="to make room for my brother i learned to disappear esther perel global media">
+    <li data-pub="1779080400" data-played="0" data-show="Esther Perel Global Media" data-search="to make room for my brother i learned to disappear esther perel global media">
       <span class="ep-date highlight" data-col="pub">18 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -312,7 +374,7 @@
         <a href="transcript_1000767453513.html">To Make Room for My Brother I Learned to Disappear</a>
       </div>
     </li>
-    <li data-pub="1779076800" data-played="1781233793" data-search="unsolicited advice: how alex cooper and other creators can build a psychologically safe workplace ted">
+    <li data-pub="1779076800" data-played="1781233793" data-show="TED" data-search="unsolicited advice: how alex cooper and other creators can build a psychologically safe workplace ted">
       <span class="ep-date highlight" data-col="pub">18 May 2026</span>
       <span class="ep-date" data-col="played">12 Jun 2026</span>
       <div class="ep-title">
@@ -320,7 +382,7 @@
         <a href="transcript_1000768331535.html">Unsolicited Advice: How Alex Cooper and other creators can build a psychologically safe workplace</a>
       </div>
     </li>
-    <li data-pub="1778785200" data-played="1781148047" data-search="sarah&#x27;s thoughts: the rumi poem that changed wayne dyer&#x27;s life sarah grynberg">
+    <li data-pub="1778785200" data-played="1781148047" data-show="Sarah Grynberg" data-search="sarah&#x27;s thoughts: the rumi poem that changed wayne dyer&#x27;s life sarah grynberg">
       <span class="ep-date highlight" data-col="pub">14 May 2026</span>
       <span class="ep-date" data-col="played">11 Jun 2026</span>
       <div class="ep-title">
@@ -328,7 +390,7 @@
         <a href="transcript_1000767809132.html">Sarah&#x27;s Thoughts: The Rumi Poem That Changed Wayne Dyer&#x27;s Life</a>
       </div>
     </li>
-    <li data-pub="1778558460" data-played="0" data-search="why we avoid conversations that would make us happier pushkin industries">
+    <li data-pub="1778558460" data-played="0" data-show="Pushkin Industries" data-search="why we avoid conversations that would make us happier pushkin industries">
       <span class="ep-date highlight" data-col="pub">12 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -336,7 +398,7 @@
         <a href="transcript_1000767276960.html">Why We Avoid Conversations That Would Make Us Happier</a>
       </div>
     </li>
-    <li data-pub="1778137200" data-played="0" data-search="s12 e5 | does praying for our family make a difference? lysa terkeurst">
+    <li data-pub="1778137200" data-played="0" data-show="Lysa TerKeurst" data-search="s12 e5 | does praying for our family make a difference? lysa terkeurst">
       <span class="ep-date highlight" data-col="pub">7 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -344,7 +406,7 @@
         <a href="transcript_1000766579279.html">S12 E5 | Does Praying for Our Family Make a Difference?</a>
       </div>
     </li>
-    <li data-pub="1777964400" data-played="0" data-search="going beyond &#x27;sorry for your loss&#x27; when a friend is grieving npr">
+    <li data-pub="1777964400" data-played="0" data-show="NPR" data-search="going beyond &#x27;sorry for your loss&#x27; when a friend is grieving npr">
       <span class="ep-date highlight" data-col="pub">5 May 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -352,7 +414,7 @@
         <a href="transcript_1000764993480.html">Going beyond &#x27;sorry for your loss&#x27; when a friend is grieving</a>
       </div>
     </li>
-    <li data-pub="1777878001" data-played="1778641209" data-search="stressed? try one of these quick resets npr">
+    <li data-pub="1777878001" data-played="1778641209" data-show="NPR" data-search="stressed? try one of these quick resets npr">
       <span class="ep-date highlight" data-col="pub">4 May 2026</span>
       <span class="ep-date" data-col="played">13 May 2026</span>
       <div class="ep-title">
@@ -360,7 +422,7 @@
         <a href="transcript_1000765664918.html">Stressed? Try one of these quick resets</a>
       </div>
     </li>
-    <li data-pub="1777532400" data-played="0" data-search="s12 e4 | how to set healthy boundaries without damaging relationships lysa terkuerst">
+    <li data-pub="1777532400" data-played="0" data-show="Lysa TerKuerst" data-search="s12 e4 | how to set healthy boundaries without damaging relationships lysa terkuerst">
       <span class="ep-date highlight" data-col="pub">30 Apr 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -368,7 +430,7 @@
         <a href="transcript_1000764646143.html">S12 E4 | How To Set Healthy Boundaries Without Damaging Relationships</a>
       </div>
     </li>
-    <li data-pub="1776927600" data-played="0" data-search="s12 e3 | 7 things that build and break trust in your marriage lysa terkeurst">
+    <li data-pub="1776927600" data-played="0" data-show="Lysa TerKeurst" data-search="s12 e3 | 7 things that build and break trust in your marriage lysa terkeurst">
       <span class="ep-date highlight" data-col="pub">23 Apr 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -376,7 +438,7 @@
         <a href="transcript_1000763207723.html">S12 E3 | 7 Things That Build and Break Trust in Your Marriage</a>
       </div>
     </li>
-    <li data-pub="1774854000" data-played="0" data-search="big lives: emmanuel&#x27;s new show gimlet">
+    <li data-pub="1774854000" data-played="0" data-show="Gimlet" data-search="big lives: emmanuel&#x27;s new show gimlet">
       <span class="ep-date highlight" data-col="pub">30 Mar 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -384,7 +446,7 @@
         <a href="transcript_1000758166515.html">Big Lives: Emmanuel&#x27;s New Show</a>
       </div>
     </li>
-    <li data-pub="1774515600" data-played="0" data-search="out now: crime scene weekly — unforgettable true crime stories campside media / sony music entertainment">
+    <li data-pub="1774515600" data-played="0" data-show="Campside Media / Sony Music Entertainment" data-search="out now: crime scene weekly — unforgettable true crime stories campside media / sony music entertainment">
       <span class="ep-date highlight" data-col="pub">26 Mar 2026</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -392,7 +454,7 @@
         <a href="transcript_1000757467239.html">Out Now: Crime Scene Weekly — Unforgettable True Crime Stories</a>
       </div>
     </li>
-    <li data-pub="1767081603" data-played="0" data-search="get into strength training in 2026 npr">
+    <li data-pub="1767081603" data-played="0" data-show="NPR" data-search="get into strength training in 2026 npr">
       <span class="ep-date highlight" data-col="pub">30 Dec 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -400,7 +462,7 @@
         <a href="transcript_1000743105179.html">Get into strength training in 2026</a>
       </div>
     </li>
-    <li data-pub="1767070800" data-played="1781137010" data-search="overcoming status anxiety with alain de botton and raquel hopkins ted">
+    <li data-pub="1767070800" data-played="1781137010" data-show="TED" data-search="overcoming status anxiety with alain de botton and raquel hopkins ted">
       <span class="ep-date highlight" data-col="pub">30 Dec 2025</span>
       <span class="ep-date" data-col="played">11 Jun 2026</span>
       <div class="ep-title">
@@ -408,7 +470,7 @@
         <a href="transcript_1000743139838.html">Overcoming status anxiety with Alain de Botton and RaQuel Hopkins</a>
       </div>
     </li>
-    <li data-pub="1766300400" data-played="1767843608" data-search="what 2025 taught us—and where 2026 is taking us ted">
+    <li data-pub="1766300400" data-played="1767843608" data-show="TED" data-search="what 2025 taught us—and where 2026 is taking us ted">
       <span class="ep-date highlight" data-col="pub">21 Dec 2025</span>
       <span class="ep-date" data-col="played">8 Jan 2026</span>
       <div class="ep-title">
@@ -416,7 +478,7 @@
         <a href="transcript_1000742174367.html">What 2025 Taught Us—And Where 2026 Is Taking Us</a>
       </div>
     </li>
-    <li data-pub="1765901188" data-played="0" data-search="ai is coming for your job. now what? | vlad tenev ted">
+    <li data-pub="1765901188" data-played="0" data-show="TED" data-search="ai is coming for your job. now what? | vlad tenev ted">
       <span class="ep-date highlight" data-col="pub">16 Dec 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -424,7 +486,7 @@
         <a href="transcript_1000741549806.html">AI is coming for your job. Now what? | Vlad Tenev</a>
       </div>
     </li>
-    <li data-pub="1765429200" data-played="1767049349" data-search="eliza filby: hard work is a lie, this is what rich people never tell you siriusxm &amp; day zero productions">
+    <li data-pub="1765429200" data-played="1767049349" data-show="SiriusXM &amp; Day Zero Productions" data-search="eliza filby: hard work is a lie, this is what rich people never tell you siriusxm &amp; day zero productions">
       <span class="ep-date highlight" data-col="pub">11 Dec 2025</span>
       <span class="ep-date" data-col="played">29 Dec 2025</span>
       <div class="ep-title">
@@ -432,7 +494,7 @@
         <a href="transcript_1000740725579.html">Eliza Filby: Hard Work Is a Lie, This Is What Rich People Never Tell You</a>
       </div>
     </li>
-    <li data-pub="1765267205" data-played="0" data-search="how to maintain emotional intimacy in long-term relationships npr">
+    <li data-pub="1765267205" data-played="0" data-show="NPR" data-search="how to maintain emotional intimacy in long-term relationships npr">
       <span class="ep-date highlight" data-col="pub">9 Dec 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -440,7 +502,7 @@
         <a href="transcript_1000740285851.html">How to maintain emotional intimacy in long-term relationships</a>
       </div>
     </li>
-    <li data-pub="1764662408" data-played="1767313711" data-search="curious about investing? here&#x27;s what to know npr">
+    <li data-pub="1764662408" data-played="1767313711" data-show="NPR" data-search="curious about investing? here&#x27;s what to know npr">
       <span class="ep-date highlight" data-col="pub">2 Dec 2025</span>
       <span class="ep-date" data-col="played">2 Jan 2026</span>
       <div class="ep-title">
@@ -448,7 +510,7 @@
         <a href="transcript_1000739201163.html">Curious about investing? Here&#x27;s what to know</a>
       </div>
     </li>
-    <li data-pub="1763960400" data-played="0" data-search="what sex, soap and alcohol taught me about making an impact | myriam sidibe ted">
+    <li data-pub="1763960400" data-played="0" data-show="TED" data-search="what sex, soap and alcohol taught me about making an impact | myriam sidibe ted">
       <span class="ep-date highlight" data-col="pub">24 Nov 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -456,7 +518,7 @@
         <a href="transcript_1000738067664.html">What sex, soap and alcohol taught me about making an impact | Myriam Sidibe</a>
       </div>
     </li>
-    <li data-pub="1763380800" data-played="0" data-search="my 9-step evening protocol for more happiness and better sleep arthur brooks">
+    <li data-pub="1763380800" data-played="0" data-show="Arthur Brooks" data-search="my 9-step evening protocol for more happiness and better sleep arthur brooks">
       <span class="ep-date highlight" data-col="pub">17 Nov 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -464,7 +526,7 @@
         <a href="transcript_1000737083862.html">My 9-Step Evening Protocol for More Happiness and Better Sleep</a>
       </div>
     </li>
-    <li data-pub="1763010000" data-played="0" data-search="carter sherman: why gen z stopped having sex siriusxm &amp; day zero productions">
+    <li data-pub="1763010000" data-played="0" data-show="SiriusXM &amp; Day Zero Productions" data-search="carter sherman: why gen z stopped having sex siriusxm &amp; day zero productions">
       <span class="ep-date highlight" data-col="pub">13 Nov 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -472,7 +534,7 @@
         <a href="transcript_1000736499508.html">Carter Sherman: Why Gen Z Stopped Having Sex</a>
       </div>
     </li>
-    <li data-pub="1759395600" data-played="0" data-search="hasan piker is flirting with the revolution new york times opinion">
+    <li data-pub="1759395600" data-played="0" data-show="New York Times Opinion" data-search="hasan piker is flirting with the revolution new york times opinion">
       <span class="ep-date highlight" data-col="pub">2 Oct 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -480,7 +542,7 @@
         <a href="transcript_1000729673888.html">Hasan Piker Is Flirting With the Revolution</a>
       </div>
     </li>
-    <li data-pub="1758790800" data-played="0" data-search="the grand strategy behind trump’s crackdown on academia new york times opinion">
+    <li data-pub="1758790800" data-played="0" data-show="New York Times Opinion" data-search="the grand strategy behind trump’s crackdown on academia new york times opinion">
       <span class="ep-date highlight" data-col="pub">25 Sep 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -488,7 +550,7 @@
         <a href="transcript_1000728373333.html">The Grand Strategy Behind Trump’s Crackdown on Academia</a>
       </div>
     </li>
-    <li data-pub="1758742320" data-played="0" data-search="relationscapes: “testosterone, y chromosomes, and other manly excuses,” with matthew gutmann relationscapes">
+    <li data-pub="1758742320" data-played="0" data-show="Relationscapes" data-search="relationscapes: “testosterone, y chromosomes, and other manly excuses,” with matthew gutmann relationscapes">
       <span class="ep-date highlight" data-col="pub">24 Sep 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -496,7 +558,7 @@
         <a href="transcript_1000728098986.html">Relationscapes: “Testosterone, Y Chromosomes, and Other Manly Excuses,” with Matthew Gutmann</a>
       </div>
     </li>
-    <li data-pub="1758603600" data-played="1765423541" data-search="matthew mcconaughey on avoiding cynicism and finding gratitude ted">
+    <li data-pub="1758603600" data-played="1765423541" data-show="TED" data-search="matthew mcconaughey on avoiding cynicism and finding gratitude ted">
       <span class="ep-date highlight" data-col="pub">23 Sep 2025</span>
       <span class="ep-date" data-col="played">11 Dec 2025</span>
       <div class="ep-title">
@@ -504,7 +566,7 @@
         <a href="transcript_1000727992217.html">Matthew McConaughey on avoiding cynicism and finding gratitude</a>
       </div>
     </li>
-    <li data-pub="1758186000" data-played="0" data-search="ezra klein is worried — but not about a radicalized left new york times opinion">
+    <li data-pub="1758186000" data-played="0" data-show="New York Times Opinion" data-search="ezra klein is worried — but not about a radicalized left new york times opinion">
       <span class="ep-date highlight" data-col="pub">18 Sep 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -512,7 +574,7 @@
         <a href="transcript_1000727318749.html">Ezra Klein Is Worried — but Not About a Radicalized Left</a>
       </div>
     </li>
-    <li data-pub="1756980000" data-played="0" data-search="tracee ellis ross loves seeing the world solo condé nast traveler">
+    <li data-pub="1756980000" data-played="0" data-show="Condé Nast Traveler" data-search="tracee ellis ross loves seeing the world solo condé nast traveler">
       <span class="ep-date highlight" data-col="pub">4 Sep 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -520,7 +582,7 @@
         <a href="transcript_1000724966789.html">Tracee Ellis Ross Loves Seeing the World Solo</a>
       </div>
     </li>
-    <li data-pub="1756976400" data-played="0" data-search="does the future belong to china? new york times opinion">
+    <li data-pub="1756976400" data-played="0" data-show="New York Times Opinion" data-search="does the future belong to china? new york times opinion">
       <span class="ep-date highlight" data-col="pub">4 Sep 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -528,7 +590,7 @@
         <a href="transcript_1000724956936.html">Does the Future Belong to China?</a>
       </div>
     </li>
-    <li data-pub="1756180800" data-played="1756357693" data-search="how you can do more for others with rutger bregman ted">
+    <li data-pub="1756180800" data-played="1756357693" data-show="TED" data-search="how you can do more for others with rutger bregman ted">
       <span class="ep-date highlight" data-col="pub">26 Aug 2025</span>
       <span class="ep-date" data-col="played">28 Aug 2025</span>
       <div class="ep-title">
@@ -536,7 +598,7 @@
         <a href="transcript_1000723539158.html">How you can do more for others with Rutger Bregman</a>
       </div>
     </li>
-    <li data-pub="1754982000" data-played="0" data-search="tiny pep talks for everyday problems npr">
+    <li data-pub="1754982000" data-played="0" data-show="NPR" data-search="tiny pep talks for everyday problems npr">
       <span class="ep-date highlight" data-col="pub">12 Aug 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -544,7 +606,7 @@
         <a href="transcript_1000720940483.html">Tiny pep talks for everyday problems</a>
       </div>
     </li>
-    <li data-pub="1754377259" data-played="0" data-search="be a houseguest who gets invited back npr">
+    <li data-pub="1754377259" data-played="0" data-show="NPR" data-search="be a houseguest who gets invited back npr">
       <span class="ep-date highlight" data-col="pub">5 Aug 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -552,7 +614,7 @@
         <a href="transcript_1000720111578.html">Be a houseguest who gets invited back</a>
       </div>
     </li>
-    <li data-pub="1752656400" data-played="0" data-search="how to keep love alive, with rob delaney of ‘dying for sex’ the new york times">
+    <li data-pub="1752656400" data-played="0" data-show="The New York Times" data-search="how to keep love alive, with rob delaney of ‘dying for sex’ the new york times">
       <span class="ep-date highlight" data-col="pub">16 Jul 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -560,7 +622,7 @@
         <a href="transcript_1000717494695.html">How to Keep Love Alive, With Rob Delaney of ‘Dying for Sex’</a>
       </div>
     </li>
-    <li data-pub="1752051600" data-played="1752192969" data-search="let mel robbins share her 5 tips for a healthy relationship the new york times">
+    <li data-pub="1752051600" data-played="1752192969" data-show="The New York Times" data-search="let mel robbins share her 5 tips for a healthy relationship the new york times">
       <span class="ep-date highlight" data-col="pub">9 Jul 2025</span>
       <span class="ep-date" data-col="played">11 Jul 2025</span>
       <div class="ep-title">
@@ -568,7 +630,7 @@
         <a href="transcript_1000716470350.html">Let Mel Robbins Share Her 5 Tips for a Healthy Relationship</a>
       </div>
     </li>
-    <li data-pub="1751527800" data-played="1764822378" data-search="let’s talk about sex sahaj kaur kohli">
+    <li data-pub="1751527800" data-played="1764822378" data-show="Sahaj Kaur Kohli" data-search="let’s talk about sex sahaj kaur kohli">
       <span class="ep-date highlight" data-col="pub">3 Jul 2025</span>
       <span class="ep-date" data-col="played">4 Dec 2025</span>
       <div class="ep-title">
@@ -576,7 +638,7 @@
         <a href="transcript_1000715566044.html">Let’s Talk About Sex</a>
       </div>
     </li>
-    <li data-pub="1750845600" data-played="0" data-search="put the phones away with jonathan haidt higher ground">
+    <li data-pub="1750845600" data-played="0" data-show="Higher Ground" data-search="put the phones away with jonathan haidt higher ground">
       <span class="ep-date highlight" data-col="pub">25 Jun 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -584,7 +646,7 @@
         <a href="transcript_1000714485189.html">Put The Phones Away with Jonathan Haidt</a>
       </div>
     </li>
-    <li data-pub="1750231800" data-played="0" data-search="boundaries, low contact, or estrangement: what’s right for you? sahaj kaur kohli">
+    <li data-pub="1750231800" data-played="0" data-show="Sahaj Kaur Kohli" data-search="boundaries, low contact, or estrangement: what’s right for you? sahaj kaur kohli">
       <span class="ep-date highlight" data-col="pub">18 Jun 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -592,7 +654,7 @@
         <a href="transcript_1000713385347.html">Boundaries, Low Contact, or Estrangement: What’s Right for You?</a>
       </div>
     </li>
-    <li data-pub="1750165208" data-played="0" data-search="how to get out of the hybrid work rut harvard business review">
+    <li data-pub="1750165208" data-played="0" data-show="Harvard Business Review" data-search="how to get out of the hybrid work rut harvard business review">
       <span class="ep-date highlight" data-col="pub">17 Jun 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -600,7 +662,7 @@
         <a href="transcript_1000713258351.html">How to Get Out of the Hybrid Work Rut</a>
       </div>
     </li>
-    <li data-pub="1749538859" data-played="0" data-search="budget friendly things to do this summer npr">
+    <li data-pub="1749538859" data-played="0" data-show="NPR" data-search="budget friendly things to do this summer npr">
       <span class="ep-date highlight" data-col="pub">10 Jun 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -608,7 +670,7 @@
         <a href="transcript_1000711190110.html">Budget friendly things to do this summer</a>
       </div>
     </li>
-    <li data-pub="1749441600" data-played="1750134963" data-search="how to love parts of yourself you may not like (w/ heather havrilesky) ted">
+    <li data-pub="1749441600" data-played="1750134963" data-show="TED" data-search="how to love parts of yourself you may not like (w/ heather havrilesky) ted">
       <span class="ep-date highlight" data-col="pub">9 Jun 2025</span>
       <span class="ep-date" data-col="played">17 Jun 2025</span>
       <div class="ep-title">
@@ -616,7 +678,7 @@
         <a href="transcript_1000712043950.html">How to love parts of yourself you may not like (w/ Heather Havrilesky)</a>
       </div>
     </li>
-    <li data-pub="1748232060" data-played="0" data-search="bonus: boost your resilience at work pushkin industries">
+    <li data-pub="1748232060" data-played="0" data-show="Pushkin Industries" data-search="bonus: boost your resilience at work pushkin industries">
       <span class="ep-date highlight" data-col="pub">26 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -624,7 +686,7 @@
         <a href="transcript_1000709855289.html">BONUS: Boost Your Resilience At Work</a>
       </div>
     </li>
-    <li data-pub="1747386000" data-played="0" data-search="is trump losing? a debate new york times opinion">
+    <li data-pub="1747386000" data-played="0" data-show="New York Times Opinion" data-search="is trump losing? a debate new york times opinion">
       <span class="ep-date highlight" data-col="pub">16 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -632,7 +694,7 @@
         <a href="transcript_1000708706516.html">Is Trump Losing? A Debate</a>
       </div>
     </li>
-    <li data-pub="1747126800" data-played="0" data-search="‘we have to really rethink the purpose of education’ new york times opinion">
+    <li data-pub="1747126800" data-played="0" data-show="New York Times Opinion" data-search="‘we have to really rethink the purpose of education’ new york times opinion">
       <span class="ep-date highlight" data-col="pub">13 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -640,7 +702,7 @@
         <a href="transcript_1000708298931.html">‘We Have to Really Rethink the Purpose of Education’</a>
       </div>
     </li>
-    <li data-pub="1747119659" data-played="0" data-search="the connecting power of &#x27;magical questions&#x27; npr">
+    <li data-pub="1747119659" data-played="0" data-show="NPR" data-search="the connecting power of &#x27;magical questions&#x27; npr">
       <span class="ep-date highlight" data-col="pub">13 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -648,7 +710,7 @@
         <a href="transcript_1000708185508.html">The connecting power of &#x27;magical questions&#x27;</a>
       </div>
     </li>
-    <li data-pub="1746781200" data-played="0" data-search="best of: margaret atwood on american myths and authoritarianism new york times opinion">
+    <li data-pub="1746781200" data-played="0" data-show="New York Times Opinion" data-search="best of: margaret atwood on american myths and authoritarianism new york times opinion">
       <span class="ep-date highlight" data-col="pub">9 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -656,7 +718,7 @@
         <a href="transcript_1000706945015.html">Best Of: Margaret Atwood on American Myths and Authoritarianism</a>
       </div>
     </li>
-    <li data-pub="1746781200" data-played="0" data-search="best of: margaret atwood on american myths and authoritarianism new york times opinion">
+    <li data-pub="1746781200" data-played="0" data-show="New York Times Opinion" data-search="best of: margaret atwood on american myths and authoritarianism new york times opinion">
       <span class="ep-date highlight" data-col="pub">9 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -664,7 +726,7 @@
         <a href="transcript_1000706945015.html">Best Of: Margaret Atwood on American Myths and Authoritarianism</a>
       </div>
     </li>
-    <li data-pub="1746514800" data-played="0" data-search="proxy with yowei shaw npr">
+    <li data-pub="1746514800" data-played="0" data-show="NPR" data-search="proxy with yowei shaw npr">
       <span class="ep-date highlight" data-col="pub">6 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -672,7 +734,7 @@
         <a href="transcript_1000706486976.html">Proxy with Yowei Shaw</a>
       </div>
     </li>
-    <li data-pub="1746176400" data-played="0" data-search="trump vs. the dollar new york times opinion">
+    <li data-pub="1746176400" data-played="0" data-show="New York Times Opinion" data-search="trump vs. the dollar new york times opinion">
       <span class="ep-date highlight" data-col="pub">2 May 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -680,7 +742,7 @@
         <a href="transcript_1000705819694.html">Trump vs. the Dollar</a>
       </div>
     </li>
-    <li data-pub="1746006720" data-played="1746160583" data-search="masculinity, disability, and reframing leadership morra aarons-mele">
+    <li data-pub="1746006720" data-played="1746160583" data-show="Morra Aarons-Mele" data-search="masculinity, disability, and reframing leadership morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">30 Apr 2025</span>
       <span class="ep-date" data-col="played">2 May 2025</span>
       <div class="ep-title">
@@ -688,7 +750,7 @@
         <a href="transcript_1000705530874.html">Masculinity, Disability, and Reframing Leadership</a>
       </div>
     </li>
-    <li data-pub="1745939886" data-played="1746071086" data-search="a new vision of healthy masculinity | davonte green ted">
+    <li data-pub="1745939886" data-played="1746071086" data-show="TED" data-search="a new vision of healthy masculinity | davonte green ted">
       <span class="ep-date highlight" data-col="pub">29 Apr 2025</span>
       <span class="ep-date" data-col="played">1 May 2025</span>
       <div class="ep-title">
@@ -696,7 +758,7 @@
         <a href="transcript_1000705420302.html">A new vision of healthy masculinity | Davonte Green</a>
       </div>
     </li>
-    <li data-pub="1745917200" data-played="0" data-search="abundance and the left new york times opinion">
+    <li data-pub="1745917200" data-played="0" data-show="New York Times Opinion" data-search="abundance and the left new york times opinion">
       <span class="ep-date highlight" data-col="pub">29 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -704,7 +766,7 @@
         <a href="transcript_1000705380374.html">Abundance and the Left</a>
       </div>
     </li>
-    <li data-pub="1745917200" data-played="0" data-search="abundance and the left new york times opinion">
+    <li data-pub="1745917200" data-played="0" data-show="New York Times Opinion" data-search="abundance and the left new york times opinion">
       <span class="ep-date highlight" data-col="pub">29 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -712,7 +774,7 @@
         <a href="transcript_1000705380374.html">Abundance and the Left</a>
       </div>
     </li>
-    <li data-pub="1745812800" data-played="0" data-search="how you can be more creative by taking a long walk (w/ craig mod) ted">
+    <li data-pub="1745812800" data-played="0" data-show="TED" data-search="how you can be more creative by taking a long walk (w/ craig mod) ted">
       <span class="ep-date highlight" data-col="pub">28 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -720,7 +782,7 @@
         <a href="transcript_1000705207095.html">How you can be more creative by taking a long walk (w/ Craig Mod)</a>
       </div>
     </li>
-    <li data-pub="1745571600" data-played="0" data-search="ross douthat on trump, mysticism and psychedelics new york times opinion">
+    <li data-pub="1745571600" data-played="0" data-show="New York Times Opinion" data-search="ross douthat on trump, mysticism and psychedelics new york times opinion">
       <span class="ep-date highlight" data-col="pub">25 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -728,7 +790,7 @@
         <a href="transcript_1000704875535.html">Ross Douthat on Trump, Mysticism and Psychedelics</a>
       </div>
     </li>
-    <li data-pub="1745571600" data-played="0" data-search="ross douthat on trump, mysticism and psychedelics new york times opinion">
+    <li data-pub="1745571600" data-played="0" data-show="New York Times Opinion" data-search="ross douthat on trump, mysticism and psychedelics new york times opinion">
       <span class="ep-date highlight" data-col="pub">25 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -736,7 +798,7 @@
         <a href="transcript_1000704875535.html">Ross Douthat on Trump, Mysticism and Psychedelics</a>
       </div>
     </li>
-    <li data-pub="1744794600" data-played="1745211814" data-search="hypervigilance: when everything feels like a threat morra aarons-mele">
+    <li data-pub="1744794600" data-played="1745211814" data-show="Morra Aarons-Mele" data-search="hypervigilance: when everything feels like a threat morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">16 Apr 2025</span>
       <span class="ep-date" data-col="played">21 Apr 2025</span>
       <div class="ep-title">
@@ -744,7 +806,7 @@
         <a href="transcript_1000703718108.html">Hypervigilance: When Everything Feels Like a Threat</a>
       </div>
     </li>
-    <li data-pub="1744714800" data-played="0" data-search="deep time: reclaim the night to the best of our knowledge">
+    <li data-pub="1744714800" data-played="0" data-show="To The Best Of Our Knowledge" data-search="deep time: reclaim the night to the best of our knowledge">
       <span class="ep-date highlight" data-col="pub">15 Apr 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -752,7 +814,7 @@
         <a href="transcript_1000681226993.html">Deep Time: Reclaim the Night</a>
       </div>
     </li>
-    <li data-pub="1744311600" data-played="1781148647" data-search="sarah&#x27;s thoughts: the exhausting dance between surrender and effort sarah grynberg">
+    <li data-pub="1744311600" data-played="1781148647" data-show="Sarah Grynberg" data-search="sarah&#x27;s thoughts: the exhausting dance between surrender and effort sarah grynberg">
       <span class="ep-date highlight" data-col="pub">10 Apr 2025</span>
       <span class="ep-date" data-col="played">11 Jun 2026</span>
       <div class="ep-title">
@@ -760,7 +822,7 @@
         <a href="transcript_1000703064063.html">Sarah&#x27;s Thoughts: The Exhausting Dance Between Surrender and Effort</a>
       </div>
     </li>
-    <li data-pub="1743652800" data-played="1758689324" data-search="the problem with men, with scott galloway siriusxm &amp; day zero productions">
+    <li data-pub="1743652800" data-played="1758689324" data-show="SiriusXM &amp; Day Zero Productions" data-search="the problem with men, with scott galloway siriusxm &amp; day zero productions">
       <span class="ep-date highlight" data-col="pub">3 Apr 2025</span>
       <span class="ep-date" data-col="played">24 Sep 2025</span>
       <div class="ep-title">
@@ -768,7 +830,7 @@
         <a href="transcript_1000701995191.html">The Problem with Men, with Scott Galloway</a>
       </div>
     </li>
-    <li data-pub="1742907600" data-played="0" data-search="193. conquer questions: adding value to your answers matt abrahams, think fast talk smart">
+    <li data-pub="1742907600" data-played="0" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="193. conquer questions: adding value to your answers matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">25 Mar 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -776,7 +838,7 @@
         <a href="transcript_1000700759128.html">193. Conquer Questions: ADDing Value To Your Answers</a>
       </div>
     </li>
-    <li data-pub="1742156878" data-played="0" data-search="caleb femi — &quot;poetry never leaves you.&quot; rachel schwartzmann">
+    <li data-pub="1742156878" data-played="0" data-show="Rachel Schwartzmann" data-search="caleb femi — &quot;poetry never leaves you.&quot; rachel schwartzmann">
       <span class="ep-date highlight" data-col="pub">16 Mar 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -784,7 +846,7 @@
         <a href="transcript_1000699412431.html">Caleb Femi — &quot;Poetry never leaves you.&quot;</a>
       </div>
     </li>
-    <li data-pub="1741085967" data-played="0" data-search="s2 ep5 | creating unshakeable friendships | the let them theory by mel robbins the messy podcast">
+    <li data-pub="1741085967" data-played="0" data-show="The Messy Podcast" data-search="s2 ep5 | creating unshakeable friendships | the let them theory by mel robbins the messy podcast">
       <span class="ep-date highlight" data-col="pub">4 Mar 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -792,7 +854,7 @@
         <a href="transcript_1000695473723.html">S2 EP5 | Creating Unshakeable Friendships | The Let Them Theory by Mel Robbins</a>
       </div>
     </li>
-    <li data-pub="1740643259" data-played="1741154036" data-search="how to create your own spiritual practices npr">
+    <li data-pub="1740643259" data-played="1741154036" data-show="NPR" data-search="how to create your own spiritual practices npr">
       <span class="ep-date highlight" data-col="pub">27 Feb 2025</span>
       <span class="ep-date" data-col="played">5 Mar 2025</span>
       <div class="ep-title">
@@ -800,7 +862,7 @@
         <a href="transcript_1000696389678.html">How to create your own spiritual practices</a>
       </div>
     </li>
-    <li data-pub="1739854800" data-played="1740200909" data-search="rethinking: the importance of validation with therapist caroline fleck ted">
+    <li data-pub="1739854800" data-played="1740200909" data-show="TED" data-search="rethinking: the importance of validation with therapist caroline fleck ted">
       <span class="ep-date highlight" data-col="pub">18 Feb 2025</span>
       <span class="ep-date" data-col="played">22 Feb 2025</span>
       <div class="ep-title">
@@ -808,7 +870,7 @@
         <a href="transcript_1000693291843.html">ReThinking: The importance of validation with therapist Caroline Fleck</a>
       </div>
     </li>
-    <li data-pub="1739642400" data-played="0" data-search="deep time: the art of time to the best of our knowledge">
+    <li data-pub="1739642400" data-played="0" data-show="To The Best Of Our Knowledge" data-search="deep time: the art of time to the best of our knowledge">
       <span class="ep-date highlight" data-col="pub">15 Feb 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -816,7 +878,7 @@
         <a href="transcript_1000703491766.html">Deep Time: The Art of Time</a>
       </div>
     </li>
-    <li data-pub="1739354400" data-played="0" data-search="how to fall (and stay) in love the new york times">
+    <li data-pub="1739354400" data-played="0" data-show="The New York Times" data-search="how to fall (and stay) in love the new york times">
       <span class="ep-date highlight" data-col="pub">12 Feb 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -824,7 +886,7 @@
         <a href="transcript_1000691363735.html">How to Fall (and Stay) in Love</a>
       </div>
     </li>
-    <li data-pub="1739350800" data-played="0" data-search="how to automate your job search and focus on strategy, with danny leonard mac prichard">
+    <li data-pub="1739350800" data-played="0" data-show="Mac Prichard" data-search="how to automate your job search and focus on strategy, with danny leonard mac prichard">
       <span class="ep-date highlight" data-col="pub">12 Feb 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -832,7 +894,7 @@
         <a href="transcript_1000691345268.html">How to Automate Your Job Search And Focus on Strategy, with Danny Leonard</a>
       </div>
     </li>
-    <li data-pub="1739163600" data-played="1740374877" data-search="how to handle your office crush — and keep it professional (w/ master fixer tia silas) ted">
+    <li data-pub="1739163600" data-played="1740374877" data-show="TED" data-search="how to handle your office crush — and keep it professional (w/ master fixer tia silas) ted">
       <span class="ep-date highlight" data-col="pub">10 Feb 2025</span>
       <span class="ep-date" data-col="played">24 Feb 2025</span>
       <div class="ep-title">
@@ -840,7 +902,7 @@
         <a href="transcript_1000690741866.html">How to handle your office crush — and keep it professional (w/ Master Fixer Tia Silas)</a>
       </div>
     </li>
-    <li data-pub="1739103308" data-played="0" data-search="andrew huberman on god anthony coleman">
+    <li data-pub="1739103308" data-played="0" data-show="Anthony Coleman" data-search="andrew huberman on god anthony coleman">
       <span class="ep-date highlight" data-col="pub">9 Feb 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -848,7 +910,7 @@
         <a href="transcript_1000690566339.html">Andrew Huberman on God</a>
       </div>
     </li>
-    <li data-pub="1738731600" data-played="0" data-search="what happened when america emptied its youth prisons the new york times">
+    <li data-pub="1738731600" data-played="0" data-show="The New York Times" data-search="what happened when america emptied its youth prisons the new york times">
       <span class="ep-date highlight" data-col="pub">5 Feb 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -856,7 +918,7 @@
         <a href="transcript_1000688270109.html">What Happened When America Emptied Its Youth Prisons</a>
       </div>
     </li>
-    <li data-pub="1738144800" data-played="0" data-search="that time i bought my husband’s girlfriend a burial plot the new york times">
+    <li data-pub="1738144800" data-played="0" data-show="The New York Times" data-search="that time i bought my husband’s girlfriend a burial plot the new york times">
       <span class="ep-date highlight" data-col="pub">29 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -864,7 +926,7 @@
         <a href="transcript_1000686662436.html">That Time I Bought My Husband’s Girlfriend a Burial Plot</a>
       </div>
     </li>
-    <li data-pub="1738069247" data-played="0" data-search="employment is changing forever harvard business review">
+    <li data-pub="1738069247" data-played="0" data-show="Harvard Business Review" data-search="employment is changing forever harvard business review">
       <span class="ep-date highlight" data-col="pub">28 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -872,7 +934,7 @@
         <a href="transcript_1000686269033.html">Employment Is Changing Forever</a>
       </div>
     </li>
-    <li data-pub="1738051259" data-played="1739076913" data-search="dear life kit: he kissed me then took it back npr">
+    <li data-pub="1738051259" data-played="1739076913" data-show="NPR" data-search="dear life kit: he kissed me then took it back npr">
       <span class="ep-date highlight" data-col="pub">28 Jan 2025</span>
       <span class="ep-date" data-col="played">9 Feb 2025</span>
       <div class="ep-title">
@@ -880,7 +942,7 @@
         <a href="transcript_1000685949090.html">Dear Life Kit: He kissed me then took it back</a>
       </div>
     </li>
-    <li data-pub="1738027800" data-played="0" data-search="honoring the life of dr. barbara holmes and birthing justice with linda janet holmes center for action and contemplation">
+    <li data-pub="1738027800" data-played="0" data-show="Center for Action and Contemplation" data-search="honoring the life of dr. barbara holmes and birthing justice with linda janet holmes center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">28 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -888,7 +950,7 @@
         <a href="transcript_1000685983331.html">Honoring the Life of Dr. Barbara Holmes and Birthing Justice with Linda Janet Holmes</a>
       </div>
     </li>
-    <li data-pub="1737954060" data-played="0" data-search="the truth about power, money &amp; freedom | spotlight convo jonathan fields / acast">
+    <li data-pub="1737954060" data-played="0" data-show="Jonathan Fields / Acast" data-search="the truth about power, money &amp; freedom | spotlight convo jonathan fields / acast">
       <span class="ep-date highlight" data-col="pub">27 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -896,7 +958,7 @@
         <a href="transcript_1000685584043.html">The Truth About Power, Money &amp; Freedom | Spotlight Convo</a>
       </div>
     </li>
-    <li data-pub="1737540000" data-played="0" data-search="neko case: ‘if i didn’t yell the truth, what good was i? the new york times">
+    <li data-pub="1737540000" data-played="0" data-show="The New York Times" data-search="neko case: ‘if i didn’t yell the truth, what good was i? the new york times">
       <span class="ep-date highlight" data-col="pub">22 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -904,7 +966,7 @@
         <a href="transcript_1000684991322.html">Neko Case: ‘If I Didn’t Yell the Truth, What Good Was I?</a>
       </div>
     </li>
-    <li data-pub="1737162000" data-played="0" data-search="149. stanford’s president knows he can’t make everyone happy freakonomics radio + stitcher">
+    <li data-pub="1737162000" data-played="0" data-show="Freakonomics Radio + Stitcher" data-search="149. stanford’s president knows he can’t make everyone happy freakonomics radio + stitcher">
       <span class="ep-date highlight" data-col="pub">18 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -912,7 +974,7 @@
         <a href="transcript_1000684405761.html">149. Stanford’s President Knows He Can’t Make Everyone Happy</a>
       </div>
     </li>
-    <li data-pub="1736935200" data-played="0" data-search="hank azaria’s advice for overcoming codependency the new york times">
+    <li data-pub="1736935200" data-played="0" data-show="The New York Times" data-search="hank azaria’s advice for overcoming codependency the new york times">
       <span class="ep-date highlight" data-col="pub">15 Jan 2025</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -920,7 +982,7 @@
         <a href="transcript_1000684066276.html">Hank Azaria’s Advice for Overcoming Codependency</a>
       </div>
     </li>
-    <li data-pub="1735120800" data-played="0" data-search="the appeal of the smaller breasts: from ‘the daily’ the new york times">
+    <li data-pub="1735120800" data-played="0" data-show="The New York Times" data-search="the appeal of the smaller breasts: from ‘the daily’ the new york times">
       <span class="ep-date highlight" data-col="pub">25 Dec 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -928,7 +990,7 @@
         <a href="transcript_1000681646074.html">The Appeal of the Smaller Breasts: From ‘The Daily’</a>
       </div>
     </li>
-    <li data-pub="1733911200" data-played="1734235559" data-search="dating apps suck. a.i. clones are making them even weirder. the new york times">
+    <li data-pub="1733911200" data-played="1734235559" data-show="The New York Times" data-search="dating apps suck. a.i. clones are making them even weirder. the new york times">
       <span class="ep-date highlight" data-col="pub">11 Dec 2024</span>
       <span class="ep-date" data-col="played">15 Dec 2024</span>
       <div class="ep-title">
@@ -936,7 +998,7 @@
         <a href="transcript_1000679994521.html">Dating Apps Suck. A.I. Clones Are Making Them Even Weirder.</a>
       </div>
     </li>
-    <li data-pub="1733385600" data-played="0" data-search="casey wants to believe gimlet">
+    <li data-pub="1733385600" data-played="0" data-show="Gimlet" data-search="casey wants to believe gimlet">
       <span class="ep-date highlight" data-col="pub">5 Dec 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -944,7 +1006,7 @@
         <a href="transcript_1000679316359.html">Casey Wants to Believe</a>
       </div>
     </li>
-    <li data-pub="1732510800" data-played="1732593849" data-search="how ai is changing who gets hired – and who doesn’t ted">
+    <li data-pub="1732510800" data-played="1732593849" data-show="TED" data-search="how ai is changing who gets hired – and who doesn’t ted">
       <span class="ep-date highlight" data-col="pub">25 Nov 2024</span>
       <span class="ep-date" data-col="played">26 Nov 2024</span>
       <div class="ep-title">
@@ -952,7 +1014,7 @@
         <a href="transcript_1000677834409.html">How AI is changing who gets hired – and who doesn’t</a>
       </div>
     </li>
-    <li data-pub="1732176600" data-played="1732860802" data-search="maximizing employer-provided perks: a guide to your benefits nerdwallet personal finance">
+    <li data-pub="1732176600" data-played="1732860802" data-show="NerdWallet Personal Finance" data-search="maximizing employer-provided perks: a guide to your benefits nerdwallet personal finance">
       <span class="ep-date highlight" data-col="pub">21 Nov 2024</span>
       <span class="ep-date" data-col="played">29 Nov 2024</span>
       <div class="ep-title">
@@ -960,7 +1022,7 @@
         <a href="transcript_1000677746553.html">Maximizing Employer-Provided Perks: A Guide to Your Benefits</a>
       </div>
     </li>
-    <li data-pub="1731962674" data-played="0" data-search="working while parenting a teen: not what i expected harvard business review">
+    <li data-pub="1731962674" data-played="0" data-show="Harvard Business Review" data-search="working while parenting a teen: not what i expected harvard business review">
       <span class="ep-date highlight" data-col="pub">18 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -968,7 +1030,7 @@
         <a href="transcript_1000677379323.html">Working While Parenting a Teen: Not What I Expected</a>
       </div>
     </li>
-    <li data-pub="1731907800" data-played="1731989327" data-search="rethinking ambition pushkin industries">
+    <li data-pub="1731907800" data-played="1731989327" data-show="Pushkin Industries" data-search="rethinking ambition pushkin industries">
       <span class="ep-date highlight" data-col="pub">18 Nov 2024</span>
       <span class="ep-date" data-col="played">19 Nov 2024</span>
       <div class="ep-title">
@@ -976,7 +1038,7 @@
         <a href="transcript_1000676416787.html">Rethinking Ambition</a>
       </div>
     </li>
-    <li data-pub="1731485400" data-played="0" data-search="navigating life insurance choices: investing, variable policies, and financial growth nerdwallet personal finance">
+    <li data-pub="1731485400" data-played="0" data-show="NerdWallet Personal Finance" data-search="navigating life insurance choices: investing, variable policies, and financial growth nerdwallet personal finance">
       <span class="ep-date highlight" data-col="pub">13 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -984,7 +1046,7 @@
         <a href="transcript_1000676768873.html">Navigating Life Insurance Choices: Investing, Variable Policies, and Financial Growth</a>
       </div>
     </li>
-    <li data-pub="1730967000" data-played="0" data-search="open enrollment: choosing a healthcare plan (hmo, ppo, fsa, hsa, hdhp and more) nerdwallet personal finance">
+    <li data-pub="1730967000" data-played="0" data-show="NerdWallet Personal Finance" data-search="open enrollment: choosing a healthcare plan (hmo, ppo, fsa, hsa, hdhp and more) nerdwallet personal finance">
       <span class="ep-date highlight" data-col="pub">7 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -992,7 +1054,7 @@
         <a href="transcript_1000676031031.html">Open Enrollment: Choosing a Healthcare Plan (HMO, PPO, FSA, HSA, HDHP and More)</a>
       </div>
     </li>
-    <li data-pub="1730815200" data-played="0" data-search="167. hollywood lessons for successful communication matt abrahams, think fast talk smart">
+    <li data-pub="1730815200" data-played="0" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="167. hollywood lessons for successful communication matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">5 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1000,7 +1062,7 @@
         <a href="transcript_1000675773402.html">167. Hollywood Lessons For Successful Communication</a>
       </div>
     </li>
-    <li data-pub="1730490149" data-played="0" data-search="sally rooney&#x27;s &quot;intermezzo&quot;: our book club conversation the new york times">
+    <li data-pub="1730490149" data-played="0" data-show="The New York Times" data-search="sally rooney&#x27;s &quot;intermezzo&quot;: our book club conversation the new york times">
       <span class="ep-date highlight" data-col="pub">1 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1008,7 +1070,7 @@
         <a href="transcript_1000675383690.html">Sally Rooney&#x27;s &quot;Intermezzo&quot;: Our Book Club Conversation</a>
       </div>
     </li>
-    <li data-pub="1730426523" data-played="0" data-search="a special new podcast from dr. shoshana ungerleider ted">
+    <li data-pub="1730426523" data-played="0" data-show="TED" data-search="a special new podcast from dr. shoshana ungerleider ted">
       <span class="ep-date highlight" data-col="pub">1 Nov 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1016,7 +1078,7 @@
         <a href="transcript_1000675285337.html">A special new podcast from Dr. Shoshana Ungerleider</a>
       </div>
     </li>
-    <li data-pub="1730358000" data-played="1730702594" data-search="get hired presents: job search horror stories linkedin">
+    <li data-pub="1730358000" data-played="1730702594" data-show="LinkedIn" data-search="get hired presents: job search horror stories linkedin">
       <span class="ep-date highlight" data-col="pub">31 Oct 2024</span>
       <span class="ep-date" data-col="played">4 Nov 2024</span>
       <div class="ep-title">
@@ -1024,7 +1086,7 @@
         <a href="transcript_1000675172322.html">Get Hired Presents: Job Search Horror Stories</a>
       </div>
     </li>
-    <li data-pub="1730278800" data-played="1730863814" data-search="finding healing after layoffs morra aarons-mele">
+    <li data-pub="1730278800" data-played="1730863814" data-show="Morra Aarons-Mele" data-search="finding healing after layoffs morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">30 Oct 2024</span>
       <span class="ep-date" data-col="played">6 Nov 2024</span>
       <div class="ep-title">
@@ -1032,7 +1094,7 @@
         <a href="transcript_1000674983565.html">Finding Healing After Layoffs</a>
       </div>
     </li>
-    <li data-pub="1730206800" data-played="0" data-search="166. why relying on talent alone will fail you matt abrahams, think fast talk smart">
+    <li data-pub="1730206800" data-played="0" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="166. why relying on talent alone will fail you matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">29 Oct 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1040,7 +1102,7 @@
         <a href="transcript_1000674865858.html">166. Why Relying on Talent Alone Will Fail You</a>
       </div>
     </li>
-    <li data-pub="1729905773" data-played="0" data-search="two horror authors on the scary books you should be reading the new york times">
+    <li data-pub="1729905773" data-played="0" data-show="The New York Times" data-search="two horror authors on the scary books you should be reading the new york times">
       <span class="ep-date highlight" data-col="pub">26 Oct 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1048,7 +1110,7 @@
         <a href="transcript_1000674509913.html">Two Horror Authors on the Scary Books You Should Be Reading</a>
       </div>
     </li>
-    <li data-pub="1729426260" data-played="0" data-search="#14 - one of my kids is fake jubilee media">
+    <li data-pub="1729426260" data-played="0" data-show="Jubilee Media" data-search="#14 - one of my kids is fake jubilee media">
       <span class="ep-date highlight" data-col="pub">20 Oct 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1056,7 +1118,7 @@
         <a href="transcript_1000673736733.html">#14 - One of My Kids is Fake</a>
       </div>
     </li>
-    <li data-pub="1729280310" data-played="0" data-search="the ezra klein show: salman rushdie the new york times">
+    <li data-pub="1729280310" data-played="0" data-show="The New York Times" data-search="the ezra klein show: salman rushdie the new york times">
       <span class="ep-date highlight" data-col="pub">18 Oct 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1064,7 +1126,7 @@
         <a href="transcript_1000673613489.html">The Ezra Klein Show: Salman Rushdie</a>
       </div>
     </li>
-    <li data-pub="1727711191" data-played="0" data-search="how quadratic funding could finance your dreams | kevin owocki ted">
+    <li data-pub="1727711191" data-played="0" data-show="TED" data-search="how quadratic funding could finance your dreams | kevin owocki ted">
       <span class="ep-date highlight" data-col="pub">30 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1072,7 +1134,7 @@
         <a href="transcript_1000671332845.html">How quadratic funding could finance your dreams | Kevin Owocki</a>
       </div>
     </li>
-    <li data-pub="1727611200" data-played="0" data-search="broken but not destroyed feat. kijafa vick dearyoungqueen">
+    <li data-pub="1727611200" data-played="0" data-show="DearYoungQueen" data-search="broken but not destroyed feat. kijafa vick dearyoungqueen">
       <span class="ep-date highlight" data-col="pub">29 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1080,7 +1142,7 @@
         <a href="transcript_1000671173369.html">Broken But Not Destroyed Feat. Kijafa Vick</a>
       </div>
     </li>
-    <li data-pub="1727589900" data-played="1727647402" data-search="sunday pick: the un is speaking up about ai — here&#x27;s what they&#x27;re saying ian bremmer and bilawal sidhu">
+    <li data-pub="1727589900" data-played="1727647402" data-show="Ian Bremmer and Bilawal Sidhu" data-search="sunday pick: the un is speaking up about ai — here&#x27;s what they&#x27;re saying ian bremmer and bilawal sidhu">
       <span class="ep-date highlight" data-col="pub">29 Sep 2024</span>
       <span class="ep-date" data-col="played">29 Sep 2024</span>
       <div class="ep-title">
@@ -1088,7 +1150,7 @@
         <a href="transcript_1000671166729.html">Sunday Pick: The UN is speaking up about AI — here&#x27;s what they&#x27;re saying</a>
       </div>
     </li>
-    <li data-pub="1727503500" data-played="0" data-search="what makes a good life? a neuroscientist and a global financial ceo answer | ted intersections ted">
+    <li data-pub="1727503500" data-played="0" data-show="TED" data-search="what makes a good life? a neuroscientist and a global financial ceo answer | ted intersections ted">
       <span class="ep-date highlight" data-col="pub">28 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1096,7 +1158,7 @@
         <a href="transcript_1000671065327.html">What makes a good life? A neuroscientist and a global financial CEO answer | TED Intersections</a>
       </div>
     </li>
-    <li data-pub="1727417100" data-played="0" data-search="can ai preserve your most precious memories? | pau aleikum garcia ted">
+    <li data-pub="1727417100" data-played="0" data-show="TED" data-search="can ai preserve your most precious memories? | pau aleikum garcia ted">
       <span class="ep-date highlight" data-col="pub">27 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1104,7 +1166,7 @@
         <a href="transcript_1000670902935.html">Can AI preserve your most precious memories? | Pau Aleikum Garcia</a>
       </div>
     </li>
-    <li data-pub="1727364459" data-played="0" data-search="break the bad news bubble (part 1) | angus hervey ted">
+    <li data-pub="1727364459" data-played="0" data-show="TED" data-search="break the bad news bubble (part 1) | angus hervey ted">
       <span class="ep-date highlight" data-col="pub">26 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1112,7 +1174,7 @@
         <a href="transcript_1000670808539.html">Break the bad news bubble (Part 1) | Angus Hervey</a>
       </div>
     </li>
-    <li data-pub="1726718464" data-played="1727045878" data-search="how to experience sacred, mystical moments in everyday life | mirabai starr jonathan fields / acast">
+    <li data-pub="1726718464" data-played="1727045878" data-show="Jonathan Fields / Acast" data-search="how to experience sacred, mystical moments in everyday life | mirabai starr jonathan fields / acast">
       <span class="ep-date highlight" data-col="pub">19 Sep 2024</span>
       <span class="ep-date" data-col="played">22 Sep 2024</span>
       <div class="ep-title">
@@ -1120,7 +1182,7 @@
         <a href="transcript_1000670008978.html">How to Experience Sacred, Mystical Moments in Everyday Life | Mirabai Starr</a>
       </div>
     </li>
-    <li data-pub="1726653600" data-played="1727752488" data-search="disruptive change and shifting mindsets around genai morra aarons-mele">
+    <li data-pub="1726653600" data-played="1727752488" data-show="Morra Aarons-Mele" data-search="disruptive change and shifting mindsets around genai morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">18 Sep 2024</span>
       <span class="ep-date" data-col="played">1 Oct 2024</span>
       <div class="ep-title">
@@ -1128,7 +1190,7 @@
         <a href="transcript_1000669919447.html">Disruptive Change and Shifting Mindsets Around GenAI</a>
       </div>
     </li>
-    <li data-pub="1726480800" data-played="1727050150" data-search="how to approach the daunting question: who am i? (w/ brian lowery) ted">
+    <li data-pub="1726480800" data-played="1727050150" data-show="TED" data-search="how to approach the daunting question: who am i? (w/ brian lowery) ted">
       <span class="ep-date highlight" data-col="pub">16 Sep 2024</span>
       <span class="ep-date" data-col="played">23 Sep 2024</span>
       <div class="ep-title">
@@ -1136,7 +1198,7 @@
         <a href="transcript_1000669690677.html">How to approach the daunting question: who am I? (w/ Brian Lowery)</a>
       </div>
     </li>
-    <li data-pub="1726293900" data-played="1727297831" data-search="what makes us human in the age of ai? a psychologist and a technologist answer | ted intersections ted">
+    <li data-pub="1726293900" data-played="1727297831" data-show="TED" data-search="what makes us human in the age of ai? a psychologist and a technologist answer | ted intersections ted">
       <span class="ep-date highlight" data-col="pub">14 Sep 2024</span>
       <span class="ep-date" data-col="played">25 Sep 2024</span>
       <div class="ep-title">
@@ -1144,7 +1206,7 @@
         <a href="transcript_1000669517059.html">What makes us human in the age of AI? A psychologist and a technologist answer | TED Intersections</a>
       </div>
     </li>
-    <li data-pub="1726238134" data-played="0" data-search="909: it&#x27;s time to say goodbye, for now bart campolo">
+    <li data-pub="1726238134" data-played="0" data-show="Bart Campolo" data-search="909: it&#x27;s time to say goodbye, for now bart campolo">
       <span class="ep-date highlight" data-col="pub">13 Sep 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1152,7 +1214,7 @@
         <a href="transcript_1000669453246.html">909: It&#x27;s time to say goodbye, for now</a>
       </div>
     </li>
-    <li data-pub="1725433200" data-played="1767154275" data-search="esther perel rick rubin">
+    <li data-pub="1725433200" data-played="1767154275" data-show="Rick Rubin" data-search="esther perel rick rubin">
       <span class="ep-date highlight" data-col="pub">4 Sep 2024</span>
       <span class="ep-date" data-col="played">31 Dec 2025</span>
       <div class="ep-title">
@@ -1160,7 +1222,7 @@
         <a href="transcript_1000668281764.html">Esther Perel</a>
       </div>
     </li>
-    <li data-pub="1724666400" data-played="0" data-search="how to be less cynical (w/ jamil zaki) ted">
+    <li data-pub="1724666400" data-played="0" data-show="TED" data-search="how to be less cynical (w/ jamil zaki) ted">
       <span class="ep-date highlight" data-col="pub">26 Aug 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1168,7 +1230,7 @@
         <a href="transcript_1000666639187.html">How to be less cynical (w/ Jamil Zaki)</a>
       </div>
     </li>
-    <li data-pub="1724644800" data-played="1725071736" data-search="what dei gets wrong — and how to do it right | paolo gaudiano ted">
+    <li data-pub="1724644800" data-played="1725071736" data-show="TED" data-search="what dei gets wrong — and how to do it right | paolo gaudiano ted">
       <span class="ep-date highlight" data-col="pub">26 Aug 2024</span>
       <span class="ep-date" data-col="played">31 Aug 2024</span>
       <div class="ep-title">
@@ -1176,7 +1238,7 @@
         <a href="transcript_1000666017609.html">What DEI gets wrong — and how to do it right | Paolo Gaudiano</a>
       </div>
     </li>
-    <li data-pub="1724341724" data-played="0" data-search="tested (ep 1): the choice npr">
+    <li data-pub="1724341724" data-played="0" data-show="NPR" data-search="tested (ep 1): the choice npr">
       <span class="ep-date highlight" data-col="pub">22 Aug 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1184,7 +1246,7 @@
         <a href="transcript_1000666258419.html">Tested (Ep 1): The Choice</a>
       </div>
     </li>
-    <li data-pub="1723003200" data-played="0" data-search="kate bennis - deeply heard and seen scott j. allen">
+    <li data-pub="1723003200" data-played="0" data-show="Scott J. Allen" data-search="kate bennis - deeply heard and seen scott j. allen">
       <span class="ep-date highlight" data-col="pub">7 Aug 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1192,7 +1254,7 @@
         <a href="transcript_1000664556261.html">Kate Bennis - Deeply Heard and Seen</a>
       </div>
     </li>
-    <li data-pub="1722831300" data-played="0" data-search="part 1: a million little losses pushkin industries">
+    <li data-pub="1722831300" data-played="0" data-show="Pushkin Industries" data-search="part 1: a million little losses pushkin industries">
       <span class="ep-date highlight" data-col="pub">5 Aug 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1200,7 +1262,7 @@
         <a href="transcript_1000663597604.html">Part 1: A Million Little Losses</a>
       </div>
     </li>
-    <li data-pub="1722322800" data-played="0" data-search="you might also like: the confessions of anthony raimondi gimlet">
+    <li data-pub="1722322800" data-played="0" data-show="Gimlet" data-search="you might also like: the confessions of anthony raimondi gimlet">
       <span class="ep-date highlight" data-col="pub">30 Jul 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1208,7 +1270,7 @@
         <a href="transcript_1000663766182.html">You Might Also Like: The Confessions of Anthony Raimondi</a>
       </div>
     </li>
-    <li data-pub="1721134800" data-played="1728013413" data-search="151. get hired: how the right communication can advance your career matt abrahams, think fast talk smart">
+    <li data-pub="1721134800" data-played="1728013413" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="151. get hired: how the right communication can advance your career matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">16 Jul 2024</span>
       <span class="ep-date" data-col="played">4 Oct 2024</span>
       <div class="ep-title">
@@ -1216,7 +1278,7 @@
         <a href="transcript_1000662407480.html">151. Get Hired: How the Right Communication Can Advance Your Career</a>
       </div>
     </li>
-    <li data-pub="1721026859" data-played="1722125431" data-search="5 strategies to help you cope with a nagging feeling of dread npr">
+    <li data-pub="1721026859" data-played="1722125431" data-show="NPR" data-search="5 strategies to help you cope with a nagging feeling of dread npr">
       <span class="ep-date highlight" data-col="pub">15 Jul 2024</span>
       <span class="ep-date" data-col="played">28 Jul 2024</span>
       <div class="ep-title">
@@ -1224,7 +1286,7 @@
         <a href="transcript_1000661572831.html">5 strategies to help you cope with a nagging feeling of dread</a>
       </div>
     </li>
-    <li data-pub="1720076400" data-played="0" data-search="avoid these 6 sunscreen mistakes npr">
+    <li data-pub="1720076400" data-played="0" data-show="NPR" data-search="avoid these 6 sunscreen mistakes npr">
       <span class="ep-date highlight" data-col="pub">4 Jul 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1232,7 +1294,7 @@
         <a href="transcript_1000661064083.html">Avoid these 6 sunscreen mistakes</a>
       </div>
     </li>
-    <li data-pub="1719925200" data-played="0" data-search="149. rethinks: how to take risks in your communication, relationships, and career matt abrahams, think fast talk smart">
+    <li data-pub="1719925200" data-played="0" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="149. rethinks: how to take risks in your communication, relationships, and career matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">2 Jul 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1240,7 +1302,7 @@
         <a href="transcript_1000660913616.html">149. Rethinks: How to Take Risks in Your Communication, Relationships, and Career</a>
       </div>
     </li>
-    <li data-pub="1719593006" data-played="0" data-search="907: what are the limits of our commitments to others? bart campolo">
+    <li data-pub="1719593006" data-played="0" data-show="Bart Campolo" data-search="907: what are the limits of our commitments to others? bart campolo">
       <span class="ep-date highlight" data-col="pub">28 Jun 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1248,7 +1310,7 @@
         <a href="transcript_1000660573718.html">907: What are the limits of our commitments to others?</a>
       </div>
     </li>
-    <li data-pub="1718903820" data-played="0" data-search="the restorative power of love with felicia murrell center for action and contemplation">
+    <li data-pub="1718903820" data-played="0" data-show="Center for Action and Contemplation" data-search="the restorative power of love with felicia murrell center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">20 Jun 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1256,7 +1318,7 @@
         <a href="transcript_1000659663966.html">The Restorative Power of Love With Felicia Murrell</a>
       </div>
     </li>
-    <li data-pub="1717999260" data-played="0" data-search="dialogue 6: the prayer in ordinary life center for action and contemplation">
+    <li data-pub="1717999260" data-played="0" data-show="Center for Action and Contemplation" data-search="dialogue 6: the prayer in ordinary life center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">10 Jun 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1264,7 +1326,7 @@
         <a href="transcript_1000658417151.html">Dialogue 6: The Prayer in Ordinary Life</a>
       </div>
     </li>
-    <li data-pub="1717696800" data-played="0" data-search="janine benyus and azita ardakani walton — on nature&#x27;s wisdom for humanity on being studios">
+    <li data-pub="1717696800" data-played="0" data-show="On Being Studios" data-search="janine benyus and azita ardakani walton — on nature&#x27;s wisdom for humanity on being studios">
       <span class="ep-date highlight" data-col="pub">6 Jun 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1272,7 +1334,7 @@
         <a href="transcript_1000658081068.html">Janine Benyus and Azita Ardakani Walton — On Nature&#x27;s Wisdom for Humanity</a>
       </div>
     </li>
-    <li data-pub="1716793259" data-played="0" data-search="summer fun on a budget npr">
+    <li data-pub="1716793259" data-played="0" data-show="NPR" data-search="summer fun on a budget npr">
       <span class="ep-date highlight" data-col="pub">27 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1280,7 +1342,7 @@
         <a href="transcript_1000656574824.html">Summer fun on a budget</a>
       </div>
     </li>
-    <li data-pub="1716789900" data-played="0" data-search="how to break down barriers and not accept limits | candace parker candace parker">
+    <li data-pub="1716789900" data-played="0" data-show="Candace Parker" data-search="how to break down barriers and not accept limits | candace parker candace parker">
       <span class="ep-date highlight" data-col="pub">27 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1288,7 +1350,7 @@
         <a href="transcript_1000547923355.html">How to break down barriers and not accept limits | Candace Parker</a>
       </div>
     </li>
-    <li data-pub="1716375758" data-played="1718495302" data-search="is your team keeping you up at night? harvard business review">
+    <li data-pub="1716375758" data-played="1718495302" data-show="Harvard Business Review" data-search="is your team keeping you up at night? harvard business review">
       <span class="ep-date highlight" data-col="pub">22 May 2024</span>
       <span class="ep-date" data-col="played">15 Jun 2024</span>
       <div class="ep-title">
@@ -1296,7 +1358,7 @@
         <a href="transcript_1000656387226.html">Is Your Team Keeping You Up at Night?</a>
       </div>
     </li>
-    <li data-pub="1716210660" data-played="0" data-search="the way of a pilgrim: session 5 center for action and contemplation">
+    <li data-pub="1716210660" data-played="0" data-show="Center for Action and Contemplation" data-search="the way of a pilgrim: session 5 center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">20 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1304,7 +1366,7 @@
         <a href="transcript_1000656145161.html">The Way of a Pilgrim: Session 5</a>
       </div>
     </li>
-    <li data-pub="1715899187" data-played="0" data-search="as antisemitism grows, it is easier to condemn than define npr">
+    <li data-pub="1715899187" data-played="0" data-show="NPR" data-search="as antisemitism grows, it is easier to condemn than define npr">
       <span class="ep-date highlight" data-col="pub">16 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1312,7 +1374,7 @@
         <a href="transcript_1000655857750.html">As antisemitism grows, it is easier to condemn than define</a>
       </div>
     </li>
-    <li data-pub="1715638728" data-played="1718505431" data-search="have the new weight-loss drugs changed what it means to be body positive? npr">
+    <li data-pub="1715638728" data-played="1718505431" data-show="NPR" data-search="have the new weight-loss drugs changed what it means to be body positive? npr">
       <span class="ep-date highlight" data-col="pub">13 May 2024</span>
       <span class="ep-date" data-col="played">16 Jun 2024</span>
       <div class="ep-title">
@@ -1320,7 +1382,7 @@
         <a href="transcript_1000655474566.html">Have the new weight-loss drugs changed what it means to be body positive?</a>
       </div>
     </li>
-    <li data-pub="1715580060" data-played="0" data-search="dialogue 4: the prayer takes hold center for action and contemplation">
+    <li data-pub="1715580060" data-played="0" data-show="Center for Action and Contemplation" data-search="dialogue 4: the prayer takes hold center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">13 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1328,7 +1390,7 @@
         <a href="transcript_1000655379966.html">Dialogue 4: The Prayer Takes Hold</a>
       </div>
     </li>
-    <li data-pub="1714975260" data-played="0" data-search="the way of a pilgrim: session 4 center for action and contemplation">
+    <li data-pub="1714975260" data-played="0" data-show="Center for Action and Contemplation" data-search="the way of a pilgrim: session 4 center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">6 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1336,7 +1398,7 @@
         <a href="transcript_1000654639692.html">The Way of a Pilgrim: Session 4</a>
       </div>
     </li>
-    <li data-pub="1714716720" data-played="0" data-search="sacred activism with alison mccrary center for action and contemplation">
+    <li data-pub="1714716720" data-played="0" data-show="Center for Action and Contemplation" data-search="sacred activism with alison mccrary center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">3 May 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1344,7 +1406,7 @@
         <a href="transcript_1000654396267.html">Sacred Activism With Alison McCrary</a>
       </div>
     </li>
-    <li data-pub="1714460400" data-played="0" data-search="5 minute walk &amp; talk: writer kelly corrigan on making movement breaks productive npr">
+    <li data-pub="1714460400" data-played="0" data-show="NPR" data-search="5 minute walk &amp; talk: writer kelly corrigan on making movement breaks productive npr">
       <span class="ep-date highlight" data-col="pub">30 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1352,7 +1414,7 @@
         <a href="transcript_1000654017037.html">5 minute walk &amp; talk: Writer Kelly Corrigan on making movement breaks productive</a>
       </div>
     </li>
-    <li data-pub="1714433100" data-played="0" data-search="marilyn mcentyre: silence, words, and telling the truth cassidy hall, kevin johnson, carl mccolman">
+    <li data-pub="1714433100" data-played="0" data-show="Cassidy Hall, Kevin Johnson, Carl McColman" data-search="marilyn mcentyre: silence, words, and telling the truth cassidy hall, kevin johnson, carl mccolman">
       <span class="ep-date highlight" data-col="pub">29 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1360,7 +1422,7 @@
         <a href="transcript_1000653988580.html">Marilyn McEntyre: Silence, Words, and Telling the Truth</a>
       </div>
     </li>
-    <li data-pub="1713985560" data-played="0" data-search="introducing | beyond all repair gimlet">
+    <li data-pub="1713985560" data-played="0" data-show="Gimlet" data-search="introducing | beyond all repair gimlet">
       <span class="ep-date highlight" data-col="pub">24 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1368,7 +1430,7 @@
         <a href="transcript_1000653495067.html">Introducing | Beyond All Repair</a>
       </div>
     </li>
-    <li data-pub="1713844800" data-played="1714361990" data-search="kara swisher on speaking truth to power ted">
+    <li data-pub="1713844800" data-played="1714361990" data-show="TED" data-search="kara swisher on speaking truth to power ted">
       <span class="ep-date highlight" data-col="pub">23 Apr 2024</span>
       <span class="ep-date" data-col="played">29 Apr 2024</span>
       <div class="ep-title">
@@ -1376,7 +1438,7 @@
         <a href="transcript_1000652529570.html">Kara Swisher on speaking truth to power</a>
       </div>
     </li>
-    <li data-pub="1713620738" data-played="0" data-search="904: cosmogenesis, with brian swimme bart campolo">
+    <li data-pub="1713620738" data-played="0" data-show="Bart Campolo" data-search="904: cosmogenesis, with brian swimme bart campolo">
       <span class="ep-date highlight" data-col="pub">20 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1384,7 +1446,7 @@
         <a href="transcript_1000653059309.html">904: Cosmogenesis, with Brian Swimme</a>
       </div>
     </li>
-    <li data-pub="1713549660" data-played="0" data-search="consecrating chaos with rev. otis moss iii center for action and contemplation">
+    <li data-pub="1713549660" data-played="0" data-show="Center for Action and Contemplation" data-search="consecrating chaos with rev. otis moss iii center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">19 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1392,7 +1454,7 @@
         <a href="transcript_1000653003928.html">Consecrating Chaos With Rev. Otis Moss III</a>
       </div>
     </li>
-    <li data-pub="1713355200" data-played="0" data-search="are you and your employer in an abusive relationship? morra aarons-mele">
+    <li data-pub="1713355200" data-played="0" data-show="Morra Aarons-Mele" data-search="are you and your employer in an abusive relationship? morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">17 Apr 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1400,7 +1462,7 @@
         <a href="transcript_1000652744122.html">Are You And Your Employer In An Abusive Relationship?</a>
       </div>
     </li>
-    <li data-pub="1712635200" data-played="1714346432" data-search="how to make the most of your twenties with meg jay ted">
+    <li data-pub="1712635200" data-played="1714346432" data-show="TED" data-search="how to make the most of your twenties with meg jay ted">
       <span class="ep-date highlight" data-col="pub">9 Apr 2024</span>
       <span class="ep-date" data-col="played">28 Apr 2024</span>
       <div class="ep-title">
@@ -1408,7 +1470,7 @@
         <a href="transcript_1000651798527.html">How to make the most of your twenties with Meg Jay</a>
       </div>
     </li>
-    <li data-pub="1712142000" data-played="1714611858" data-search="think your family background doesn’t affect you at work? think again morra aarons-mele">
+    <li data-pub="1712142000" data-played="1714611858" data-show="Morra Aarons-Mele" data-search="think your family background doesn’t affect you at work? think again morra aarons-mele">
       <span class="ep-date highlight" data-col="pub">3 Apr 2024</span>
       <span class="ep-date" data-col="played">2 May 2024</span>
       <div class="ep-title">
@@ -1416,7 +1478,7 @@
         <a href="transcript_1000651297625.html">Think Your Family Background Doesn’t Affect You At Work? Think Again</a>
       </div>
     </li>
-    <li data-pub="1711807564" data-played="0" data-search="shinzen young | surface to source. shinzen young">
+    <li data-pub="1711807564" data-played="0" data-show="Shinzen Young" data-search="shinzen young | surface to source. shinzen young">
       <span class="ep-date highlight" data-col="pub">30 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1424,7 +1486,7 @@
         <a href="transcript_1000650926853.html">Shinzen Young | Surface to Source.</a>
       </div>
     </li>
-    <li data-pub="1711512000" data-played="1711686867" data-search="the best of recommendations ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
+    <li data-pub="1711512000" data-played="1711686867" data-show="TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee" data-search="the best of recommendations ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
       <span class="ep-date highlight" data-col="pub">27 Mar 2024</span>
       <span class="ep-date" data-col="played">29 Mar 2024</span>
       <div class="ep-title">
@@ -1432,7 +1494,7 @@
         <a href="transcript_1000650571631.html">The Best Of Recommendations</a>
       </div>
     </li>
-    <li data-pub="1711346460" data-played="0" data-search="the way of a pilgrim: session 1 center for action and contemplation">
+    <li data-pub="1711346460" data-played="0" data-show="Center for Action and Contemplation" data-search="the way of a pilgrim: session 1 center for action and contemplation">
       <span class="ep-date highlight" data-col="pub">25 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1440,7 +1502,7 @@
         <a href="transcript_1000650325753.html">The Way of a Pilgrim: Session 1</a>
       </div>
     </li>
-    <li data-pub="1711195173" data-played="0" data-search="thich nhat hanh | resting in god thich nhat hanh">
+    <li data-pub="1711195173" data-played="0" data-show="Thich Nhat Hanh" data-search="thich nhat hanh | resting in god thich nhat hanh">
       <span class="ep-date highlight" data-col="pub">23 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1448,7 +1510,7 @@
         <a href="transcript_1000650200119.html">Thich Nhat Hanh | Resting in God</a>
       </div>
     </li>
-    <li data-pub="1710943707" data-played="0" data-search="the best of after hours - tiktok &amp; sports ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
+    <li data-pub="1710943707" data-played="0" data-show="TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee" data-search="the best of after hours - tiktok &amp; sports ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
       <span class="ep-date highlight" data-col="pub">20 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1456,7 +1518,7 @@
         <a href="transcript_1000649874587.html">The Best Of After Hours - TikTok &amp; Sports</a>
       </div>
     </li>
-    <li data-pub="1710587969" data-played="0" data-search="pravrajika divyanandaprana | decoding happiness pravrajika divyanandaprana">
+    <li data-pub="1710587969" data-played="0" data-show="Pravrajika Divyanandaprana" data-search="pravrajika divyanandaprana | decoding happiness pravrajika divyanandaprana">
       <span class="ep-date highlight" data-col="pub">16 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1464,7 +1526,7 @@
         <a href="transcript_1000649410514.html">Pravrajika Divyanandaprana | Decoding Happiness</a>
       </div>
     </li>
-    <li data-pub="1710302400" data-played="0" data-search="march 13, 2024 ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
+    <li data-pub="1710302400" data-played="0" data-show="TED Audio Collective / Youngme Moon, Mihir Desai, &amp; Felix Oberholzer-Gee" data-search="march 13, 2024 ted audio collective / youngme moon, mihir desai, &amp; felix oberholzer-gee">
       <span class="ep-date highlight" data-col="pub">13 Mar 2024</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1472,7 +1534,7 @@
         <a href="transcript_1000649003217.html">March 13, 2024</a>
       </div>
     </li>
-    <li data-pub="1703120033" data-played="0" data-search="oprah&#x27;s done with the shame.  the new weight loss drugs. npr">
+    <li data-pub="1703120033" data-played="0" data-show="NPR" data-search="oprah&#x27;s done with the shame.  the new weight loss drugs. npr">
       <span class="ep-date highlight" data-col="pub">21 Dec 2023</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1480,7 +1542,7 @@
         <a href="transcript_1000639277147.html">Oprah&#x27;s Done with the Shame.  The New Weight Loss Drugs.</a>
       </div>
     </li>
-    <li data-pub="1700200800" data-played="0" data-search="tim cook: what it takes to run apple, the world’s largest company bbc sounds">
+    <li data-pub="1700200800" data-played="0" data-show="BBC Sounds" data-search="tim cook: what it takes to run apple, the world’s largest company bbc sounds">
       <span class="ep-date highlight" data-col="pub">17 Nov 2023</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1488,7 +1550,7 @@
         <a href="transcript_1000635036014.html">Tim Cook: What it takes to run Apple, the world’s largest company</a>
       </div>
     </li>
-    <li data-pub="1698811200" data-played="0" data-search="together for 20 years — but living apart? ted">
+    <li data-pub="1698811200" data-played="0" data-show="TED" data-search="together for 20 years — but living apart? ted">
       <span class="ep-date highlight" data-col="pub">1 Nov 2023</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1496,7 +1558,7 @@
         <a href="transcript_1000633260766.html">Together for 20 years — but living apart?</a>
       </div>
     </li>
-    <li data-pub="1696392000" data-played="0" data-search="dr. randal pinkett - data-driven dei scott j. allen">
+    <li data-pub="1696392000" data-played="0" data-show="Scott J. Allen" data-search="dr. randal pinkett - data-driven dei scott j. allen">
       <span class="ep-date highlight" data-col="pub">4 Oct 2023</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1504,7 +1566,7 @@
         <a href="transcript_1000630129003.html">Dr. Randal Pinkett - Data-Driven DEI</a>
       </div>
     </li>
-    <li data-pub="1670263200" data-played="1745213062" data-search="esther perel: what makes relationships thrive sarah grynberg">
+    <li data-pub="1670263200" data-played="1745213062" data-show="Sarah Grynberg" data-search="esther perel: what makes relationships thrive sarah grynberg">
       <span class="ep-date highlight" data-col="pub">5 Dec 2022</span>
       <span class="ep-date" data-col="played">21 Apr 2025</span>
       <div class="ep-title">
@@ -1512,7 +1574,7 @@
         <a href="transcript_1000588913177.html">Esther Perel: What Makes Relationships Thrive</a>
       </div>
     </li>
-    <li data-pub="1642504878" data-played="0" data-search="how data analytics can help advance dei knowledge at wharton">
+    <li data-pub="1642504878" data-played="0" data-show="Knowledge at Wharton" data-search="how data analytics can help advance dei knowledge at wharton">
       <span class="ep-date highlight" data-col="pub">18 Jan 2022</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1520,7 +1582,7 @@
         <a href="transcript_1000560827341.html">How Data Analytics Can Help Advance DEI</a>
       </div>
     </li>
-    <li data-pub="1634529600" data-played="1781223944" data-search="when will i get over my breakup? ted">
+    <li data-pub="1634529600" data-played="1781223944" data-show="TED" data-search="when will i get over my breakup? ted">
       <span class="ep-date highlight" data-col="pub">18 Oct 2021</span>
       <span class="ep-date" data-col="played">12 Jun 2026</span>
       <div class="ep-title">
@@ -1528,7 +1590,7 @@
         <a href="transcript_1000538888282.html">When will I get over my breakup?</a>
       </div>
     </li>
-    <li data-pub="1618304400" data-played="1720158956" data-search="your success probably didn’t come from merit alone new york times opinion">
+    <li data-pub="1618304400" data-played="1720158956" data-show="New York Times Opinion" data-search="your success probably didn’t come from merit alone new york times opinion">
       <span class="ep-date highlight" data-col="pub">13 Apr 2021</span>
       <span class="ep-date" data-col="played">5 Jul 2024</span>
       <div class="ep-title">
@@ -1536,7 +1598,7 @@
         <a href="transcript_1000516925735.html">Your Success Probably Didn’t Come From Merit Alone</a>
       </div>
     </li>
-    <li data-pub="1598580000" data-played="0" data-search="18. managing in the moment: how to get comfortable with being uncomfortable matt abrahams, think fast talk smart">
+    <li data-pub="1598580000" data-played="0" data-show="Matt Abrahams, Think Fast Talk Smart" data-search="18. managing in the moment: how to get comfortable with being uncomfortable matt abrahams, think fast talk smart">
       <span class="ep-date highlight" data-col="pub">28 Aug 2020</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1544,7 +1606,7 @@
         <a href="transcript_1000489374709.html">18. Managing in the Moment: How to Get Comfortable with Being Uncomfortable</a>
       </div>
     </li>
-    <li data-pub="1592316025" data-played="0" data-search="megan rapinoe on leading — on and off the field harvard business review">
+    <li data-pub="1592316025" data-played="0" data-show="Harvard Business Review" data-search="megan rapinoe on leading — on and off the field harvard business review">
       <span class="ep-date highlight" data-col="pub">16 Jun 2020</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1552,7 +1614,7 @@
         <a href="transcript_1000478172659.html">Megan Rapinoe on Leading — On and Off the Field</a>
       </div>
     </li>
-    <li data-pub="1590010079" data-played="0" data-search="&#x27;i release you, fear&#x27; the new york times">
+    <li data-pub="1590010079" data-played="0" data-show="The New York Times" data-search="&#x27;i release you, fear&#x27; the new york times">
       <span class="ep-date highlight" data-col="pub">20 May 2020</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1560,7 +1622,7 @@
         <a href="transcript_1000475238974.html">&#x27;I Release You, Fear&#x27;</a>
       </div>
     </li>
-    <li data-pub="1587571678" data-played="0" data-search="‘you don’t take dictation. you find the truth.’ the new york times">
+    <li data-pub="1587571678" data-played="0" data-show="The New York Times" data-search="‘you don’t take dictation. you find the truth.’ the new york times">
       <span class="ep-date highlight" data-col="pub">22 Apr 2020</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1568,7 +1630,7 @@
         <a href="transcript_1000472304063.html">‘You Don’t Take Dictation. You Find the Truth.’</a>
       </div>
     </li>
-    <li data-pub="1586455503" data-played="1727208620" data-search="david steindl-rast — how to be grateful in every moment (but not for everything) on being studios">
+    <li data-pub="1586455503" data-played="1727208620" data-show="On Being Studios" data-search="david steindl-rast — how to be grateful in every moment (but not for everything) on being studios">
       <span class="ep-date highlight" data-col="pub">9 Apr 2020</span>
       <span class="ep-date" data-col="played">24 Sep 2024</span>
       <div class="ep-title">
@@ -1576,7 +1638,7 @@
         <a href="transcript_1000471010594.html">David Steindl-Rast — How to Be Grateful in Every Moment (But Not for Everything)</a>
       </div>
     </li>
-    <li data-pub="1570197435" data-played="0" data-search="melinda gates on fighting for gender equality harvard business review">
+    <li data-pub="1570197435" data-played="0" data-show="Harvard Business Review" data-search="melinda gates on fighting for gender equality harvard business review">
       <span class="ep-date highlight" data-col="pub">4 Oct 2019</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1584,7 +1646,7 @@
         <a href="transcript_1000452289350.html">Melinda Gates on Fighting for Gender Equality</a>
       </div>
     </li>
-    <li data-pub="1519946987" data-played="0" data-search="introducing: change agent the new york times">
+    <li data-pub="1519946987" data-played="0" data-show="The New York Times" data-search="introducing: change agent the new york times">
       <span class="ep-date highlight" data-col="pub">1 Mar 2018</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1592,7 +1654,7 @@
         <a href="transcript_1000404443096.html">Introducing: Change Agent</a>
       </div>
     </li>
-    <li data-pub="1519857249" data-played="0" data-search="the talk the new york times">
+    <li data-pub="1519857249" data-played="0" data-show="The New York Times" data-search="the talk the new york times">
       <span class="ep-date highlight" data-col="pub">28 Feb 2018</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1600,7 +1662,7 @@
         <a href="transcript_1000404244287.html">The Talk</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000680248760 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000680248760 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1608,7 +1670,7 @@
         <a href="transcript_1000680248760.html">Episode 1000680248760</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000678855924 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000678855924 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1616,7 +1678,7 @@
         <a href="transcript_1000678855924.html">Episode 1000678855924</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000698242790 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000698242790 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1624,7 +1686,7 @@
         <a href="transcript_1000698242790.html">Episode 1000698242790</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000678618011 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000678618011 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1632,7 +1694,7 @@
         <a href="transcript_1000678618011.html">Episode 1000678618011</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000722362048 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000722362048 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1640,7 +1702,7 @@
         <a href="transcript_1000722362048.html">Episode 1000722362048</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000700366643 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000700366643 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1648,7 +1710,7 @@
         <a href="transcript_1000700366643.html">Episode 1000700366643</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000668593545 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000668593545 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1656,7 +1718,7 @@
         <a href="transcript_1000668593545.html">Episode 1000668593545</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000676193487 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000676193487 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1664,7 +1726,7 @@
         <a href="transcript_1000676193487.html">Episode 1000676193487</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000375334486 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000375334486 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1672,7 +1734,7 @@
         <a href="transcript_1000375334486.html">Episode 1000375334486</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000681116217 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000681116217 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1680,7 +1742,7 @@
         <a href="transcript_1000681116217.html">Episode 1000681116217</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000670150840 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000670150840 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1688,7 +1750,7 @@
         <a href="transcript_1000670150840.html">Episode 1000670150840</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000679459770 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000679459770 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1696,7 +1758,7 @@
         <a href="transcript_1000679459770.html">Episode 1000679459770</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000669414948 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000669414948 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1704,7 +1766,7 @@
         <a href="transcript_1000669414948.html">Episode 1000669414948</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000677882145 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000677882145 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1712,7 +1774,7 @@
         <a href="transcript_1000677882145.html">Episode 1000677882145</a>
       </div>
     </li>
-    <li data-pub="0" data-played="0" data-search="episode 1000692150726 podcast transcript">
+    <li data-pub="0" data-played="0" data-show="Podcast Transcript" data-search="episode 1000692150726 podcast transcript">
       <span class="ep-date highlight" data-col="pub">—</span>
       <span class="ep-date" data-col="played">—</span>
       <div class="ep-title">
@@ -1741,12 +1803,18 @@
       const list = document.getElementById('ep-list');
       const items = Array.from(list.querySelectorAll('li'));
       items.sort((a, b) => {
+        if (col === 'show') {
+          const cmp = (a.dataset.show || '').localeCompare(b.dataset.show || '');
+          if (cmp !== 0) return cmp;
+          return (parseInt(b.dataset.pub) || 0) - (parseInt(a.dataset.pub) || 0);
+        }
         const av = parseInt(a.dataset[col]) || 0;
         const bv = parseInt(b.dataset[col]) || 0;
         return bv - av;
       });
       items.forEach(li => {
-        li.querySelector('.ep-date[data-col="' + col + '"]').classList.add('highlight');
+        const dateCell = li.querySelector('.ep-date[data-col="' + col + '"]');
+        if (dateCell) dateCell.classList.add('highlight');
         list.appendChild(li);
       });
       filterList();
@@ -1754,9 +1822,11 @@
 
     function filterList() {
       const q = document.getElementById('search').value.toLowerCase();
+      const show = document.getElementById('show-filter').value;
       document.querySelectorAll('#ep-list li').forEach(li => {
-        const text = li.dataset.search;
-        li.classList.toggle('hidden', q.length > 0 && !text.includes(q));
+        const matchesText = q.length === 0 || li.dataset.search.includes(q);
+        const matchesShow = show === '' || li.dataset.show === show;
+        li.classList.toggle('hidden', !(matchesText && matchesShow));
       });
     }
   </script>
