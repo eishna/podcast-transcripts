@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">Arthur Brooks</p>
+    <p class="eyebrow">Office Hours with Arthur Brooks</p>
     <h1>Stop Trying to be Perfect</h1>
-    <p class="meta">11 May 2026 &middot; 10 paragraphs &middot; 8,422 words</p>
+    <p class="meta">11 May 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Sometimes, the most insidious thing someone can tell you to make you feel better is the age-old phrase, “but you’re perfect!” While research suggests this may ease emotional pain temporarily, it might actually be holding you back from growth and, consequently, satisfaction.</p><p>In this episode of Office Hours, I explore why we avoid uncomfortable truths when feeling down, and why the better path towards fulfillment is honest self-acceptance—embracing your imperfections, and taking on the challenge to improve.</p><p>—</p><p>Brought to you by:</p><p>• Noble Mobile—With Noble, there is only one plan: The No-Bull Plan. It’s simple. It’s transparent. And if you use less data, you get cash back. Get an exclusive offer at: https://noblemobile.com/arthurbrooks</p><p>—</p><p>Where to find Arthur Brooks:</p><p>• Website: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://arthurbrooks.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• In-person Retreats: https://retreats.arthurbrooks.com/</p><p>• Newsletter: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.arthurbrooks.com/newsletter⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• X: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://x.com/arthurbrooks⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.instagram.com/arthurcbrooks/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• Facebook: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.facebook.com/ArthurBrooks/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• YouTube: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.youtube.com/channel/UCGuyFRjJQFGCKzfHTBvWM6A⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• LinkedIn: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.linkedin.com/in/arthur-c-brooks/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>• Email: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠officehours@arthurbrooks.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>—</p><p>Timestamps:</p><p>(00:00) Intro</p><p>(06:50) The psychology of self-enhancement bias</p><p>(10:39) Who suffers most from self-enhancement bias</p><p>(15:50) Why we protect others with comforting lies</p><p>(17:16) What the research shows about self-enhancement bias</p><p>(22:57) #1: You’re not perfect but you’re normal</p><p>(25:37) #2: Accept yourself</p><p>(27:05) #3: Work to improve</p><p>(30:03) #4: Don’t blame other people</p><p>(32:05) #5: Reframe imperfections as puzzles</p><p>(35:48) Q&amp;A: People pleasing and happiness</p><p>(37:33) Q&amp;A: Finding time for happiness in a busy life</p><p>(39:24) Q&amp;A: Teaching happiness habits to young children</p><p>—</p><p>Referenced:</p><p>• The Meaning of Your Life: Finding Purpose in an Age of Emptiness: themeaningofyourlife.com</p><p>• Meaning Membership: https://hub.arthurbrooks.com/the-meaning-membership</p><p>• The Happiness Scale: https://learn.arthurbrooks.com/the-happiness-scale</p><p>• The Pursuit of Happiness with Arthur Brooks: https://www.thefp.com/s/the-pursuit-of-happiness-with-arthur</p><p>• I&#x27;m OK--You&#x27;re OK: The Pioneering and Bestselling Self-Help Guide: https://www.amazon.com/Im-OK-Youre-OK-Thomas-Harris/dp/0060724277</p><p>• Taking time seriously. A theory of socioemotional selectivity: https://pubmed.ncbi.nlm.nih.gov/10199217</p><p>• Comparative perceptions of driver ability--a confirmation and expansion: https://pubmed.ncbi.nlm.nih.gov/3730094</p><p>• The Illusion of Moral Superiority: https://pmc.ncbi.nlm.nih.gov/articles/PMC5641986</p><p>• Age and the better‐than‐average effect: https://psycnet.apa.org/record/2011-10557-008</p><p>• The dorsal anterior cingulate cortex is selective for pain: Results from large-scale reverse inference: https://pubmed.ncbi.nlm.nih.gov/26582792</p><p>• ...References continued at: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.arthurbrooks.com/office-hours⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</p><p>—</p><p>Production and marketing by ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://penname.co/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/stop-trying-to-be-perfect/id1832119842?i=1000767180609" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">10 paragraphs &middot; 8,422 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:00</span><p class="text">You may be under the illusion that it&#x27;s a good idea to look in the mirror and say, you&#x27;re perfect just the way you are. That&#x27;s a problem. If you can&#x27;t change to be better because you&#x27;re as good as you could possibly be, you&#x27;re perfect right now, then the conclusion that the world is all screwed up and tilted against you is going to create a whole lot of bitterness and resentment and helplessness. So we face a dilemma, don&#x27;t we? We want to feel better and make other people feel better, but people&#x27;s tendency to do so through self-enhancement and self-esteem boosting is a short-lived solution with possibly high and enduring ultimate costs. The truth of the matter is you&#x27;re not perfect and neither am I, and that&#x27;s incredibly good news. Hey, friends, welcome to Office Hours. I&#x27;m Arthur Brooks. This is a show about love and happiness, about how you can have more of both, but just as importantly, how you can become somebody who brings more of these to people that you love, to everybody, as a matter of fact. And one of the things that I try to bring up in the show again and again is the fact that when you become a teacher of happiness, that&#x27;s how you become a happier person on an ongoing and sustained basis. The secret to happiness is learning the science, I believe, but also changing your habits and teaching those ideas to other people. And that&#x27;s really what the show is all about. One of the reasons that I have the show is because I&#x27;m dedicated to lifting people up and bringing them together in bonds of happiness and love. As a scientist, that&#x27;s what I&#x27;m dedicated to my life doing, and I&#x27;d love to have you in the movement with me. So thank you for watching the show. If you&#x27;re a long time viewer, I appreciate it. If you&#x27;re a first time viewer, I hope you enjoy it. In either case, please do share. Share these ideas with other people. You as the teacher, share the podcast, share the link. Bring more people into the movement. If you have any ideas about future shows, you have any ideas or criticisms or corrections, please let us know. OfficeHours at arthurbrooks.com. And don&#x27;t forget to leave a review and comments on Spotify or Apple or wherever you&#x27;re watching this show. Also, while you&#x27;re at it, please do order a copy of my new book, The Meaning of Your Life, Finding Purpose in an Age of Emptiness, which thanks to you is the number one New York Times best seller. I appreciate that. Pick up a second copy for somebody who&#x27;s looking for the meaning in their life, which by the way is everybody. So anyway, thanks to all of you for making the book a success and for making this show a success. It&#x27;s spreading more every week. We have more listeners and viewers every week than we had in the last. Hi friends. I&#x27;m Arthur Brooks.</p></div>
     <div class="para"><span class="ts">2:34</span><p class="text">And I&#x27;m Esther Brooks. Hello. If you&#x27;re married and you and your partner are looking for ways to deepen your relationship, Esther and I have something exciting to share with you. This June at the Modern Elder Academy&#x27;s beautiful ranch in Santa Fe, New Mexico, Esther and I will be leading a three-day in-person retreat for couples. It&#x27;s called The Meaning of Us. My recent work on the science and ancient wisdom of meaning has led me to think more and more about romantic relationships and how they&#x27;re a unique source of meaning in life.</p></div>

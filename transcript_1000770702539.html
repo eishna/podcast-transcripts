@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">TED</p>
+    <p class="eyebrow">ReThinking</p>
     <h1>What is greatness? with Chuck Klosterman</h1>
-    <p class="meta">2 Jun 2026 &middot; 229 paragraphs &middot; 7,040 words</p>
+    <p class="meta">2 Jun 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>What does it take to actually be the greatest of all time? Chuck Klosterman is a cultural critic who studies the lowbrow, taking a closer look at sports, music, and media to discover what it can tell us about society and human behavior. In this episode, Adam challenges Chuck on his controversial take that Tom Brady is not the greatest football player of all time, and the two wrestle with the definition of greatness in the context of modern culture. Chuck also argues that football is headed towards a decline as America’s favorite sport, and invites Adam to reconsider whether or not self-awareness is an advantageous trait.</p><p>Featured guest</p><p>Follow Chuck Klosterman on Facebook and at https://chuckklostermanauthor.com/Buy Chuck&#x27;s book Football</p><p>Connect with the team</p><p>Follow Adam on Instagram, LinkedIn, and at adamgrant.net/Subscribe to Adam’s substack GrantedWatch ReThinking videos on YouTube at TEDAudioCollectiveFollow TED on X, Instagram, Facebook, LinkedIn, and TikTokReThinking is produced by Cosmic Standard. Our Senior Producer is Jessica Glazer, our Engineer is Aja Simpson, our Technical Director is Jacob Winik, and our Executive Producer is Eliza Smith.</p><p>For the full text transcript, visit ted.com/podcasts/rethinking-with-adam-grant-transcripts</p><p>Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/what-is-greatness-with-chuck-klosterman/id1554567118?i=1000770702539" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">229 paragraphs &middot; 7,040 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:00</span><p class="text">I&#x27;m looking at football as art in this book. I&#x27;m really using a lot of the same techniques you would use in criticism about film or whatever, but I&#x27;m applying it to this sport.</p></div>
     <div class="para"><span class="ts">0:09</span><p class="text">So, I am viewing it as art. I am viewing it as a creative endeavor. Hey, everyone, it&#x27;s Adam Grant.</p></div>

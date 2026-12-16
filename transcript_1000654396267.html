@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">Center for Action and Contemplation</p>
+    <p class="eyebrow">The Cosmic We with Barbara Holmes and Donny Bryant</p>
     <h1>Sacred Activism With Alison McCrary</h1>
-    <p class="meta">3 May 2024 &middot; 276 paragraphs &middot; 8,752 words</p>
+    <p class="meta">3 May 2024</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>When was the last time you deeply listened to someone’s story?</p><p>On this episode, Dr. Donny Bryant and Dr. Barbara Holmes are joined in conversation by Alison McCrary exploring the very real impact of how we listen, speak, and show up in the world.</p><p>A former nun and tireless advocate, guest Alison McCrary reminds us, “We’re all called to be holy beings—to be the eyes, ears, heart, and being of God in the world.” How will you embody the eyes, ears, and heart of God in the world today?</p><p>Alison McCrary, a Georgia-born, New Orleans-based social justice lawyer and spiritual worker, bridges justice and spirituality in her work. With roots in the U.S. South, she serves as a transformative justice practitioner, strategist, and mediator. Passionate about healing trauma and repairing harm, Alison is a Spiritual Advisor on Louisiana’s Death Row. Formerly a Catholic nun, she remains active in her parish and indigenous community, advocating for criminal justice reform, environmental justice, human rights, and cultural preservation.</p><p>Resources:</p><p>The transcript for this episode can be found here.</p><p>To learn more about Alison&#x27;s work, visit her website here.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/sacred-activism-with-alison-mccrary/id1579447917?i=1000654396267" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">276 paragraphs &middot; 8,752 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:00</span><p class="text">You&#x27;re listening to a podcast by the Center for Action and Contemplation. To learn more, visit cac.org. And I also believe that contemplative practice for me is advocating for forms of justice that bring healing, forms of justice that build up our communities, forms of justice that address the root causes of harm and oppression, forms of justice that address and shift the cycles of harm from happening, and really working towards reconciliation and accountability that heals, and shifting from punishment to repair and healing, and from control to support for people.</p></div>
     <div class="para"><span class="ts">0:44</span><p class="text">And joining Hands in Beloved Community, and supporting each other on the journey and doing it together. This podcast explores the mystery of relatedness as an organizing principle of the universe and of our lives.</p></div>

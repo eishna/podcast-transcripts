@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">Campside Media / Sony Music Entertainment</p>
+    <p class="eyebrow">Mystic Mother</p>
     <h1>Out Now: Crime Scene Weekly — Unforgettable True Crime Stories</h1>
-    <p class="meta">26 Mar 2026 &middot; 8 paragraphs &middot; 209 words</p>
+    <p class="meta">26 Mar 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>From The Binge, ⁠Crime Scene⁠ plunges you into stories you can’t stop thinking about—revisiting cases that deserve a second look.</p><p>Join Jonathan Hirsch (My Fugitive Dad, Dear Franklin Jones) and investigative reporter Cooper Moll as they crack open overlooked details, challenge the official narrative, and uncover what others missed. Each episode delivers the depth of a true crime mini-series in a single, gripping listen.</p><p>If you’re drawn to unresolved mysteries and stories that stay with you long after they end...this is for you.</p><p>Follow ⁠Crime Scene⁠ wherever you get your podcasts. New episodes every Thursday.</p><p>Subscribers to The Binge+ can listen ad-free, in addition to our network of limited series.</p><p>Learn more about your ad choices. Visit podcastchoices.com/adchoices</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/out-now-crime-scene-weekly-unforgettable-true-crime-stories/id1681146703?i=1000757467239" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">8 paragraphs &middot; 209 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:00</span><p class="text">Welcome to Crime Scene, the new weekly show from The Binge, where we tell you the stories behind the world&#x27;s most unforgettable crimes.</p></div>
     <div class="para"><span class="ts">0:07</span><p class="text">I&#x27;m Jonathan Hirsch. You may know me as the host of My Fugitive Dad, or Dear Franklin Jones, watching you.</p></div>

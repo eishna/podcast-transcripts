@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">Lysa TerKuerst</p>
+    <p class="eyebrow">Therapy and Theology</p>
     <h1>S12 E4 | How To Set Healthy Boundaries Without Damaging Relationships</h1>
-    <p class="meta">30 Apr 2026 &middot; 187 paragraphs &middot; 6,099 words</p>
+    <p class="meta">30 Apr 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Healthy relationships require healthy boundaries — even with family members. While dysfunction or even abuse needs to be addressed, are there instances where we have taken boundaries &quot;too far&quot;?</p><p>In this episode, you&#x27;ll learn:</p><p>When relational boundaries become unhealthy, leading to cutoffs, emotional distance, or family estrangement.How to set boundaries with family members in a way that increases safety, improves communication, and reduces isolation.How to protect your emotional health without attempting to control another person.Links and Resources We Mention in This Episode:</p><p>Fight for your family by downloading 15 Prayers for Your Husband and 15 Prayers for Your Son or Daughter.We’re grateful to the American Association of Christian Counselors for being a yearlong sponsor of Therapy &amp; Theology. Click here to apply for their Youth Mental Health Coach program — a biblically grounded, clinically excellent training to help you support youth facing today’s most common mental health challenges. Go to Compassion.com/Lysa to join us in sponsoring a child through Compassion International today.Capstone Wellness provides residential treatment and custom therapy intensives that retrace hurt to the roots in a Christ-centered environment. Learn more at Capstonewellness.com/proverbs31.Subscribe here to receive new Therapy &amp; Theology episodes straight to your inbox.Want a chance to be featured on Listener Mail? Leave Lysa, Jim, or Joel a message or a question right here.Click here to download a transcript of this episode.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/s12-e4-how-to-set-healthy-boundaries-without-damaging-relationships/id1641587501?i=1000764646143" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">187 paragraphs &middot; 6,099 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:01</span><p class="text">Prayer doesn&#x27;t have to be complicated to be effective. As we equip you to fight for your family on this season of Therapy and Theology, we especially want to help you fight for the people you love most in prayer.</p></div>
     <div class="para"><span class="ts">0:13</span><p class="text">That&#x27;s why we&#x27;re offering you two free resources called 15 Prayers for Your Husband and 15 Prayers for Your Son or Daughter.</p></div>

@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">Lysa TerKeurst</p>
+    <p class="eyebrow">Therapy and Theology</p>
     <h1>S12 E6 | &quot;How To Raise Healthy Kids, Not Just Happy Kids&quot; With Sissy Goff and David Thomas</h1>
-    <p class="meta">11 Jun 2026 &middot; 259 paragraphs &middot; 8,675 words</p>
+    <p class="meta">11 Jun 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Parenting in today&#x27;s world has never felt more overwhelming. Between rising anxiety, social media, and the pressure to get it all right, many Christian parents are wondering: How do I raise resilient, emotionally healthy kids?</p><p>In this episode, featuring counselors Sissy Goff and David Thomas, you&#x27;ll learn:</p><p>Common parenting mistakes that unintentionally undermine a child&#x27;s confidence, capability, and emotional growth.How to discern the difference between healthy struggle and situations that require intervention and support.Practical scripts to use when your child experiences failure and disappointment.Tools for overcoming parental shame and trusting God with your child&#x27;s story.</p><p>Links and Resources We Mention in This Episode:</p><p>Stay connected with Sissy Goff and David Thomas by visiting their website, getting a copy of their new book Capable, and following them on social media.Fight for your family by downloading 15 Prayers for Your Husband and 15 Prayers for Your Son or Daughter.We’re grateful to the American Association of Christian Counselors for being a yearlong sponsor of Therapy &amp; Theology. Click here to apply for their Youth Mental Health Coach program — a biblically grounded, clinically excellent training to help you support youth facing today’s most common mental health challenges. Go to Compassion.com/Lysa to join us in sponsoring a child through Compassion International today.Capstone Wellness provides residential treatment and custom therapy intensives that retrace hurt to the roots in a Christ-centered environment. Learn more at Capstonewellness.com/proverbs31.Subscribe here to receive new Therapy &amp; Theology episodes straight to your inbox.Want a chance to be featured on Listener Mail? Leave Lysa, Jim, or Joel a message or a question right here.Download a transcript of this episode.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/s12-e6-how-to-raise-healthy-kids-not-just-happy-kids-with-sissy-goff-and-david-thomas/id1641587501?i=1000772169890" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">259 paragraphs &middot; 8,675 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:01</span><p class="text">Welcome to Therapy &amp; Theology, where we help you work through what you walk through. I&#x27;m your host, Shea Hill, and I&#x27;m so glad you&#x27;re listening today.</p></div>
     <div class="para"><span class="ts">0:09</span><p class="text">This is our final episode in the Fight For Your Family series we&#x27;ve been in, and I&#x27;m excited to introduce you to some new faces, Sissy Goff and David Thomas.</p></div>

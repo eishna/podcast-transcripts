@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">TED</p>
+    <p class="eyebrow">How to Be a Better Human</p>
     <h1>How you can be more creative by taking a long walk (w/ Craig Mod)</h1>
-    <p class="meta">28 Apr 2025 &middot; 247 paragraphs &middot; 8,076 words</p>
+    <p class="meta">28 Apr 2025</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>What do we gain from a long walk? Craig Mod is a photographer and writer who has done treks and pilgrimages around the world. From the Camino de Santiago to the Old Tōkaidō Road, Craig Mod transforms the simple act of walking into a meditative journey and creative practice. In his new book, Things Become Other Things, Craig chronicles a long distance journey on foot in Japan where he lives. In this conversation, Craig talks about the presence, mindset, and meditation of walking. He talks about the role that boredom plays in sparking creativity and the social conditions that allow for people to have the time, space, and flexibility to pursue their best selves.</p><p>Follow</p><p>Host: Chris Duffy (@chrisiduffy | chrisduffycomedy.com)</p><p>Guest: Craig Mod (Instagram: @craigmod | LinkedIn: @craigmod | Website: craigmod.com)</p><p>Links</p><p>Books by Craig Mod (craigmod.com/books)</p><p>Subscribe to TED</p><p>Instagram: @ted</p><p>YouTube: @TED</p><p>TikTok: @tedtoks</p><p>LinkedIn: @ted-conferences</p><p>Website: ted.com</p><p>Podcasts: ted.com/podcasts</p><p>For the full text transcript, visit go.ted.com/BHTranscripts</p><p>For the full text transcript, visit go.ted.com/BHTranscripts</p><p>Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/how-you-can-be-more-creative-by-taking-a-long-walk-w-craig-mod/id1544098624?i=1000705207095" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">247 paragraphs &middot; 8,076 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:02</span><p class="text">You&#x27;re listening to How to Be a Better Human. I am your host, Chris Duffy, and today we are talking about walking.</p></div>
     <div class="para"><span class="ts">0:08</span><p class="text">Now, I grew up in a family of walkers. Partly that&#x27;s because I grew up in New York City, so if we wanted to go somewhere, we were walking or we were taking public transportation.</p></div>

@@ -91,15 +91,89 @@
       white-space: nowrap;
     }
     .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <p class="eyebrow">TED</p>
+    <p class="eyebrow">Fixable</p>
     <h1>How to stop checking your email, avoid burnout, and build better stress habits (w/ Master Fixer Kelly McGonigal)</h1>
-    <p class="meta">11 May 2026 &middot; 36 paragraphs &middot; 4,449 words</p>
+    <p class="meta">11 May 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>You can’t avoid stress altogether, but you can choose the kind that helps instead of harms. In this Quick Fixes episode, Anne and Frances are joined once more by Master Fixer Kelly McGonigal to tackle three listener questions in under 30 minutes. One listener asks how to spot the early signs of burnout, another worries about adding the stress of a new job to their already stressful home life, and a final Fixer wants help breaking a compulsive email-checking habit.</p><p>Featured guest</p><p>Follow Kelly McGonigal on Instagram and at https://www.kellymcgonigal.comBuy Kelly&#x27;s book Joy Is a Risk Worth Taking</p><p>Connect with the team</p><p>Follow Anne on Instagram and LinkedIn Follow Frances on Instagram and LinkedInWatch Fixable videos on youtube.com/@TEDAudioCollectiveVisit Anne and Frances’ websiteHave a question you want Anne and Frances to solve? Email the team at fixable@ted.com or leave a voicemail at 234-349-2253Follow TED on X, Instagram, Facebook, LinkedIn, and TikTokFor the full text transcript, visit ted.com/podcasts/fixable-transcripts</p><p>Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/how-to-stop-checking-your-email-avoid-burnout-and-build-better-stress-habits-w-master-fixer-kelly-mcgonigal/id1677016372?i=1000767128151" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
   </header>
-  <hr class="divider">
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">36 paragraphs &middot; 4,449 words</p>
+  </section>
   <article>
     <div class="para"><span class="ts">0:05</span><p class="text">Welcome back to Fixable, I&#x27;m Anne Morriss. And I&#x27;m Frances Frei. This is part two of our conversation with the wonderful Dr. Kelly McGonigal. If you haven&#x27;t listened to part one yet, you are welcome to stay, but we&#x27;d encourage you to go back and check it out. Here&#x27;s what happened. Last week, Kelly McGonigal made the case for why we shouldn&#x27;t be aiming for less stress in our lives. She has found that the people who manage stress most skillfully aren&#x27;t dealing with less of it, they&#x27;re relating to it differently. That mindset shift turns out to have real downstream effects on our health, our performance, and how we show up for the people around us.</p></div>
     <div class="para"><span class="ts">0:42</span><p class="text">I took so many notes during that conversation. I did too. Today, Kelly is back to answer your questions listeners, three of them. One is about knowing when stress has crossed into something more serious. One is about carrying stress from two different directions at once, and one is about a habit most of us have and none of us want.</p></div>
