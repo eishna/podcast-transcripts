@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Challenge Your Self-limiting Beliefs (from Adam Grant’s ReThinking)</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .para {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      align-items: start;
+    }
+    .ts {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--ts-bg);
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      text-align: center;
+      margin-top: 0.32rem;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">A Slight Change of Plans</p>
+    <h1>How to Challenge Your Self-limiting Beliefs (from Adam Grant’s ReThinking)</h1>
+    <p class="meta">15 Dec 2026</p>
+    <p class="meta"><a href="https://podcasts.apple.com/us/podcast/how-to-challenge-your-self-limiting-beliefs-from-adam-grant-s-rethinking/id1561860622?i=1000807575139" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></p>
+  </header>
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">243 paragraphs &middot; 7,941 words</p>
+  </section>
+  <article>
+    <div class="para"><span class="ts">0:11</span><p class="text">Hey, everyone, it&#x27;s Maya. Today we&#x27;re sharing a podcast from our friends at TED called ReThinking with Adam Grant. This episode features positive psychology evangelist, Shawn Achor, who digs into how our self-beliefs show up in various parts of our life and how they sometimes hold us back.</p></div>
+    <div class="para"><span class="ts">0:31</span><p class="text">I hope you enjoy this episode. You can find more conversations like this one on ReThinking with Adam Grant wherever you get your podcasts.</p></div>
+    <div class="para"><span class="ts">0:40</span><p class="text">I think AI is amazing at helping us with tasks. It can predict the odds of whether or not you&#x27;ll survive cancer, or whether or not you&#x27;ll successfully land a job.</p></div>
+    <div class="para"><span class="ts">0:49</span><p class="text">But it can never believe that you can overcome those odds. Belief requires an essence of willpower, it changes whether or not we try to make friends, or to date, or to get jobs.</p></div>
+    <div class="para"><span class="ts">1:01</span><p class="text">Beliefs change not only the math about what&#x27;s possible and probable, but it changes our path too. Hey everyone, it&#x27;s Adam Grant.</p></div>
+    <div class="para"><span class="ts">1:09</span><p class="text">Welcome back to ReThinking, my podcast with Ted on the science of what makes us tick. I&#x27;m an organizational psychologist, and I&#x27;m taking you inside the minds of fascinating people to explore new thoughts and new ways of thinking.</p></div>
+    <div class="para"><span class="ts">1:25</span><p class="text">Shawn Achor is a positive psychology evangelist, best known for his case that happiness drives success, not the other way around.</p></div>
+    <div class="para"><span class="ts">1:32</span><p class="text">He gave one of the first viral TED Talks about it. When I was seven years old and my sister was just five years old, we were playing on top of a bunk bed.</p></div>
+    <div class="para"><span class="ts">1:40</span><p class="text">Somehow without any help or push from her older brother at all, suddenly Amy disappeared off the top of the bunk bed and landed with this crash on the floor.</p></div>
+    <div class="para"><span class="ts">1:48</span><p class="text">She had landed painfully on her hands and knees on all fours on the ground. I said, Amy, Amy, wait, don&#x27;t cry, don&#x27;t cry.</p></div>
+    <div class="para"><span class="ts">1:53</span><p class="text">Did you see how you landed? No human lands on all fours like that. Amy, I think this means you&#x27;re a unicorn.</p></div>
+    <div class="para"><span class="ts">2:04</span><p class="text">The smile spread across her face and she scrambled right back up onto the bunk bed with all the grace of a baby unicorn, with one broken leg.</p></div>
+    <div class="para"><span class="ts">2:13</span><p class="text">What we had stumbled across is something called positive psychology, which is the reason that I&#x27;m here today and the reason that I wake up every morning.</p></div>
+    <div class="para"><span class="ts">2:20</span><p class="text">In his latest book, The Power of Beliefs, Shawn gets into another aspect of positive psychology. He argues that if we can change what we believe, we can change meaningful things in our lives.</p></div>
+    <div class="para"><span class="ts">2:33</span><p class="text">It&#x27;s been way too long. I&#x27;m so grateful to get to see you again. What I really want to know is, how&#x27;s Amy?</p></div>
+    <div class="para"><span class="ts">2:38</span><p class="text">Amy, the unicorn is doing great. She still requires some royalties for me using her unicorn story for the TED talk.</p></div>
+    <div class="para"><span class="ts">2:46</span><p class="text">But she&#x27;s doing wonderful. She has three kids, one who just went off to college. So she&#x27;s thriving. When most people think of Shawn Achor, that&#x27;s the first thing they think of that success may not bring happiness, but happiness can breed success.</p></div>
+    <div class="para"><span class="ts">2:59</span><p class="text">How do you square that view with the fact that so many successful people are unhappy? So I think that people can be extraordinarily successful or wealthy and perform well in sports and still be negative and grumpy and cynical and pessimistic.</p></div>
+    <div class="para"><span class="ts">3:15</span><p class="text">You and I both met a lot of those people. But when you look at the role that optimism plays in improving performance across the board, everything from performance on tests to performance in sports, to longevity, to social relationships improve.</p></div>
+    <div class="para"><span class="ts">3:31</span><p class="text">So what my assumption would be is that yes, there are those people but they&#x27;re actually underperforming their ability. At the same time, the other thing that would say is that factors into that question about success.</p></div>
+    <div class="para"><span class="ts">3:43</span><p class="text">We know great biographies of people who are extraordinarily mean or negative or hard on themselves, who have been prolific performers and musicians and CEOs, but then they also have substance abuse or commit suicide at a young age or their relationships break down.</p></div>
+    <div class="para"><span class="ts">4:01</span><p class="text">So when you look at success in its entirety, not just through a single lens of their performance on a court or how much money that they have on paper, what we start to see is that when we are optimistic, when we see meaning and purpose, when we have social connection, it leads to greater levels of success across the board.</p></div>
+    <div class="para"><span class="ts">4:19</span><p class="text">I also have to wonder about the upper bound on that. So Barry Schwartz and I wrote a paper years ago on the too much of a good thing effect and how across pretty much every domain of positive psychology we could find, you could overdo it.</p></div>
+    <div class="para"><span class="ts">4:33</span><p class="text">And the work that comes to mind right here is Shigeo Ishii&#x27;s on quote unquote being too happy, where he finds that I think you probably know this research better than I do, but my recollection of it is on a zero to 10 scale, people who score an eight on happiness on average are more successful even financially than people who score a six.</p></div>
+    <div class="para"><span class="ts">4:54</span><p class="text">But that the eights are actually better off than the tens. And I think about a 10 on happiness. And I think about complacency.</p></div>
+    <div class="para"><span class="ts">5:03</span><p class="text">I think about, I love my life so much that I&#x27;m just enjoying the present and I&#x27;m not setting goals for the future.</p></div>
+    <div class="para"><span class="ts">5:11</span><p class="text">Do you think there&#x27;s such a thing as being too happy? Do you think there&#x27;s a sweet spot of happiness?</p></div>
+    <div class="para"><span class="ts">5:16</span><p class="text">So I think it&#x27;s a brilliant critique. I agree in terms of happiness and beliefs. What I&#x27;m interested in is how do we realistically view the present but maintain the belief that eventually my behavior will matter if linked to other people.</p></div>
+    <div class="para"><span class="ts">5:30</span><p class="text">What we&#x27;re looking for is behavior that allows us to feel emotions that cause us to thrive. But if happiness is about pleasure, it leads to complacency if you get up to a nine or a 10, because we don&#x27;t want to keep moving forward.</p></div>
+    <div class="para"><span class="ts">5:46</span><p class="text">That&#x27;s part of what I was arguing for, why I wanted to use a different definition of happiness. Because if you redefine happiness as the joy you feel moving towards your potential, joy is something you can experience even when life is not pleasurable.</p></div>
+    <div class="para"><span class="ts">5:58</span><p class="text">But the other side of it is that it propels us towards more of our potential, that it doesn&#x27;t allow us to rest on our laurels, it&#x27;s the fuel for what we&#x27;re experiencing.</p></div>
+    <div class="para"><span class="ts">6:08</span><p class="text">The only middle path is the one I think you&#x27;re describing, that I think that the eights in those studies would describe, which is I&#x27;m not happy all the time, but I find that I function better at a positive state than a negative state.</p></div>
+    <div class="para"><span class="ts">6:20</span><p class="text">I can realistically look at some of the negatives we see in the world, but maintain that belief that in the midst of the good and the bad that we&#x27;re experiencing that eventually my behavior will matter.</p></div>
+    <div class="para"><span class="ts">6:29</span><p class="text">One of the stories that I share is, I got to give a talk to a group of these CEOs of these top tech companies, and afterwards one of the CEOs offered to drive me to the airport to talk about how we could cascade this research through his company.</p></div>
+    <div class="para"><span class="ts">6:42</span><p class="text">So I was so excited. I really wanted to do this research. I got into this guy&#x27;s really nice sports car.</p></div>
+    <div class="para"><span class="ts">6:47</span><p class="text">I don&#x27;t know what it was. The doors went up and stuff out and it was yellow. I got in and I figured out how to close the door, put on my seatbelt, and he immediately started telling me how his company had been growing so quickly, his stress levels had been skyrocketing.</p></div>
+    <div class="para"><span class="ts">7:00</span><p class="text">As he was speeding towards the airport and weaving all over the road, and I was holding on for dear life, wondering why I got in the car with this guy, that little seatbelt bell was going off.</p></div>
+    <div class="para"><span class="ts">7:09</span><p class="text">I turned to him and we were joking around already, and I can&#x27;t remember exactly what led to it, but I was like, yeah, and you don&#x27;t wear seatbelts.</p></div>
+    <div class="para"><span class="ts">7:14</span><p class="text">He said, no, Shawn, I listened to your talk. I love your research. I&#x27;m an optimist too, and kept driving and talking.</p></div>
+    <div class="para"><span class="ts">7:19</span><p class="text">What I realized was this is not the type of optimism that we&#x27;re looking for. That&#x27;s irrational optimism, which gives happiness a bad name.</p></div>
+    <div class="para"><span class="ts">7:26</span><p class="text">The reason that I don&#x27;t study people that are happy all the time is because they&#x27;re not experiencing the realities of the negative that they have within their life, which also means that they&#x27;re cutting themselves off from the learning moments of the negative that we&#x27;re experiencing within our world.</p></div>
+    <div class="para"><span class="ts">7:40</span><p class="text">Irrational optimists don&#x27;t put on seat belts because they don&#x27;t think that they&#x27;re going to be in a car accident.</p></div>
+    <div class="para"><span class="ts">7:46</span><p class="text">Optimism, I will argue, is great for a lot of things, but it doesn&#x27;t stop cars from hitting us. It doesn&#x27;t stop reality from impinging upon us.</p></div>
+    <div class="para"><span class="ts">7:54</span><p class="text">But on the other side of the spectrum is pessimism. Pessimists believe that at core, the problems that they see are permanent and pervasive, but also that their behavior doesn&#x27;t matter.</p></div>
+    <div class="para"><span class="ts">8:04</span><p class="text">At the far end of pessimism, you don&#x27;t wear a seat belt because it doesn&#x27;t matter. If you get in a car accident, you&#x27;re going to die anyway.</p></div>
+    <div class="para"><span class="ts">8:10</span><p class="text">Which one other example of that happened with the longevity studies. There was a study that came out that found that pessimists live longer.</p></div>
+    <div class="para"><span class="ts">8:17</span><p class="text">I think that some of the pessimists around the world were very excited about the study. Temporarily very happy about that.</p></div>
+    <div class="para"><span class="ts">8:23</span><p class="text">Yes. But it didn&#x27;t last. Exactly. Well, because I think that they got it wrong. Because what they described as the pessimists were the people who were worried that they were going to die from heart disease.</p></div>
+    <div class="para"><span class="ts">8:34</span><p class="text">So they went and got cholesterol testing. They went and got preventative measures. And what I would argue is that that&#x27;s not pessimism.</p></div>
+    <div class="para"><span class="ts">8:41</span><p class="text">If they believe their behavior matters, that&#x27;s the rational optimist. What I&#x27;m interested in is the people that can recognize, yes, my cholesterol might be high.</p></div>
+    <div class="para"><span class="ts">8:49</span><p class="text">And because of this, I believe my behavior matter. And I believe that if I diet and exercise, it will have a positive function.</p></div>
+    <div class="para"><span class="ts">8:55</span><p class="text">And those people stick with diet regimens. They stick with their drug routines. And those people are the ones that trend in a positive direction.</p></div>
+    <div class="para"><span class="ts">9:03</span><p class="text">So for you, the difference between rational and irrational optimism really boils down to, at some level, the difference between I know good things are going to happen no matter what.</p></div>
+    <div class="para"><span class="ts">9:13</span><p class="text">And I believe that I&#x27;m capable of making good things more likely to happen. Yes. So if you don&#x27;t believe that change is possible, it stops a lot of those changes from even starting in the first place.</p></div>
+    <div class="para"><span class="ts">9:26</span><p class="text">Well, this is what the power of beliefs is all about. So let&#x27;s talk a little bit about the great drift.</p></div>
+    <div class="para"><span class="ts">9:32</span><p class="text">I don&#x27;t think anybody who listens to our show has not heard about the rise of anxiety, depression, loneliness, burnout.</p></div>
+    <div class="para"><span class="ts">9:41</span><p class="text">And I think you&#x27;ve highlighted that underlying all of these so-called crises is actually a crisis of belief. Talk to me about that.</p></div>
+    <div class="para"><span class="ts">9:51</span><p class="text">So as you might know, Adam, I started back at Harvard Divinity School. So I was studying Christian ethics and comparing it to Buddhist ethics.</p></div>
+    <div class="para"><span class="ts">9:57</span><p class="text">Because I was fascinated about how our beliefs about the world change the way we act in it. Why do we give?</p></div>
+    <div class="para"><span class="ts">10:02</span><p class="text">Why do we forgive? Why do we wake up in the morning? And you see very different answers based upon the mental narratives that people have about the world and those beliefs that they hold.</p></div>
+    <div class="para"><span class="ts">10:13</span><p class="text">One of the things that I found fascinating is that over the past several years, you see religious faith, for example, on a dramatic decline in a short period of time with no new brand new information that proved that God didn&#x27;t exist.</p></div>
+    <div class="para"><span class="ts">10:26</span><p class="text">And in the same world, we&#x27;re living in a space in which there&#x27;s this rise of AI and people wondering about what it is to be human.</p></div>
+    <div class="para"><span class="ts">10:33</span><p class="text">And in the midst of that world, we start to think, all right, so what role does human belief play?</p></div>
+    <div class="para"><span class="ts">10:39</span><p class="text">For all of human history, all of our collective beliefs came from four places. They came from our job, our village, our social, like our religious structure and our political structure.</p></div>
+    <div class="para"><span class="ts">10:50</span><p class="text">But we&#x27;ve become untethered from all four of those over the past several years. So we don&#x27;t have those sources of collective belief, but we&#x27;re hungry for them.</p></div>
+    <div class="para"><span class="ts">11:00</span><p class="text">And we&#x27;re hungry for them, so we latch on to belief in other ways. We grab on to influencers who might be just as angry or frustrated with the world or clinging to other ideas like about what it is to be masculine or the lack of comfort that we need in the world, or if we could just exercise enough or get down to a certain way, then we could find that happiness and meaning of purpose that we had been pursuing all along.</p></div>
+    <div class="para"><span class="ts">11:25</span><p class="text">There&#x27;s a study that I highlighted that 32 percent of Americans claimed that they believed that we&#x27;re living in the end times.</p></div>
+    <div class="para"><span class="ts">11:34</span><p class="text">And that was cross politics and cross religion. And if one out of three people believe we&#x27;re on this immediate decline into entropy and to a zombie apocalypse, why would you bring children into this world with those beliefs?</p></div>
+    <div class="para"><span class="ts">11:46</span><p class="text">Why would you keep doing your English poetry study? Why would you write a book or date or invest in other people?</p></div>
+    <div class="para"><span class="ts">11:53</span><p class="text">So those beliefs, I think because we&#x27;ve eroded some of those collective belief sources have left us hungry. And you can see it in one really cool way, which I just find fascinating that the placebo effect, which most of your audience knows, that doesn&#x27;t work all the time, there&#x27;s lots of qualms about it.</p></div>
+    <div class="para"><span class="ts">12:07</span><p class="text">But the placebo effect is rising in the US. So I think that it&#x27;s not that beliefs went away. I think that the beliefs are still there, even in a world in which we feel like the power of belief is on the decline.</p></div>
+    <div class="para"><span class="ts">12:19</span><p class="text">Okay, so this is fascinating. If I&#x27;m following you correctly, you&#x27;re saying that the placebo effect is getting stronger. And what that suggests to you is that people are operating more in a belief vacuum than they were in the past.</p></div>
+    <div class="para"><span class="ts">12:32</span><p class="text">That they&#x27;re basically in the absence of a placebo, they&#x27;re lacking some foundation of confidence or faith or optimism. And sort of with that backdrop, all of a sudden, like telling somebody, hey, this is a treatment gets a bigger boost psychologically or behaviorally or even physiologically than it would have otherwise.</p></div>
+    <div class="para"><span class="ts">12:54</span><p class="text">I think that that&#x27;s true. And I think that there might be multiple explanations for it. I think that as science and technology improve, we just believe that it&#x27;s gonna work better.</p></div>
+    <div class="para"><span class="ts">13:02</span><p class="text">But I think that there is a desire to believe in something. And in the absence of knowing what to do, you could see it in the midst of COVID, where any treatment that was suggested by someone on Instagram, people are like, yeah, I got to try it out.</p></div>
+    <div class="para"><span class="ts">13:17</span><p class="text">This is what&#x27;s going to do it. And I don&#x27;t know what no one else believes. Right. Exactly. Except for the valid ones.</p></div>
+    <div class="para"><span class="ts">13:23</span><p class="text">But you could see all these invalid responses, but we couldn&#x27;t test them so we didn&#x27;t know if they&#x27;re invalid at that point.</p></div>
+    <div class="para"><span class="ts">13:29</span><p class="text">But you could see this hunger for, okay, what do we believe in? And it&#x27;s not just in the medical space.</p></div>
+    <div class="para"><span class="ts">13:36</span><p class="text">A fascinating one is that we have the home field advantage that we&#x27;ve known about for years. That when you play in your home field, you play better and it&#x27;s a statistical advantage.</p></div>
+    <div class="para"><span class="ts">13:45</span><p class="text">That&#x27;s when you aggregate. So that&#x27;s regardless of opponent. And I got to talk briefly to Pete Carroll when he was back with the Seattle Seahawks.</p></div>
+    <div class="para"><span class="ts">13:53</span><p class="text">And I asked him, why is there this advantage? And he was like, well, you don&#x27;t have to travel. You&#x27;re not tired, you know, right where the uprights are in the stadium.</p></div>
+    <div class="para"><span class="ts">14:01</span><p class="text">And you&#x27;re at your preferred elevation that you practice in and preferred weather. And that was the consensus view. And then we had COVID and we got to watch the athletes, but without fans in the stands.</p></div>
+    <div class="para"><span class="ts">14:13</span><p class="text">And the home field advantage in those games disappeared. Gone. Which is amazing. You don&#x27;t have people cheering for you, building your confidence.</p></div>
+    <div class="para"><span class="ts">14:20</span><p class="text">Right. You don&#x27;t have people also that you&#x27;re worried about letting down. That&#x27;s exactly it. Yes. And it turns out that the home field advantage was about all the things you just mentioned, Adam.</p></div>
+    <div class="para"><span class="ts">14:29</span><p class="text">It was about the beliefs that I&#x27;m not alone, that people are for me and stuff against me, and that creates a performance advantage.</p></div>
+    <div class="para"><span class="ts">14:36</span><p class="text">And it&#x27;s also, I think there&#x27;s a direct piece and an indirect piece of that, right? So when we think about the home field advantage, there&#x27;s the, of course, I get a little spring in my step from my fans rooting for me.</p></div>
+    <div class="para"><span class="ts">14:47</span><p class="text">But there&#x27;s also the, like the refs feel more pressure to not make a call that goes against the home team when the whole crowd is there.</p></div>
+    <div class="para"><span class="ts">14:55</span><p class="text">Exactly, right? So, and that disappears when you don&#x27;t have that immediate response from the fans in the stands cheering for you.</p></div>
+    <div class="para"><span class="ts">15:02</span><p class="text">And I think the problem is that the more lonely that we feel with this world and it leads into the work that you&#x27;re doing in your book coming out later this year is that that loneliness, that lack of social connection, what we&#x27;ve done is we&#x27;ve stripped out some of the collective beliefs that we share with one another.</p></div>
+    <div class="para"><span class="ts">15:18</span><p class="text">But I think the original research I was doing with the happiness advantage is that when we feel these positive beliefs, that I matter, that I&#x27;m not alone, that my behavior matters, that I have something to give them, something to be grateful for, those I believe propel us towards an upward spiral of success.</p></div>
+    <div class="para"><span class="ts">15:34</span><p class="text">One of the things I thought was powerful about your book is you give us techniques to change our own beliefs.</p></div>
+    <div class="para"><span class="ts">15:40</span><p class="text">And I have to say, I don&#x27;t know that you won an argument for me, but you at least added an argument.</p></div>
+    <div class="para"><span class="ts">15:46</span><p class="text">So let me just give you a quick backstory and then you can walk us through some techniques for building on this.</p></div>
+    <div class="para"><span class="ts">15:52</span><p class="text">But it was probably 2018. I was having lunch with Danny Kahneman, and he was asking me what I was working on.</p></div>
+    <div class="para"><span class="ts">15:59</span><p class="text">And I told him I was really excited to write a book called Think Again, which was going to be about the power and importance of questioning and rethinking our beliefs.</p></div>
+    <div class="para"><span class="ts">16:11</span><p class="text">And Danny told me not to write the book. He said, nobody ever changes their beliefs. And at first I was crushed.</p></div>
+    <div class="para"><span class="ts">16:19</span><p class="text">I was like, no, no, no, this is like, Danny, this is what your work has done for all of us.</p></div>
+    <div class="para"><span class="ts">16:23</span><p class="text">You identified all these decision-making heuristics and biases that led us to realize how often we were wrong and then reevaluate our assumptions and convictions and then have a better shot at getting it right.</p></div>
+    <div class="para"><span class="ts">16:36</span><p class="text">And as I grilled him about why he thought this was a terrible book idea, I realized his sticking point was the word belief, that he saw beliefs as fundamentally ingrained, as so deep-seated that nobody would ever really change them.</p></div>
+    <div class="para"><span class="ts">16:50</span><p class="text">And when I reframed the conversation a little bit and said, actually, what I really want to do is I want to help people get faster and better and more comfortable at changing their opinions, at changing their minds.</p></div>
+    <div class="para"><span class="ts">17:01</span><p class="text">He said, oh, you should absolutely write this book. I changed my mind on a dime. I changed my mind so quickly that it drives all my collaborators and my family members crazy.</p></div>
+    <div class="para"><span class="ts">17:09</span><p class="text">This is probably my most important skill in life. And I came away from that conversation realizing that it might be a completely different animal to change your opinions than to change your beliefs.</p></div>
+    <div class="para"><span class="ts">17:19</span><p class="text">So make the case, first of all, that this is something we have control over. And tell me why Danny was wrong.</p></div>
+    <div class="para"><span class="ts">17:26</span><p class="text">Well, the first thing that I would say to that is that when I ask somebody about what their beliefs are, they usually tell me whether or not they&#x27;re a conservative or a liberal.</p></div>
+    <div class="para"><span class="ts">17:35</span><p class="text">And if I&#x27;m like, OK, give me some more beliefs. And then they&#x27;ll tell you maybe if they&#x27;re religious or not.</p></div>
+    <div class="para"><span class="ts">17:40</span><p class="text">And if I&#x27;m like, OK, give me some more beliefs, then they just peter out. And then they might just make a joke like, I believe my jets are going to win the Super Bowl, which we both know is not going to happen, right?</p></div>
+    <div class="para"><span class="ts">17:50</span><p class="text">But we actually have beliefs about everything. We have beliefs about whether or not crypto is a valid currency. We have beliefs about whether or not it&#x27;s safe to get into a Waymo.</p></div>
+    <div class="para"><span class="ts">17:59</span><p class="text">We have political beliefs. We have religious beliefs. We have beliefs about what pants we are supposed to wear, whether I should have worn a collar for this, like all these different types of beliefs.</p></div>
+    <div class="para"><span class="ts">18:08</span><p class="text">And some of those beliefs don&#x27;t move us very much. But some of those beliefs have an incredibly predictive value in terms of what happens next in your life.</p></div>
+    <div class="para"><span class="ts">18:18</span><p class="text">That those certain beliefs change the math about what&#x27;s possible and probable in someone&#x27;s life. Like the belief that people like me are bad at math, or that people like me will never be successful.</p></div>
+    <div class="para"><span class="ts">18:28</span><p class="text">And I think the problem is that when we separate out beliefs and opinions, we&#x27;ve put belief, the word, into a category that only can possibly include religion and philosophy and politics, which is such a limited version of it.</p></div>
+    <div class="para"><span class="ts">18:42</span><p class="text">And what I would argue is that most of psychology argues against that. I mean, I think that mice were changing their beliefs about where they were going to find cheese and a maze, and they get faster and faster at being able to do that.</p></div>
+    <div class="para"><span class="ts">18:53</span><p class="text">And I think the same thing happens to us, is that if I believe that my behavior matters, but that I keep getting cut from every team that I&#x27;ve tried to get on basketball, eventually I&#x27;m going to start learning that I&#x27;m not as good at basketball as I thought I was, or that I need to have just an incredible amount of grit, and that might change in the future.</p></div>
+    <div class="para"><span class="ts">19:11</span><p class="text">But I think in each of those moments, as we&#x27;re pursuing dating, or as we&#x27;re pursuing getting onto a basketball team, or to be successful, each one of those requires a testing of the theories that your brain has about the world.</p></div>
+    <div class="para"><span class="ts">19:23</span><p class="text">So in the book, I defined beliefs as the lens to which you view the world, which is, I went the opposite direction.</p></div>
+    <div class="para"><span class="ts">19:29</span><p class="text">So I went, it&#x27;s basically everything, right? Which became, for me, hard to write the book, because it&#x27;s so unwieldy now.</p></div>
+    <div class="para"><span class="ts">19:35</span><p class="text">It&#x27;s now all of psychology, philosophy and politics. So that was too much to take on. But I think that the middle ground there is that we need to open up our willingness to understand what belief is.</p></div>
+    <div class="para"><span class="ts">19:46</span><p class="text">So in the book, I highlight these seven beliefs that I think of them, that are some of the most productive.</p></div>
+    <div class="para"><span class="ts">19:50</span><p class="text">I think there&#x27;s ones that I missed, honestly, and that you just couldn&#x27;t fit into a book. One of those is change is possible.</p></div>
+    <div class="para"><span class="ts">19:56</span><p class="text">That didn&#x27;t get into the book. I felt like I wrote about that in Before Happiness, which was a previous book I had, and so I didn&#x27;t write about them.</p></div>
+    <div class="para"><span class="ts">20:03</span><p class="text">That&#x27;s a big one, but the beliefs I think are universal are the beliefs that my behavior matters, that I&#x27;m not alone, I matter, this work is meaningful, I have something to give, I have something to be grateful for, and that there&#x27;s something greater than me.</p></div>
+    <div class="para"><span class="ts">20:15</span><p class="text">And I think that those beliefs are much wider than the net of justice, just politics or religion. I think that&#x27;s right.</p></div>
+    <div class="para"><span class="ts">20:22</span><p class="text">And if change is impossible, well, then what are we doing? Why would we listen to a podcast? Why would I read a book?</p></div>
+    <div class="para"><span class="ts">20:29</span><p class="text">Why would I write a book if I didn&#x27;t believe that change is possible? That&#x27;s all the arguments you were making in your book, right?</p></div>
+    <div class="para"><span class="ts">20:34</span><p class="text">So, I think your list of seven plus some additional beliefs is a great place to start. I think, you know, I was immediately curious when you went through this list about what do I do if I discover that I&#x27;m struggling with one of those beliefs?</p></div>
+    <div class="para"><span class="ts">20:49</span><p class="text">How do I change it? So, I don&#x27;t believe my behavior matters. I&#x27;m struggling to find something to be grateful for.</p></div>
+    <div class="para"><span class="ts">20:56</span><p class="text">Like, I don&#x27;t think I have anything to give. What do I do now? So, when we look at not only psychology, but when you look at history and politics, when we&#x27;re trying to get people to change their beliefs, there&#x27;s a couple of things that they do.</p></div>
+    <div class="para"><span class="ts">21:09</span><p class="text">They try to change the sources that are around them. You change the common texts that you have. You change the memories and how you&#x27;re priming those memories in someone&#x27;s life.</p></div>
+    <div class="para"><span class="ts">21:19</span><p class="text">So, that&#x27;s a great place to start. That&#x27;s one of my favorite ones that I hadn&#x27;t even thought about. If you talk to memory researchers, they say oftentimes a lot of our memories is you&#x27;re remembering the previous memory of it, not the actual experience of it.</p></div>
+    <div class="para"><span class="ts">21:31</span><p class="text">Like I talked to one of my friends who said he started trying this out. This is while I was writing a book.</p></div>
+    <div class="para"><span class="ts">21:37</span><p class="text">I was playing with different ideas. He said, I thought that no one liked me as a kid. I&#x27;ve always not been good with making friends.</p></div>
+    <div class="para"><span class="ts">21:44</span><p class="text">I&#x27;ve always been kind of a loner. His parents had given them this box of all these photos, and he looked back at them and he had all these pictures of him and scouts and going to camp and being part of these teams, and all these kids at his birthday party.</p></div>
+    <div class="para"><span class="ts">21:57</span><p class="text">So what it started to do was to break down that original belief that I&#x27;m a loner, I&#x27;ve never had friends, and change it to a belief that actually I&#x27;ve had social connection.</p></div>
+    <div class="para"><span class="ts">22:05</span><p class="text">I might be able to do this in some parts of my life. I did this in my own life to make this more practical.</p></div>
+    <div class="para"><span class="ts">22:11</span><p class="text">I was stepping back out from taking time to be with my kids to write this book, and I had to work so hard on it, I felt like I missed the entire fall, and my belief was I just screwed up.</p></div>
+    <div class="para"><span class="ts">22:24</span><p class="text">I messed up this whole fall, I was all about work, it was not what I wanted to do, and I missed this valuable finite time with my kids, and I could never get back.</p></div>
+    <div class="para"><span class="ts">22:32</span><p class="text">And one of the things I did is I went on, I don&#x27;t know what prompted this, but I went on Shutterfly, and we&#x27;ve made some photobooks, and I started pulling out some of the favorites that I had from the fall, and just putting it into this book.</p></div>
+    <div class="para"><span class="ts">22:44</span><p class="text">And I&#x27;ve forgotten about all these Harry Potter parties, and dressing up for multiple Halloweens, and the kids at school, and the hiking trips, and all this.</p></div>
+    <div class="para"><span class="ts">22:50</span><p class="text">And what I&#x27;ve realized was, by the time that I finished that photobook, the story that I had been telling myself, and we can call it a story, or the belief that I had, the opinion that I had about myself, was not only erroneous, but it wasn&#x27;t serving me, right?</p></div>
+    <div class="para"><span class="ts">23:04</span><p class="text">If I felt like I was a bad dad, because of the decisions I made, I might have pivoted and not finished the book, right?</p></div>
+    <div class="para"><span class="ts">23:10</span><p class="text">Or I would have felt bad when I&#x27;m with my kids, or it changed the way I interact with my wife.</p></div>
+    <div class="para"><span class="ts">23:13</span><p class="text">But because I took that step of going back to those previous positive memories, it changed not only that current belief, but what I&#x27;m arguing in the book, is the beliefs changed not only the math about what&#x27;s possible and probable, but it changes our path too.</p></div>
+    <div class="para"><span class="ts">23:25</span><p class="text">Those are such interesting examples, because you are finding evidence to challenge a false belief. Right. And say, hey, actually, I feel like I missed the fall.</p></div>
+    <div class="para"><span class="ts">23:35</span><p class="text">I have data proving me wrong. I have photos with my kids. They activate memories of activities we did together and conversations we had.</p></div>
+    <div class="para"><span class="ts">23:44</span><p class="text">Maybe I wasn&#x27;t as present as I am used to being, or as present as I wanted to be. But I wasn&#x27;t at a zero.</p></div>
+    <div class="para"><span class="ts">23:51</span><p class="text">I was somewhere in the middle of that spectrum. That&#x27;s right. I think that goes back to your original critique, is we don&#x27;t want to be like, hey, my whole life has been great.</p></div>
+    <div class="para"><span class="ts">23:57</span><p class="text">My parents were perfect. I&#x27;ve been perfect because then I won&#x27;t pivot. That course correction doesn&#x27;t happen when we only see the positive.</p></div>
+    <div class="para"><span class="ts">24:03</span><p class="text">But to be honest, I don&#x27;t think we&#x27;re on that side of the spectrum. I think given the burnout, anxiety, loneliness, and depression we see in the world, we&#x27;re not on the side of being irrationally optimist or positive about our present.</p></div>
+    <div class="para"><span class="ts">24:16</span><p class="text">I feel like people are terrified of AI and they&#x27;re feeling alone, and that people are believing that their behavior doesn&#x27;t matter at work as much, and that they feel like that there&#x27;s nothing greater than them, so there&#x27;s not something to pursue or awe or wonder.</p></div>
+    <div class="para"><span class="ts">24:30</span><p class="text">And I think that those things are limiting us. So what I&#x27;m intentionally trying to do is to fill in the gaps to create beliefs that actually serve us.</p></div>
+    <div class="para"><span class="ts">24:39</span><p class="text">And I think that that goes back to the critique that has to be happening at the same time, which is, one, are these rational?</p></div>
+    <div class="para"><span class="ts">24:45</span><p class="text">And two, are these leading to greater levels of happiness and performance in my life that my life is actually improving instead of I&#x27;m living divorced from reality.</p></div>
+    <div class="para"><span class="ts">24:54</span><p class="text">Yeah, I think you&#x27;re right. We need exactly this view right now, because it does seem like we see growing numbers of people amplifying problems.</p></div>
+    <div class="para"><span class="ts">25:03</span><p class="text">I think we see this in the dialogue about capitalism, for example. There are tons of people describing capitalism as the root of all evil.</p></div>
+    <div class="para"><span class="ts">25:11</span><p class="text">I&#x27;m like, I don&#x27;t know about you, but I sort of like modern medicine. It would not exist without capitalism.</p></div>
+    <div class="para"><span class="ts">25:18</span><p class="text">I like the fact that I can pick up a phone and call somebody who doesn&#x27;t live in the same town as me.</p></div>
+    <div class="para"><span class="ts">25:23</span><p class="text">I think most of human progress in the last couple of centuries would not have happened without capitalism. That doesn&#x27;t mean it&#x27;s all good.</p></div>
+    <div class="para"><span class="ts">25:31</span><p class="text">There are lots of externalities, there are lots of negative side effects. But we can see something as useful and net positive without turning our back on the fact that it has a lot of flaws that need to be addressed.</p></div>
+    <div class="para"><span class="ts">25:45</span><p class="text">Right. I think that those same capitalist articles and books are being written and sold and then they have advertising at the same time.</p></div>
+    <div class="para"><span class="ts">25:53</span><p class="text">Ironically. It&#x27;s all part of the same system. But I think you&#x27;re pointing out something so important is that it&#x27;s easy to create a straw man out of, especially about positive psychology, right?</p></div>
+    <div class="para"><span class="ts">26:04</span><p class="text">That you&#x27;re gaslighting people or that, you know, I&#x27;ve seen lots of books that have been like about how I don&#x27;t believe in this idea that people like me, that would be like, you have to be happy all the time, right?</p></div>
+    <div class="para"><span class="ts">26:17</span><p class="text">And I&#x27;ve never heard a positive psychologist say that you should be happy all the time, right? I think that that actually leads to some detrimental effects within your life.</p></div>
+    <div class="para"><span class="ts">26:26</span><p class="text">Not only that, but you&#x27;re also not in connection with reality. But I think what&#x27;s important in the midst of that is that we then slot rattle back to the other side, which is when you feel like, oh, I can&#x27;t pursue happiness directly, then there&#x27;s nothing I can do.</p></div>
+    <div class="para"><span class="ts">26:40</span><p class="text">But that&#x27;s like saying you don&#x27;t pursue math directly, right? Like you have to pick up a pencil and you have to practice and you have to learn making lines and angles at the same time.</p></div>
+    <div class="para"><span class="ts">26:50</span><p class="text">There&#x27;s lots of things that go into some of these skill sets. And what I would say is maybe skill set is just another word for belief here about if I take this action repeatedly, then I believe eventually it might create a positive effect.</p></div>
+    <div class="para"><span class="ts">27:03</span><p class="text">Or in the midst of a world in which I feel alone that there might be weak ties that are there and are meaningful.</p></div>
+    <div class="para"><span class="ts">27:15</span><p class="text">OK, let&#x27;s go to the office hours segment of this conversation. I&#x27;m going to give you the mic. And I will let you choose what question you want to ask.</p></div>
+    <div class="para"><span class="ts">27:24</span><p class="text">Welcome to my office hours. So one of the questions I had for you is that one of the biggest challenges we have with this work is getting businesses to measure something beyond just their business outcomes.</p></div>
+    <div class="para"><span class="ts">27:37</span><p class="text">For example, they tell me, don&#x27;t use the H word. We don&#x27;t want to hear about happiness, you know, relate back to engagement, right?</p></div>
+    <div class="para"><span class="ts">27:44</span><p class="text">But people were very engaged when the Titanic was going down. That&#x27;s not necessarily our model for how we want everything.</p></div>
+    <div class="para"><span class="ts">27:50</span><p class="text">There&#x27;s some other things we need to be asking. How do you convince? You&#x27;ve done such a great work getting organizations to ask these larger questions.</p></div>
+    <div class="para"><span class="ts">27:58</span><p class="text">How do you convince organizations you work with to ask questions beyond just the business outcomes? I think it&#x27;s always tricky.</p></div>
+    <div class="para"><span class="ts">28:07</span><p class="text">I think all of us in the applied social science world, and especially all of us doing applied psychology, have confronted the, wait a minute.</p></div>
+    <div class="para"><span class="ts">28:16</span><p class="text">First of all, if it doesn&#x27;t affect my bottom line, I don&#x27;t want to measure it. And then secondly, if I have to measure something else, give me a buzzword that I don&#x27;t have to argue with anyone, is clearly related to performance.</p></div>
+    <div class="para"><span class="ts">28:30</span><p class="text">And I think I used to fight a lot of uphill battles. And I&#x27;ve increasingly found myself looking for tailwinds.</p></div>
+    <div class="para"><span class="ts">28:37</span><p class="text">And the clearest tailwind on this one is, at the end of the day, I want to understand what outcomes you care about.</p></div>
+    <div class="para"><span class="ts">28:44</span><p class="text">And usually what I&#x27;ll hear is, first and foremost, we want to have productive people in teams who are delivering high both quality and quantity of work.</p></div>
+    <div class="para"><span class="ts">28:54</span><p class="text">Great. So what do you think people&#x27;s experiences need to be like in order to produce those outcomes? And then whatever comes back to me, I&#x27;ll say, okay, look, we have a bunch of measures for that and we have terms for them, but I don&#x27;t care what you call them.</p></div>
+    <div class="para"><span class="ts">29:08</span><p class="text">I don&#x27;t care whether you call it quality of life at work. I don&#x27;t care whether you describe it, old school as job satisfaction.</p></div>
+    <div class="para"><span class="ts">29:15</span><p class="text">I don&#x27;t care whether you refer to it as thriving or well-being or flourishing or happiness. At the end of the day, we&#x27;re interested in the same things.</p></div>
+    <div class="para"><span class="ts">29:24</span><p class="text">And I want to make sure we measure those critical ingredients. So let&#x27;s talk about what framing is going to work best for our organization and we&#x27;ll make it work.</p></div>
+    <div class="para"><span class="ts">29:32</span><p class="text">And then the other part of it that often comes in is, as I&#x27;m pushing on that a little bit, I usually get some pushback and people say, but wait a minute, we don&#x27;t just care about productivity.</p></div>
+    <div class="para"><span class="ts">29:42</span><p class="text">I&#x27;m like, oh, interesting. You&#x27;re telling me this. Tell me more. I would love to hear what else do you care about?</p></div>
+    <div class="para"><span class="ts">29:48</span><p class="text">They&#x27;ll say, well, we want to keep our best talent and we want to attract the most capable people. I&#x27;ll say, okay, well, what do you think drives whether somebody stays at a job or leaves?</p></div>
+    <div class="para"><span class="ts">30:00</span><p class="text">When you look at the meta-analyses of the turnover literature, there&#x27;s not a lot that matters more than liking the work you do and liking the people you work with.</p></div>
+    <div class="para"><span class="ts">30:10</span><p class="text">That becomes added ammunition for saying, okay, again, whether you put it in the engagement bucket or the flourishing bucket or the well-being bucket, it&#x27;s not just going to affect whether people are bringing creative ideas and persisting in the face of obstacles and giving their best effort at work.</p></div>
+    <div class="para"><span class="ts">30:26</span><p class="text">It&#x27;s also in the long run going to drive whether they stick around in your workplace or whether they jump ship to find somewhere else.</p></div>
+    <div class="para"><span class="ts">30:32</span><p class="text">And as you know well, the most talented people have the most options and it&#x27;s the hardest to retain them.</p></div>
+    <div class="para"><span class="ts">30:38</span><p class="text">And so if you&#x27;re not doing something to make sure that they are energized at work, then you are basically disincentivizing them to stay and you&#x27;re asking them go find a job that cares more about you.</p></div>
+    <div class="para"><span class="ts">30:49</span><p class="text">That&#x27;s been what the conversation has looked like for me. How is that different from what you end up doing?</p></div>
+    <div class="para"><span class="ts">30:54</span><p class="text">I have the same type of approach. When we go into organizations, just with the Harvard students, when we want to get them to be interested in happiness research, we had to tell them how it improved their grades.</p></div>
+    <div class="para"><span class="ts">31:05</span><p class="text">They&#x27;d be like, great. Because otherwise it&#x27;s like, well, I&#x27;ll be happy when I&#x27;m in an investment banker or when I get this PhD or when I have something else.</p></div>
+    <div class="para"><span class="ts">31:11</span><p class="text">We had to relate it to what they cared about in the first place. And then once we&#x27;ve opened that door, then it allows us to start that process of evaluating what actually leads to the outcomes that we want within our lives.</p></div>
+    <div class="para"><span class="ts">31:21</span><p class="text">And some of those, I think, are the ones you described. It&#x27;s like, do you have a best friend at work?</p></div>
+    <div class="para"><span class="ts">31:25</span><p class="text">Do you feel optimistic? Do you feel like your work is meaningful? Do you feel like there&#x27;s something greater than you?</p></div>
+    <div class="para"><span class="ts">31:30</span><p class="text">But a few years ago, you and I were both speaking at a conference together, and we got to do a dialogue with one another, and it was great.</p></div>
+    <div class="para"><span class="ts">31:37</span><p class="text">And we turned it into a debate, and I think I lost it at the end. And I&#x27;m curious if you&#x27;ve doubled down or if you&#x27;ve changed over time at all.</p></div>
+    <div class="para"><span class="ts">31:44</span><p class="text">But we were talking about the happiness advantage, and one of the things you said you didn&#x27;t buy, and I&#x27;m putting it stronger than you said, you said it much nicer.</p></div>
+    <div class="para"><span class="ts">31:50</span><p class="text">But what you feel like motivates you to perform well is this fear that I&#x27;m not going to be able to get this project done in time, or the fear of, well, if I let these people down, if I don&#x27;t get this book in, or the fear of failing causes you to drive to make sure you get that work actually done.</p></div>
+    <div class="para"><span class="ts">32:07</span><p class="text">And it butts up against that optimism or positivity moves you in that direction. And if it&#x27;s true, how do we like, I don&#x27;t want my kids to fear failure.</p></div>
+    <div class="para"><span class="ts">32:17</span><p class="text">But also when I look at these incredible athletes, the best ones always say I hate losing. So I&#x27;m really curious how you synthesize it now.</p></div>
+    <div class="para"><span class="ts">32:26</span><p class="text">Yeah, this has been in the back of my mind. I think since we had that debate and I&#x27;ve been trying to reconcile the views, I think the easy way to do it is just say, look, there are individual differences, there are contingencies always.</p></div>
+    <div class="para"><span class="ts">32:36</span><p class="text">And for some people, we may need anxiety first and then optimism once they are prepared. And that the optimism too soon can be counterproductive.</p></div>
+    <div class="para"><span class="ts">32:47</span><p class="text">But then the point that you made was very persuasive. That if you don&#x27;t have any optimism to begin with, you&#x27;re not going to bother to study at all or to prepare at all.</p></div>
+    <div class="para"><span class="ts">32:56</span><p class="text">And so I think where I am right now, and tell me if you think this is right or wrong, is I think there&#x27;s a temporal cycle where if the goal is optimal performance and also not being a miserable jerk, what we want is we want to start optimistic at the very beginning of a project or a goal so that you don&#x27;t aim too low and you actually are motivated to try.</p></div>
+    <div class="para"><span class="ts">33:18</span><p class="text">And then as it comes time to put in the hard work of preparation, we want a little bit of worrying that things might not go well so that, you know, that complacency, if there&#x27;s a possibility of complacency, it&#x27;s thwarted off.</p></div>
+    <div class="para"><span class="ts">33:33</span><p class="text">And then once you&#x27;re prepared, we want to replace any worry with optimism and confidence. And that would be sort of the, for me, the optimal cycle.</p></div>
+    <div class="para"><span class="ts">33:43</span><p class="text">What do you think? I think that you&#x27;re right. And you know what, oftentimes, what I tell people is that I would never give my talk on the happiness advantage at a funeral, right?</p></div>
+    <div class="para"><span class="ts">33:52</span><p class="text">Yes, I do think, right? I do think being positive leads to better outcomes. It&#x27;s not the right time for it.</p></div>
+    <div class="para"><span class="ts">33:59</span><p class="text">And I think at some point in that temporal cycle that you&#x27;re talking about, there has to be an intervention that shows that you&#x27;re not alone, that there&#x27;s outliers that have proven that even with those difficult circumstances, a positive change is possible, and that we can interrupt that cycle by changing those beliefs like, my behavior matters.</p></div>
+    <div class="para"><span class="ts">34:22</span><p class="text">Okay, let&#x27;s go to a lightning round. Rapid fire questions. Goal is one sentence max answer. Are you ready? I&#x27;ll try.</p></div>
+    <div class="para"><span class="ts">34:32</span><p class="text">Okay, first question. What do you think is the worst advice people get about becoming happier? I think the worst advice people get about becoming happier is that they have to ignore all the negative going on around them instead of reframing and looking for the positive amidst a world that doesn&#x27;t look like it should.</p></div>
+    <div class="para"><span class="ts">34:49</span><p class="text">Nice. Okay, so you&#x27;ve spent the last few decades really internalizing a lot of interesting research. What&#x27;s been the most surprising thing you&#x27;ve learned about how to raise happiness?</p></div>
+    <div class="para"><span class="ts">35:02</span><p class="text">The most surprising thing I&#x27;ve learned about happiness is that I thought a lot of the things that would prevent happiness in life were not preventers of it.</p></div>
+    <div class="para"><span class="ts">35:09</span><p class="text">Refugee displacement, poverty, bereavement of a child, that while it causes a loss of hope and optimism at some points, that the recovery of humans is incredible, allowing happiness to be possible, even in environments I never thought it could happen.</p></div>
+    <div class="para"><span class="ts">35:26</span><p class="text">What is an unpopular belief you hold? I&#x27;m finding one of the most unpopular beliefs I hold is the inclusion of that final belief in my book which is that there&#x27;s something greater than you.</p></div>
+    <div class="para"><span class="ts">35:38</span><p class="text">I included it in the book because for me, it means that there&#x27;s a loving God. But for someone else, it could be that there&#x27;s nature or that there&#x27;s justice or that there&#x27;s a sense of humanity or a universe that makes this more than just a collision of random atoms, which provides meaning and purpose and that our behavior matters and that we&#x27;re not alone.</p></div>
+    <div class="para"><span class="ts">35:59</span><p class="text">OK, you&#x27;re organizing a dinner party of anyone alive or dead to try to figure out the secret to a life well lived.</p></div>
+    <div class="para"><span class="ts">36:07</span><p class="text">Who are you inviting? I would invite my favorite author, CS. Lewis, because I have pulled so much of my own beliefs from his ability to synthesize his intellectual beliefs with his religious beliefs.</p></div>
+    <div class="para"><span class="ts">36:20</span><p class="text">Adam, actually, honestly, I would have invited you because I think that you wouldn&#x27;t let us just rest our laurels.</p></div>
+    <div class="para"><span class="ts">36:26</span><p class="text">You would question it and allow us to go to deeper areas. And I&#x27;ve always loved your style, honestly. And the last person is this guy who writes me all the time from a homeless shelter.</p></div>
+    <div class="para"><span class="ts">36:36</span><p class="text">And he&#x27;s spent his whole life working at a homeless shelter. And he could have done so much. He was the CEO.</p></div>
+    <div class="para"><span class="ts">36:41</span><p class="text">And then he stopped doing it to help people. And he&#x27;s written me because he&#x27;s been writing down his gratitudes every single day for like five years now.</p></div>
+    <div class="para"><span class="ts">36:48</span><p class="text">And he&#x27;s gotten his team to do it. And I&#x27;m like, you&#x27;re better at this than I am. And I want to figure out how to love in the midst of pursuing happiness as well.</p></div>
+    <div class="para"><span class="ts">36:56</span><p class="text">Wow, incredible. I still want someone to run the experiment that I think at that conference we were at that might have been dreamed of by me, which is, I&#x27;ll just tell our listeners briefly.</p></div>
+    <div class="para"><span class="ts">37:09</span><p class="text">I remember, Shawn, you had done some amazing trials of interventions where you were able to change people&#x27;s beliefs and behaviors with relatively quick training.</p></div>
+    <div class="para"><span class="ts">37:22</span><p class="text">And my immediate question coming out of some of those experiments was, how much of this is the training and how much of it is a Shawn effect?</p></div>
+    <div class="para"><span class="ts">37:28</span><p class="text">Just that being around you is infectious and it&#x27;s almost impossible not to be upbeat and optimistic after interacting with you.</p></div>
+    <div class="para"><span class="ts">37:39</span><p class="text">Have you figured out whether you&#x27;re a placebo yet or is that still an experiment waiting to happen? We&#x27;ve cut myself out of the interventions.</p></div>
+    <div class="para"><span class="ts">37:48</span><p class="text">Really? So we&#x27;re able to pull, yeah, so I don&#x27;t lead any of the interventions now. But we still see that we were able to work with all the public schools in Flint, Michigan and improved the optimism levels of teachers in the midst of inequality, discrimination, racism.</p></div>
+    <div class="para"><span class="ts">38:05</span><p class="text">And we were able to raise the test scores at these schools where they thought it was a failure factory.</p></div>
+    <div class="para"><span class="ts">38:10</span><p class="text">And we were able to work on how you can raise optimism, not alone, but with other people. And I wasn&#x27;t there for any of those.</p></div>
+    <div class="para"><span class="ts">38:19</span><p class="text">I was just looking at the research on the backside of it. And it&#x27;s extraordinarily exciting. We did it with hospital systems in the midst of COVID where I wasn&#x27;t the person providing the intervention.</p></div>
+    <div class="para"><span class="ts">38:29</span><p class="text">And what we looked at, and we looked at multiple interventions, but basically when people did try to create a work routine together that was positive and realized that they weren&#x27;t alone, that that attempt to do it together dramatically lowered burnout rates in the midst of COVID.</p></div>
+    <div class="para"><span class="ts">38:46</span><p class="text">In the same hospital system where burnout rates were skyrocketing because we did department by department. So we could see how beliefs could change even in places where we thought the story couldn&#x27;t change, the only narrative was that stress is tearing us apart and that we&#x27;re alone.</p></div>
+    <div class="para"><span class="ts">39:01</span><p class="text">Love it. I still believe there&#x27;s a Shawn effect, but I&#x27;m glad to see that there is an effect of your training independent of you.</p></div>
+    <div class="para"><span class="ts">39:08</span><p class="text">Thank you. All right. Thanks, Shawn. This was a delight. I look forward to many more conversations to come. Me too, Adam.</p></div>
+    <div class="para"><span class="ts">39:15</span><p class="text">Thank you. ReThinking is hosted by me, Adam Grant. The show is produced by Ted with Cosmic Standard. Our producer is Jessica Glazer.</p></div>
+    <div class="para"><span class="ts">39:25</span><p class="text">Our editor is Alejandra Salazar. Our engineer is Asia Pilar-Simpson. Our technical director is Jacob Winnick, and our fact checker is Paul Durbin.</p></div>
+    <div class="para"><span class="ts">39:33</span><p class="text">Our team includes Eliza Smith, Roxanne Hylash, Ben Ben Chang, Julia Dickerson, Tansika Sungmanivong, and Whitney Pennington Rogers. Original music by Hansdale Sue and Allison Leighton Brown.</p></div>
+    <div class="para"><span class="ts">39:50</span><p class="text">So I think it&#x27;s a brilliant critique. It&#x27;s the same one you use for give and take, which is, it&#x27;s great to be a giver, but at some point, you don&#x27;t want to give too much.</p></div>
+    <div class="para"><span class="ts">39:58</span><p class="text">Those people actually suffer at work. Stop using my own work against me, Shawn. Oh, no, no, I think it&#x27;s great.</p></div>
+    <div class="para"><span class="ts">40:03</span><p class="text">If I&#x27;m following you correctly, you&#x27;re saying the police, yeah, we&#x27;re on a podcast.</p></div>
+
+  </article>
+  <p class="hint">
+    Annotate with <a href="https://hypothes.is" target="_blank">Hypothesis</a> &mdash;
+    select any text to highlight or add a note. &middot;
+    <a href="index.html">← All transcripts</a>
+  </p>
+</body>
+</html>

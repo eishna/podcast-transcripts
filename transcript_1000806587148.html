@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Is It Okay To Ghost My Family?</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .para {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      align-items: start;
+    }
+    .ts {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--ts-bg);
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      text-align: center;
+      margin-top: 0.32rem;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Where Should We Begin? with Esther Perel</p>
+    <h1>Is It Okay To Ghost My Family?</h1>
+    <p class="meta">14 Dec 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>She&#x27;s always felt like the outlier in her family. Her parents are both gone now and she&#x27;s wondering if she still has to fit into this family. She left home decades ago and built a very different life from the one she grew up in. But whenever she&#x27;s around her family, she feels like she&#x27;s right back where she started. She wonders if ghosting her family is the only way to finally put her past behind her.</p><p>Esther Callings are a one time, 45-60 minute interventional phone call with Esther. They are edited for time, clarity, and anonymity. If you have a question you would like to talk through with Esther, send a voice memo to producer@estherperel.com.</p><p>Producer’s Note: When our anonymous guests do a session with Esther for the podcast, it is an act of generosity for everyone who listens. These sessions are meant not only to support the people in the room with Esther, but all of us who learn from their stories. Our stories have many chapters, and what you hear is just one moment in someone’s journey. So even though the sessions are anonymous, please remember that real people are behind them and they may be reading your comments.</p><p>Relationships are undergoing a massive cultural shift. We&#x27;ve never been more connected, and we&#x27;ve never felt more disconnected. We crave understanding and collective experience. We want to be seen but we&#x27;re optimizing for isolation. Esther believes that the only way to improve our relationships is to remember the basics of being together. This is why she&#x27;s inviting you to join her for an immersive experience: her international tour, Strangers, Friends, and Lovers. Tickets are selling fast. Get yours now at estherperel.com/tour.</p><p>Also, please join me on Entre Nous, my new home on Substack for anyone who wants to live, love, and work with more connection and imagination. I invite you to sign up and become a free or paid member at estherperel.substack.com</p><p>Learn more about your ad choices. Visit podcastchoices.com/adchoices</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/is-it-okay-to-ghost-my-family/id1237931798?i=1000806587148" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
+  </header>
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">233 paragraphs &middot; 6,642 words</p>
+  </section>
+  <article>
+    <div class="para"><span class="ts">0:00</span><p class="text">Hello, Esther. I&#x27;m a 64-year-old woman, and I am considering ghosting my siblings. My relationship to my family has long been strained.</p></div>
+    <div class="para"><span class="ts">0:13</span><p class="text">I was the youngest of all the kids, and I was the one who left home, while the rest of them have stayed in this rural community.</p></div>
+    <div class="para"><span class="ts">0:25</span><p class="text">We now have class and education differences, but we also have really different perspectives on the ways that we were raised, where I feel an experienced neglect and a lot of difficulty with my father and the mother who was quite unable to show affection or express herself.</p></div>
+    <div class="para"><span class="ts">0:50</span><p class="text">So in any case, when I see them, especially if they come to visit me in the home that I&#x27;ve been able to create, that is a very happy and different kind of family, I feel very anxious and very triggered, and it sets me back quite a bit.</p></div>
+    <div class="para"><span class="ts">1:10</span><p class="text">I have visited them where I can control my contact with them. But my feeling at this point is that I am considering cutting off visits with them.</p></div>
+    <div class="para"><span class="ts">1:23</span><p class="text">When my sisters visited me this past summer on two different occasions, I found myself really taken back and had to literally sedate myself to sort of stay in the room with Ativan or THC.</p></div>
+    <div class="para"><span class="ts">1:41</span><p class="text">And unable to express myself, I&#x27;m just feeling very set back. And, you know, I&#x27;m surprised that it&#x27;s been so many years, and I still feel this way.</p></div>
+    <div class="para"><span class="ts">1:52</span><p class="text">And in fact, it feels worse. So I&#x27;m seeking your counsel. Communicating with someone in their native tongue is a great feeling.</p></div>
+    <div class="para"><span class="ts">2:10</span><p class="text">With Babbel, all you need is 10 minutes a day to make those moments happen. Their Bite Size Daily Lessons can help Thank you you.</p></div>
+    <div class="para"><span class="ts">2:17</span><p class="text">Thank you for speaking a new language in as little as three weeks. Start learning a new language today with Babbel.</p></div>
+    <div class="para"><span class="ts">2:23</span><p class="text">Right now, listeners can save up to 60% off at babbel.com/esther. That&#x27;s Babbel, babbel.com/esther for up to 60% off. Rules and restrictions may apply.</p></div>
+    <div class="para"><span class="ts">2:40</span><p class="text">Run anything on monday.com. Every department in one place. Everyone sees what&#x27;s happening, who&#x27;s on it, and what&#x27;s next. Go to monday.com, the AI work platform.</p></div>
+    <div class="para"><span class="ts">2:57</span><p class="text">Anything to change, to add, to clarify? I guess part of me would like to be a brave person, and it feels like ghosting them or cutting off from them is a cowardly act, but I am not sure what any openness with them would accomplish.</p></div>
+    <div class="para"><span class="ts">3:18</span><p class="text">Before, when they would visit me and I would get stressed out, I thought it was because of my time of life.</p></div>
+    <div class="para"><span class="ts">3:24</span><p class="text">I had kids to raise on a busy job, and now I don&#x27;t have that, but still, it was very anxiety producing, so.</p></div>
+    <div class="para"><span class="ts">3:31</span><p class="text">Can you tell me what makes for the anxiety? Like, what actually, what happens? They continue to treat you like the youngest in the family, and as if you have, what gets re-evoked?</p></div>
+    <div class="para"><span class="ts">3:44</span><p class="text">Yeah. That&#x27;s an interesting question. So I was with one of my sisters, and my son, he saw that I was just sort of holding myself back, and I feel like I&#x27;m not sure.</p></div>
+    <div class="para"><span class="ts">4:01</span><p class="text">I have a very visceral reaction to their presence, to some extent. I feel like I cannot express, I can&#x27;t explain myself, I can&#x27;t argue with them, I can&#x27;t find points of contact where we connect about things.</p></div>
+    <div class="para"><span class="ts">4:18</span><p class="text">So I just, I don&#x27;t know, I just feel really alienated from them. I don&#x27;t know, maybe that&#x27;s not very much, but to go on for you.</p></div>
+    <div class="para"><span class="ts">4:28</span><p class="text">But he said, you&#x27;re so withdrawn, what is going on with you? So he could see it as well. Were you withdrawn back then?</p></div>
+    <div class="para"><span class="ts">4:37</span><p class="text">Yes, I was. Yeah. When I hit adolescence, I really started to feel like I&#x27;m not going to stay here, I want to get out of here.</p></div>
+    <div class="para"><span class="ts">4:47</span><p class="text">I had big ideas, big plans, and actually followed up on a lot of them. I was very willful. And in family situations, I would just often just sit withdrawn and sullen.</p></div>
+    <div class="para"><span class="ts">5:02</span><p class="text">And I often blamed it on the fact that no one ever said to me at any time, like, what&#x27;s wrong?</p></div>
+    <div class="para"><span class="ts">5:09</span><p class="text">What&#x27;s going on with you? Or what&#x27;s going on in your life? Nothing. It was as if they couldn&#x27;t see me.</p></div>
+    <div class="para"><span class="ts">5:17</span><p class="text">And it took me a really long time in my 20s before some sort of friends called me out on my behavior.</p></div>
+    <div class="para"><span class="ts">5:26</span><p class="text">And I sort of learned that my behavior had an effect on people. But I grew up in such a way where how I was was not registered.</p></div>
+    <div class="para"><span class="ts">5:36</span><p class="text">I was just ignored because I didn&#x27;t quite fit. I didn&#x27;t play along with the family scenarios. How many siblings?</p></div>
+    <div class="para"><span class="ts">5:46</span><p class="text">Three siblings, all older, quite a bit older. So I&#x27;m the youngest by a long shot. All sisters? Two sisters and a brother.</p></div>
+    <div class="para"><span class="ts">5:56</span><p class="text">And we lived out in the country and across the road were three more cousins who were the exact same ages as my siblings.</p></div>
+    <div class="para"><span class="ts">6:06</span><p class="text">So there were six kids the similar age and then me a lot younger. And you were a lot younger by accident, by circumstance, by desire?</p></div>
+    <div class="para"><span class="ts">6:18</span><p class="text">They said I was planned, but, you know, my siblings always said I was an accident, but my parents said I was planned.</p></div>
+    <div class="para"><span class="ts">6:27</span><p class="text">And you felt? I felt, well, I felt once I got to school, I was very happy to be in school.</p></div>
+    <div class="para"><span class="ts">6:36</span><p class="text">I got attention. I got teachers interested in me and would talk to me. So I enjoyed school very much, but I was alone a lot.</p></div>
+    <div class="para"><span class="ts">6:48</span><p class="text">And I guess as a child that gave me, certainly gave me willfulness and a sense of how to entertain myself, and I would write and draw and do that.</p></div>
+    <div class="para"><span class="ts">7:03</span><p class="text">But I felt though that sort of out of the loop with the other kids, with other siblings, and quite isolated, I think.</p></div>
+    <div class="para"><span class="ts">7:14</span><p class="text">With other kids in school or you had? With my siblings, with my siblings, yeah. And why now? I don&#x27;t know.</p></div>
+    <div class="para"><span class="ts">7:25</span><p class="text">I think it&#x27;s really interesting. I mean, like I said, when they- You haven&#x27;t exercised your willfulness in a while?</p></div>
+    <div class="para"><span class="ts">7:33</span><p class="text">Well, you know, I would visit them. So I would control things when I can visit them. I can sort of duck in and out.</p></div>
+    <div class="para"><span class="ts">7:43</span><p class="text">I can leave. I can, you know, manage it. How often is that? Maybe once or twice a year now.</p></div>
+    <div class="para"><span class="ts">7:51</span><p class="text">Maybe a bit more before. But they hadn&#x27;t visited me for a long time. They- So they came together? No.</p></div>
+    <div class="para"><span class="ts">8:00</span><p class="text">One sister came once, and then a month later, another sister came. For how long? Just a few days. But it was so unbearable that you would be willing to topple the entire edifice?</p></div>
+    <div class="para"><span class="ts">8:19</span><p class="text">Well, I feel, yeah, I could do it quietly, perhaps. And just sort of, you know, we&#x27;re older. I could- Just as, for the most part, they stopped visiting me, I could do the same.</p></div>
+    <div class="para"><span class="ts">8:37</span><p class="text">I certainly don&#x27;t ever want them to visit me again. But I guess at root also, I want to know what the hell is going on?</p></div>
+    <div class="para"><span class="ts">8:43</span><p class="text">Why? That&#x27;s what I&#x27;m asking you. Yeah. Why can&#x27;t I- Why can&#x27;t I bear to be with them? Well, you did say it puts me right back.</p></div>
+    <div class="para"><span class="ts">8:56</span><p class="text">Yeah. So something is being activated, except that when it was happening back then, you didn&#x27;t have any control over it.</p></div>
+    <div class="para"><span class="ts">9:09</span><p class="text">Right. To decide about the demise or the neglect or the petering out or the attrition of the relationship today, is to give you the control or the power to decide where this is going.</p></div>
+    <div class="para"><span class="ts">9:27</span><p class="text">Right. So, same act, different resolution. I think in those days, what I did is I went to college, I traveled, I went to grad school, I went far, far away many times.</p></div>
+    <div class="para"><span class="ts">9:43</span><p class="text">I just did what I did, I think. Right. But that means that you found your agency and your power away from the family.</p></div>
+    <div class="para"><span class="ts">9:53</span><p class="text">But every time you enter the family, you re-experience the isolation, the helplessness, the I don&#x27;t fit in. Yes. That kind of thing.</p></div>
+    <div class="para"><span class="ts">10:03</span><p class="text">Taking matters in your own hands about the fate of these relationships is a way to say, this time, I decide how this is going to play out.</p></div>
+    <div class="para"><span class="ts">10:16</span><p class="text">But I don&#x27;t know why now. I&#x27;m going to still ask you what happened that suddenly this has an urgency for you.</p></div>
+    <div class="para"><span class="ts">10:23</span><p class="text">I think just having the sister&#x27;s visit back to back like that and I just felt thrown back into a place where I didn&#x27;t know myself and it took me several days to recover.</p></div>
+    <div class="para"><span class="ts">10:40</span><p class="text">And yeah, so agitated, nervous system, out of whack. And you know, otherwise, I think I&#x27;ve sort of, you know, managing okay and, you know, managing my life, but I just felt so sort of helpless.</p></div>
+    <div class="para"><span class="ts">10:56</span><p class="text">Yeah. Do they notice? If I ask them, how are things going with your younger sister, they would say? She&#x27;s the same.</p></div>
+    <div class="para"><span class="ts">11:05</span><p class="text">Which is? Moody, a brat sometimes. Like if I push back on some ideas of theirs, or that I&#x27;m a brat, or that was what they always used to say, or if we go anywhere that&#x27;s political, then it just completely breaks down.</p></div>
+    <div class="para"><span class="ts">11:29</span><p class="text">And my brother-in-law told me, you know, that if I feel the way I feel, I should leave the US.</p></div>
+    <div class="para"><span class="ts">11:36</span><p class="text">And, you know, just very little, very few bridges, I feel like. Any different relationship with your brother or with the cousins?</p></div>
+    <div class="para"><span class="ts">11:48</span><p class="text">Are you the only one of the whole gang that left? There was a younger cousin than me that was eventually born who also left, but a lot of people have stayed, yeah.</p></div>
+    <div class="para"><span class="ts">11:58</span><p class="text">Most people are there. And are you in touch with that cousin? No. No, not really. I do feel like I&#x27;m the one who is just sort of anti and is a black sheep, whatever you want to say.</p></div>
+    <div class="para"><span class="ts">12:14</span><p class="text">Even when I encounter other cousins, they&#x27;re sort of, why are you so serious? And why don&#x27;t you play along?</p></div>
+    <div class="para"><span class="ts">12:22</span><p class="text">And alcohol is a big part of how people interact and I don&#x27;t drink anymore. And yeah, I&#x27;m just no fun to them.</p></div>
+    <div class="para"><span class="ts">12:33</span><p class="text">Yeah. We have to take a brief break, so stay with us. Support for Where Should We Begin comes from quints.</p></div>
+    <div class="para"><span class="ts">12:54</span><p class="text">We ask a lot from our clothes in the winter. They have to keep us warm and look good while they do it.</p></div>
+    <div class="para"><span class="ts">13:00</span><p class="text">For high-quality essentials that make getting dressed during the colder months effortless at prices that make sense, you might want to try quints.</p></div>
+    <div class="para"><span class="ts">13:09</span><p class="text">Quints has a curated selection of pieces designed to keep you warm all season long, like their responsibly sourced down outerwear and cozy cashmere gloves and scarves.</p></div>
+    <div class="para"><span class="ts">13:19</span><p class="text">I have some pieces from quints, and the one I reach for most often when it gets cold is the Mongolian cashmere wrap.</p></div>
+    <div class="para"><span class="ts">13:26</span><p class="text">It&#x27;s incredibly soft, and I love that I can just throw it over whatever I am wearing when I need an extra layer.</p></div>
+    <div class="para"><span class="ts">13:32</span><p class="text">It&#x27;s warm without feeling too heavy, and it looks lovely with just about anything. Stock up on quality that will carry you through the winter.</p></div>
+    <div class="para"><span class="ts">13:40</span><p class="text">Download the quints app for app-exclusive offers or go to quints.com. Get free shipping on your order and 365-day returns, now available in Canada and the UK too.</p></div>
+    <div class="para"><span class="ts">13:52</span><p class="text">And when quints asks where you heard about them, let them know it was Where Should We Begin? It&#x27;s the best way to support the show.</p></div>
+    <div class="para"><span class="ts">14:03</span><p class="text">Support for Where Should We Begin comes from Wayfair. The gifts we give and the spaces we create during the holiday season are rarely just about the items themselves.</p></div>
+    <div class="para"><span class="ts">14:13</span><p class="text">They&#x27;re about the traditions we keep, the people we invite in, and the way we express care. If you&#x27;re looking for festive home essentials or thoughtful gifts, Wayfair delivers high-quality, customer-trusted products to help you make the most of the holiday season.</p></div>
+    <div class="para"><span class="ts">14:29</span><p class="text">I&#x27;ve been really happy with the decorative pillows I got from Wayfair. They&#x27;re an easy way to give a room a little refresh.</p></div>
+    <div class="para"><span class="ts">14:36</span><p class="text">One of my favorite things to give people for the holiday is something for their kitchen. Wayfair has a great selection of kitchen essentials, especially if you&#x27;re shopping for someone who loves to cook or entertain.</p></div>
+    <div class="para"><span class="ts">14:48</span><p class="text">Make the holiday shopping season even more rewarding with Wayfair rewards. For just $29 per year, you can get 5% back in rewards on every purchase.</p></div>
+    <div class="para"><span class="ts">14:58</span><p class="text">Head to wayfair.com to shop all things home for the holiday. That&#x27;s wayfair.com. Terms apply. Wayfair, every style, every home.</p></div>
+    <div class="para"><span class="ts">15:10</span><p class="text">Support for Where Should We Begin comes from Masterclass. The key to a long, happy life isn&#x27;t the right cocktail of supplements or pilates six times a week.</p></div>
+    <div class="para"><span class="ts">15:20</span><p class="text">It&#x27;s curiosity, and the desire to continue learning and growing even as you age is what keeps you young. Enter Masterclass.</p></div>
+    <div class="para"><span class="ts">15:29</span><p class="text">Masterclass is the platform that aggregates wisdom from the world&#x27;s best instructors. And for just $10 a month built annually, you can access more than 200 classes across 13 categories, so you can indulge your curiosity and learn from the best to become your best.</p></div>
+    <div class="para"><span class="ts">15:47</span><p class="text">I&#x27;ve had my eye on José Andrés&#x27; series Food, Stories, and Connections. I love that it&#x27;s not just about learning new recipes, but about the role food plays in bringing people together.</p></div>
+    <div class="para"><span class="ts">15:59</span><p class="text">And as someone who loves having people around my table, it&#x27;s a class I&#x27;d really enjoy taking. Masterclass keeps adding new classes, so there&#x27;s never been a better time to get in.</p></div>
+    <div class="para"><span class="ts">16:11</span><p class="text">Right now, you get up to 50% of any annual membership at masterclass.com/begin. That&#x27;s up to 50% off at masterclass.com/begin.</p></div>
+    <div class="para"><span class="ts">16:23</span><p class="text">Head to masterclass.com/begin to see the latest offer. And if you were to not see them anymore, what would it give you?</p></div>
+    <div class="para"><span class="ts">16:42</span><p class="text">How would it change your life? Well, at times, it makes me feel a little triumphant, and I don&#x27;t know if that would be a good thing or not.</p></div>
+    <div class="para"><span class="ts">16:55</span><p class="text">Sort of, I&#x27;ve done it. It being what? I&#x27;ve cut it off. I mended this. It&#x27;s over. I&#x27;m not doing this anymore.</p></div>
+    <div class="para"><span class="ts">17:05</span><p class="text">Keep going. This being what? You have a whole monologue in your head. I know. I know. Trying to reach, trying to find connections.</p></div>
+    <div class="para"><span class="ts">17:22</span><p class="text">Because at this point, I don&#x27;t even, there&#x27;s very little that we have that connects us anymore with both parents being gone.</p></div>
+    <div class="para"><span class="ts">17:30</span><p class="text">Yeah, I can tell we&#x27;re getting at something because I don&#x27;t, I&#x27;m losing my, I&#x27;m losing something. Going blank? Yeah.</p></div>
+    <div class="para"><span class="ts">17:38</span><p class="text">What would it accomplish? I wish I were the kind of person that could manage these feelings and deal with it maturely.</p></div>
+    <div class="para"><span class="ts">17:49</span><p class="text">But I do feel like I become like a child, and child like this, and again, again, but I don&#x27;t know how to shift it.</p></div>
+    <div class="para"><span class="ts">18:00</span><p class="text">When your sister comes to visit, she thinks, I&#x27;m looking forward to seeing my younger sister? Yeah, I think so.</p></div>
+    <div class="para"><span class="ts">18:10</span><p class="text">Or she had a dental appointment? No, there&#x27;s definitely family, a lot of it is duty for my siblings, my brother especially.</p></div>
+    <div class="para"><span class="ts">18:21</span><p class="text">You support your family out of a sense of duty. You have to keep up relations. Family, you have to show up, but you have to go to funerals.</p></div>
+    <div class="para"><span class="ts">18:31</span><p class="text">You have to do those kinds of things. There&#x27;s a rules. I don&#x27;t really abide by those rules. I don&#x27;t feel that in the same way.</p></div>
+    <div class="para"><span class="ts">18:40</span><p class="text">But I think my sisters also came to see their nephews, and also there&#x27;s a baby in the picture now, so that that drew people.</p></div>
+    <div class="para"><span class="ts">18:54</span><p class="text">Is there a fondness at all to see each other? I&#x27;m kind of glad to see you. Yes. Yeah. To some extent.</p></div>
+    <div class="para"><span class="ts">19:05</span><p class="text">But it doesn&#x27;t, it doesn&#x27;t sort of sustain things very long. It&#x27;s hard to sustain. And then I just get agitated.</p></div>
+    <div class="para"><span class="ts">19:14</span><p class="text">I will try to do something. I go for a walk or go figure out something to do. And I find that when they&#x27;re out of their element, they can be very inert and sort of unmoving.</p></div>
+    <div class="para"><span class="ts">19:28</span><p class="text">And I have to sort of be the instigator and get them moving. I feel like they get very thrown when they&#x27;re out of their space.</p></div>
+    <div class="para"><span class="ts">19:38</span><p class="text">But that may be annoying. Yeah. And boring. Yeah. But that doesn&#x27;t make you triumphant. Right. So, triumph over what?</p></div>
+    <div class="para"><span class="ts">19:49</span><p class="text">What is the vengeance? Yeah. What is the victory? What account are you trying to settle? Because people who are lost when they leave their home, okay.</p></div>
+    <div class="para"><span class="ts">20:01</span><p class="text">So, they&#x27;re high-maintenance guests. But that doesn&#x27;t connect with the feelings that you describe. Well, I think it may come down to those different narratives about the way that we were brought up, and different relationships to, especially my dad.</p></div>
+    <div class="para"><span class="ts">20:18</span><p class="text">Can you say more? So, leaving, cutting off would be a way to claim my narrative as precedence, that there&#x27;s of my dad as a really wonderful guy, a saint-like guy, and mine is different from that, and so it&#x27;s a rejection of that place again, and of the narrative of the family.</p></div>
+    <div class="para"><span class="ts">20:45</span><p class="text">But it&#x27;s not difficult to be right and alone. Right. Right. You know, you stand with yourself, you can hold your narrative, but that&#x27;s- Yeah.</p></div>
+    <div class="para"><span class="ts">21:02</span><p class="text">Yeah. Yeah. I don&#x27;t know if it&#x27;s triumph or defeat. Right. Right. I don&#x27;t have a stake in what you end up doing, but I think part of what you&#x27;re asking me is, what am I actually doing and what am I doing it for?</p></div>
+    <div class="para"><span class="ts">21:17</span><p class="text">Right. And what do I hope to achieve by doing so? And will it actually change my life or make me feel like I&#x27;m less alone with my own narrative?</p></div>
+    <div class="para"><span class="ts">21:28</span><p class="text">No. Yes, that&#x27;s right. Not at all. Because I&#x27;ll live with my story and I&#x27;ll think I was right. But so what?</p></div>
+    <div class="para"><span class="ts">21:36</span><p class="text">If I&#x27;m by myself, I&#x27;m being right without a single pushback is not challenging and not affirming. You know, the question I&#x27;m asking you is, what happens to you?</p></div>
+    <div class="para"><span class="ts">21:49</span><p class="text">Even what happens to you physically when you are around them? It&#x27;s like you say, I regress, I become that little girl.</p></div>
+    <div class="para"><span class="ts">21:58</span><p class="text">I feel all tense, I feel all speechless. It&#x27;s like I don&#x27;t know how to stay an adult when I am with them.</p></div>
+    <div class="para"><span class="ts">22:06</span><p class="text">It&#x27;s a kind of an instant reenactment. And then I find that I, you know, I marshal support for my point of view from my husband and my kids as well.</p></div>
+    <div class="para"><span class="ts">22:21</span><p class="text">So we can tend to see things similarly as opposed to the natal family. So you have troops to support you.</p></div>
+    <div class="para"><span class="ts">22:32</span><p class="text">Yeah. Backups. Yeah, I do. So they can really see how miserable it was, and how you shouldn&#x27;t have to go through this again today, and therefore it may be better for you if you had no contact.</p></div>
+    <div class="para"><span class="ts">22:51</span><p class="text">Well, I don&#x27;t know if they would go that far. But one of them said, you know, I don&#x27;t know that I need to see them again for maybe 10 years or so.</p></div>
+    <div class="para"><span class="ts">23:00</span><p class="text">They live far away. Another one said, you know, they seem like they&#x27;ve been lobotomized. The sort of what&#x27;s going on, the class differences and education differences are such a vast gulf that it&#x27;s really hard to find those places of connection to hang out with them that way.</p></div>
+    <div class="para"><span class="ts">23:24</span><p class="text">They like nature? Maybe one of them does like to go for a walk or something, yeah. I mean, this is not about finding commonalities of interests and values and politics.</p></div>
+    <div class="para"><span class="ts">23:43</span><p class="text">Now you can say, why am I preserving a family bond? And what does it mean to preserve that bond?</p></div>
+    <div class="para"><span class="ts">23:49</span><p class="text">And if I disconnect from that lineage, do I actually think that I am therefore more different? Will it confirm that I really don&#x27;t belong there?</p></div>
+    <div class="para"><span class="ts">24:02</span><p class="text">Sometimes cutoffs take more psychic energy than weak connections. Right, right. That&#x27;s why I thought ghosting is an interesting, ghost is sort of like a sliding away rather than I&#x27;m going to break with you.</p></div>
+    <div class="para"><span class="ts">24:22</span><p class="text">But yes, I see what you mean. I&#x27;ve felt that even as I&#x27;ve entertained this, this idea that it takes psychic energy to...</p></div>
+    <div class="para"><span class="ts">24:31</span><p class="text">It takes more energy to not be in contact with people than to actually be in weak links. Yeah. Yeah.</p></div>
+    <div class="para"><span class="ts">24:39</span><p class="text">Yeah. Okay. Especially, it&#x27;s not like they, any of them have intentionally or even non-intentionally gone out to hurt you.</p></div>
+    <div class="para"><span class="ts">24:51</span><p class="text">Right. Not lately, but... They may be taunted you as a kid. Yes. Right. But yes. Right. You know, this is not a bunch of mean people who are out to get you.</p></div>
+    <div class="para"><span class="ts">25:06</span><p class="text">Right. Right. This is people against whom you measure the integrity of your identity. If I have zero contact with them, then maybe I really have confirmed that I have nothing in common with them, that I don&#x27;t really belong there, that I&#x27;m some kind of an accident de parcours, as they say in French, you know, mistransplanted something in the wrong ecology.</p></div>
+    <div class="para"><span class="ts">25:38</span><p class="text">Does that need to be settled is the question. There&#x27;s something you&#x27;re trying to settle, but I don&#x27;t know if this is the way to settle it.</p></div>
+    <div class="para"><span class="ts">25:47</span><p class="text">Right. Right. Do you feel that because they don&#x27;t see the way you died, the way you saw him, that they&#x27;re denying your experience, that?</p></div>
+    <div class="para"><span class="ts">25:59</span><p class="text">No, not really. No. Okay. No. I mean, you&#x27;re not the first person that says, when our parents died, the family kind of distanced itself.</p></div>
+    <div class="para"><span class="ts">26:11</span><p class="text">We were basically kept together by the nucleus of our parents, and when the parents passed away, we didn&#x27;t see each other anymore, or we saw each other every five years, or this is not an uncommon, what you&#x27;re asking me is, should I make an effort?</p></div>
+    <div class="para"><span class="ts">26:30</span><p class="text">I come from a cultural background that says, family matters, and nobody cares if you like them or not, you do what&#x27;s right.</p></div>
+    <div class="para"><span class="ts">26:40</span><p class="text">And I don&#x27;t feel like playing by those rules, and I&#x27;ve never played by the rules of my cultural background, which is why I created a whole new life for myself.</p></div>
+    <div class="para"><span class="ts">26:50</span><p class="text">But I want to take action. And this I want to take action now, after their visit, warrants thinking. Like, what happened there?</p></div>
+    <div class="para"><span class="ts">27:01</span><p class="text">That suddenly there is this action urgency. Yeah. Yeah, I don&#x27;t mean I&#x27;m trying to figure out what triggers, what is triggered.</p></div>
+    <div class="para"><span class="ts">27:11</span><p class="text">And I&#x27;ve, you know, I&#x27;ve seen a therapist who tried to do EMDR, and trying to figure out like sort of what is at the root here, but I still, you know, I don&#x27;t know why I get agitated in that way.</p></div>
+    <div class="para"><span class="ts">27:28</span><p class="text">Well, one thing you do say is that you become speechless and it all goes physical. It gets transported into the body and the body goes all tight.</p></div>
+    <div class="para"><span class="ts">27:42</span><p class="text">You call it stress that is a catch-all. That doesn&#x27;t say much. But you go tight. Definitely. Yeah. And I don&#x27;t recognize myself, I guess.</p></div>
+    <div class="para"><span class="ts">27:54</span><p class="text">I can float along with, you&#x27;re talking about my identity is challenged. I can float along with a certain idea about how I am and who I am, and how I can be in the world, and how I can interact with it.</p></div>
+    <div class="para"><span class="ts">28:09</span><p class="text">And then when I encounter them, I&#x27;m shown that I have not that, that I have these other parts that are so undeveloped.</p></div>
+    <div class="para"><span class="ts">28:20</span><p class="text">I guess I don&#x27;t want to see those parts. Okay. Right. Is that a new thought? Yeah, I think so.</p></div>
+    <div class="para"><span class="ts">28:28</span><p class="text">Yeah. We are in the midst of our session. There is still so much to talk about, so stay with us.</p></div>
+    <div class="para"><span class="ts">28:45</span><p class="text">Support for Where Should We Begin comes from Anthropic. Imagine a tool that could take a whole bunch of the most tedious tasks off your plate, leaving you more time to actually be productive.</p></div>
+    <div class="para"><span class="ts">28:56</span><p class="text">Well, you don&#x27;t have to imagine it. It&#x27;s Claude. Claude is the AI for problem solvers. It&#x27;s the collaborator that understands your entire workflow and thinks with you, not for you.</p></div>
+    <div class="para"><span class="ts">29:08</span><p class="text">Whether you&#x27;re debugging code at midnight, building a financial model, or strategizing your next business move, Claude extends your thinking to tackle the problems that matter.</p></div>
+    <div class="para"><span class="ts">29:18</span><p class="text">Claude isn&#x27;t just for quick questions. You can handle a whole task like turning rough inputs into a deck or building a spreadsheet with working formulas.</p></div>
+    <div class="para"><span class="ts">29:27</span><p class="text">Claude does the work and hands back something finished that you can open and edit. And it works with your files and the tools you already use, like Google Drive, Gmail, and Slack.</p></div>
+    <div class="para"><span class="ts">29:38</span><p class="text">Hand off the tedious work to Claude. Try it on any paid plan at claude.ai/begin. That&#x27;s claude.ai/begin and check out Claude Pro, which includes access to all of the features mentioned in today&#x27;s episode.</p></div>
+    <div class="para"><span class="ts">29:53</span><p class="text">claude.ai/begin. Support for Where Should We Begin comes from Shopify. Many of us might be looking to make a big life change in the new year.</p></div>
+    <div class="para"><span class="ts">30:05</span><p class="text">For some, that means finally taking that leap of faith and starting a business. Shopify gives you the right tools to turn your dream into a reality.</p></div>
+    <div class="para"><span class="ts">30:14</span><p class="text">Shopify&#x27;s pre-build website themes and AI site builder make it easy to launch a beautiful, professional-looking store without ever touching a line of code.</p></div>
+    <div class="para"><span class="ts">30:24</span><p class="text">Shopify&#x27;s mobile app lets you run your store from anywhere, from tracking inventory to customer support to handling payments and more.</p></div>
+    <div class="para"><span class="ts">30:32</span><p class="text">You also get your own AI e-commerce expert. Sidekick that can help you manage almost any business task with a single prompt, including holiday discounts.</p></div>
+    <div class="para"><span class="ts">30:41</span><p class="text">And there&#x27;s a reason so many businesses thrive on Shopify. You can easily sell everywhere people shop, online, in person, across social media, and even AI chats.</p></div>
+    <div class="para"><span class="ts">30:52</span><p class="text">Shopify powers millions of businesses worldwide, from household names to small businesses just getting started. If this is the year you start your business, go to shopify.com/esther to start your free trial.</p></div>
+    <div class="para"><span class="ts">31:05</span><p class="text">That&#x27;s shopify.com/esther. Support for Where Should We Begin comes from MIDI Health. What&#x27;s happening inside your own body is incredibly personal, almost by definition.</p></div>
+    <div class="para"><span class="ts">31:20</span><p class="text">But how you respond and react to internal changes can have an outward effect on those closest to you. When your body is changing, it&#x27;s understandable that your relationships can change, too.</p></div>
+    <div class="para"><span class="ts">31:31</span><p class="text">And menopause and the symptoms that accompany it is no different. Many of the conversations around menopause in my office center around the experience of the loss of libido, spontaneous arousal with a feeling that many women describe as flatness or numbness or dullness or changes in orgasm or changes in responsiveness.</p></div>
+    <div class="para"><span class="ts">31:55</span><p class="text">So how to stay connected to one&#x27;s own erotic self while transitioning from perimenopause into menopause is a conversation to be had both with professionals and with our partners.</p></div>
+    <div class="para"><span class="ts">32:08</span><p class="text">And with Midy, you can connect with a clinician who understands these symptoms and can help you find the treatment that you need.</p></div>
+    <div class="para"><span class="ts">32:15</span><p class="text">Built by women who&#x27;ve been there themselves, Midy is virtual care exclusively for women&#x27;s hormonal health. And yes, it is covered by most major insurance plans.</p></div>
+    <div class="para"><span class="ts">32:24</span><p class="text">Midy is here to help women feel seen, heard, and finally get a treatment that actually helps. Your symptoms have answers.</p></div>
+    <div class="para"><span class="ts">32:32</span><p class="text">Visit joinmidy.com right now to book your first visit today. That&#x27;s joinmidi.com to book your first visit. joinmidy.com. Insurance coverage varies.</p></div>
+    <div class="para"><span class="ts">32:43</span><p class="text">Check with your plan for coverage. Seeing them is seeing where I come from. Seeing where I come from is seeing parts of me that I&#x27;ve labored my entire life to leave behind.</p></div>
+    <div class="para"><span class="ts">33:00</span><p class="text">Right. So when you say that, my first thought is instead of trying to cut them off, maybe she should try to bring the other parts in.</p></div>
+    <div class="para"><span class="ts">33:13</span><p class="text">Yeah. Without thinking it&#x27;s going to contaminate you, it&#x27;s going to weaken the persona that you have created. When you say pull the other parts in, pull the other parts of myself.</p></div>
+    <div class="para"><span class="ts">33:28</span><p class="text">Yeah. Into that relationship as well. No. Yeah. Yes. Into that relationship maybe too. I was first thinking into your image of yourself.</p></div>
+    <div class="para"><span class="ts">33:37</span><p class="text">Yeah. I have inside of me something very simple and very rural and very grounded in tradition and continuity. I have inside of me something very urban and very eclectic and very adventurous and curious about change rather than just about continuity.</p></div>
+    <div class="para"><span class="ts">33:57</span><p class="text">Actually, it&#x27;s probably what makes me as rich or as smart as I am, is the fact that I have tasted very different value systems and views of life.</p></div>
+    <div class="para"><span class="ts">34:10</span><p class="text">These things all live inside of me, including the will that I developed. And that will came directly, it&#x27;s a resource I carry that came directly from my standoff, if you want, with my origins.</p></div>
+    <div class="para"><span class="ts">34:27</span><p class="text">But I wouldn&#x27;t have that will if I didn&#x27;t have the standoff. So the standoff is not a thing to leave behind, it&#x27;s actually a thing to recognize and then put on the shelf.</p></div>
+    <div class="para"><span class="ts">34:42</span><p class="text">As one of the part of the memoranda. Yeah, my husband has told me that as well, at times, yes.</p></div>
+    <div class="para"><span class="ts">34:54</span><p class="text">How does he say it? Because I was about to ask you, what does he say? Yeah, he has said things like, I hope that sometime you&#x27;ll be able to come to a different sort of rapprochement with your father, you know, a different way of seeing your father, and not only be rebellious and angry.</p></div>
+    <div class="para"><span class="ts">35:14</span><p class="text">I think that&#x27;s the insinuation. So when they see him as he was a full man, who do they see?</p></div>
+    <div class="para"><span class="ts">35:23</span><p class="text">Who do my siblings see as my father? They see a very nice person who liked people very much, and was very friendly, and could talk to anybody, and gave good advice, and things like that.</p></div>
+    <div class="para"><span class="ts">35:42</span><p class="text">And you? I see someone very controlling, someone who was absent, and then regretful of his absence, and tried to then clutch on to me as the youngest, when it was already sort of too late.</p></div>
+    <div class="para"><span class="ts">36:02</span><p class="text">I was already adolescent and out the door. I saw that in his relationship with my mom as well. Felt that she was sort of subdued by him.</p></div>
+    <div class="para"><span class="ts">36:16</span><p class="text">And so you became the fierce person that was going to fight her battle and yours. So you should thank your dad.</p></div>
+    <div class="para"><span class="ts">36:28</span><p class="text">Gave you quite a training ground. Yes. Yes. Definitely. You know, without him, you&#x27;d be a pumpkin. Exactly. That&#x27;s true.</p></div>
+    <div class="para"><span class="ts">36:40</span><p class="text">Honestly. You know, it takes resistance training. For sure. Yeah, that&#x27;s right. And they didn&#x27;t have that. So they&#x27;re content.</p></div>
+    <div class="para"><span class="ts">36:51</span><p class="text">They&#x27;re content to be there, content to go along. Right. How many years difference is there? Between me and my siblings, seven, eight, and 11.</p></div>
+    <div class="para"><span class="ts">37:05</span><p class="text">So he may have been in a different life stage, but in any case. Yes, he was. Yeah. And he really gave you a formidable training ground.</p></div>
+    <div class="para"><span class="ts">37:19</span><p class="text">You would be left like a pumpkin if you hadn&#x27;t had that thing to fight against, to prove to you, to I&#x27;ll show you, I won&#x27;t, I&#x27;ll never watch me.</p></div>
+    <div class="para"><span class="ts">37:31</span><p class="text">I mean, you are one big person of defiance. Yes. He deserves a flower on his grave. You see, there&#x27;s a distinction between what a person did and what it did to you, and what you did with it.</p></div>
+    <div class="para"><span class="ts">38:01</span><p class="text">So he may have had his rules, he may have been rigid, controlling, etc. And what it did to you is it defined you in position to him.</p></div>
+    <div class="para"><span class="ts">38:11</span><p class="text">And what you did with it is that you took every ounce of energy that you had and you were going to outsmart everybody and outdo everyone and use this as your, really as your act of defiance.</p></div>
+    <div class="para"><span class="ts">38:25</span><p class="text">So I don&#x27;t know if you actually described it like that, that your siblings would be that in disagreement. Yeah, right.</p></div>
+    <div class="para"><span class="ts">38:36</span><p class="text">They were three of them and so maybe his control got a little more diluted. But basically, yes, all the things that they saw was there and it came with a certain authority.</p></div>
+    <div class="para"><span class="ts">38:52</span><p class="text">And that authority fostered your rebellion. Right. See, I think, and this is having met you literally half an hour ago.</p></div>
+    <div class="para"><span class="ts">39:07</span><p class="text">But instead of cutting off from your siblings because you can&#x27;t find a unified narrative, and a shared perspective on what took place at home, perhaps what needs to change a little bit first is your own story.</p></div>
+    <div class="para"><span class="ts">39:26</span><p class="text">The way that you tell it to yourself, not even to them. Yeah. I mean, I tell the story of, I sort of have the image of a vortex that sucks me down, and I have to exert all my energy to pull myself out and away from there.</p></div>
+    <div class="para"><span class="ts">39:49</span><p class="text">And that has propelled me. Like you said, I&#x27;m defined by defiance. The opposite, pushing against. Pushing against means that you need someone to push against.</p></div>
+    <div class="para"><span class="ts">40:03</span><p class="text">Yeah. So it probably would be dangerous to cut off with them because I&#x27;ll have to push against someone else.</p></div>
+    <div class="para"><span class="ts">40:14</span><p class="text">Good point. Good point. It&#x27;s like what you think was a problem, may have been problematic, but it was also the core of something that really became part of how you define yourself.</p></div>
+    <div class="para"><span class="ts">40:31</span><p class="text">It&#x27;s so interesting because when I listen to you, listen to your podcast and I can hear people talking to you, I can say, oh, come on, can&#x27;t you see?</p></div>
+    <div class="para"><span class="ts">40:41</span><p class="text">Can&#x27;t you see? This is what&#x27;s happening. But I can&#x27;t see this for myself, of course. I can&#x27;t see my own either.</p></div>
+    <div class="para"><span class="ts">40:49</span><p class="text">Yeah. When you&#x27;re in it, you&#x27;re in it. When you get to see it differently and it fits, not if it&#x27;s forced, it opens up a whole different range of possibility.</p></div>
+    <div class="para"><span class="ts">41:02</span><p class="text">If your siblings tell you, you are so belligerent and moody, and you said that is absolutely true. Instead of that, no, it is.</p></div>
+    <div class="para"><span class="ts">41:16</span><p class="text">And it&#x27;s interesting what that has done for me. Right. Right. You&#x27;ll actually have an interesting conversation with them. Yeah.</p></div>
+    <div class="para"><span class="ts">41:26</span><p class="text">Yeah. Because I just stop. I just stop and say, you don&#x27;t know me and you can&#x27;t know me, and I won&#x27;t let you know me in a way, right?</p></div>
+    <div class="para"><span class="ts">41:39</span><p class="text">Yeah. What else does your husband say? He seems to be a wise person. I mean, he&#x27;s there while all of this is happening.</p></div>
+    <div class="para"><span class="ts">41:52</span><p class="text">Yes. Yeah. Does he manage to speak with them and to exchange things? He, it&#x27;s exhausting for him. It&#x27;s very exhausting.</p></div>
+    <div class="para"><span class="ts">42:01</span><p class="text">I mean, he is very much, he&#x27;s very much working on, I want to say himself, but his reactivity and he&#x27;s working to be more open and accepting of what all is there and being more loving.</p></div>
+    <div class="para"><span class="ts">42:20</span><p class="text">So, I mean, it&#x27;s a process that he&#x27;s gone through in relationship to our kids and also to me. You know, he&#x27;s really striving to be less judging and that would be a tenancy that he has and me too.</p></div>
+    <div class="para"><span class="ts">42:35</span><p class="text">Right. I was thinking you found each other. We&#x27;re both the same, yeah, very much. But yeah, he&#x27;s working on that more actively than I am, I think, yeah.</p></div>
+    <div class="para"><span class="ts">42:48</span><p class="text">But he finds it exhausting. Did your children have contact with their grandparents? Yeah, to some extent, my husband&#x27;s father and my mother were the only ones that were known.</p></div>
+    <div class="para"><span class="ts">43:01</span><p class="text">And, you know, they knew my mother as my father-in-law was very loving, open person, where my mother was quite, she could be quite, she wasn&#x27;t very affectionate and kind of quirky.</p></div>
+    <div class="para"><span class="ts">43:17</span><p class="text">And they appreciated her sort of quirkiness, but she&#x27;s not the quintessential cookie-baking grandmother kind of thing. Not at all.</p></div>
+    <div class="para"><span class="ts">43:31</span><p class="text">So if you told the story with this new introduction, how would you tell it? I grew up the youngest of four children by a long shot.</p></div>
+    <div class="para"><span class="ts">43:45</span><p class="text">And because of that, I had a very different experience of my parents and my older siblings did. In what way were they different?</p></div>
+    <div class="para"><span class="ts">43:55</span><p class="text">Oh, that I experienced my father at a time of his life when he was absent for quite a while, and then when he returned and was around more often, I was had already determined to, I&#x27;m not telling this story very well, to leave that place.</p></div>
+    <div class="para"><span class="ts">44:22</span><p class="text">I had developed a lot of resources because I was alone. A lot of the time, I developed my creativity and my ability to entertain myself, and draw, and write, and read, and then began to see for myself a life different than what was available to me there.</p></div>
+    <div class="para"><span class="ts">44:47</span><p class="text">So by striving against my father and the mores of the place I grew up, I propelled myself into quite a different life that I am delighted to have lived, and was able to create a family that is supportive, and loving, and open, and appreciates all the people who are in it, and tries to attend to them.</p></div>
+    <div class="para"><span class="ts">45:25</span><p class="text">That&#x27;s a good story, I think. Am I missing anything? No, you can add lots of things, but it&#x27;s a very, it&#x27;s definitely, how is it to start?</p></div>
+    <div class="para"><span class="ts">45:39</span><p class="text">It gives me a sense of peace, actually. A little, yeah, a little sense of peace instead of that. That agita.</p></div>
+    <div class="para"><span class="ts">45:48</span><p class="text">Yeah, that anxiety was always like, oh, I got to get out of here. I got to go. I can&#x27;t be in this.</p></div>
+    <div class="para"><span class="ts">45:57</span><p class="text">So it gives me a little bit of a rest to see that there was a context on which that energy arose.</p></div>
+    <div class="para"><span class="ts">46:08</span><p class="text">How is your chest? It&#x27;s good. Palms? Palms are open on my lap. Yeah, I was like this before. Yeah, I know.</p></div>
+    <div class="para"><span class="ts">46:24</span><p class="text">It&#x27;s relaxed. It feels fine, yeah. If you cure my TMJ, that would be really great. If you tell a different story, it may lessen.</p></div>
+    <div class="para"><span class="ts">46:39</span><p class="text">Yeah. Because this is a story of acceptance and integration of parts of you. None of them. Yeah. No, no, I&#x27;m sorry.</p></div>
+    <div class="para"><span class="ts">46:48</span><p class="text">They represent parts of you that we&#x27;re very ambivalent about, at times embarrassed about, at times in opposition to, at times shameful of, when in fact, they are kind of at the core of who you became.</p></div>
+    <div class="para"><span class="ts">47:08</span><p class="text">Yeah. Absolutely. And my wish for you as we end our conversation is that the next time you have any contact with them, you enter with that story and see what happens to your body.</p></div>
+    <div class="para"><span class="ts">47:24</span><p class="text">Thank you so much. You&#x27;re welcome. Bye-bye. Bye. This was an Esther Calling, a one-time intervention phone call recorded remotely from two points somewhere in the world.</p></div>
+    <div class="para"><span class="ts">47:46</span><p class="text">If you have a question you&#x27;d like to explore with Esther, it could be answered in a 40 or 50-minute phone call.</p></div>
+    <div class="para"><span class="ts">47:51</span><p class="text">Send her a voice message and Esther might just call you. Send your question to producer at estherperel.com. Where Should We Begin?</p></div>
+    <div class="para"><span class="ts">48:01</span><p class="text">with Esther Perel is produced by Magnificent Noise. We&#x27;re part of the Vox Media Podcast Network, in partnership with New York Magazine and The Cut.</p></div>
+    <div class="para"><span class="ts">48:10</span><p class="text">Our production staff includes Eric Newsom, Destri Sibley, Sabrina Farhi, Kristen Muller, and Julian Hatt. Original music and additional production by Paul Schneider.</p></div>
+    <div class="para"><span class="ts">48:20</span><p class="text">And the executive producers of Where Should We Begin? are Esther Perel and Jesse Baker. We&#x27;d also like to thank Courtney Hamilton, Mary Alice Miller, and Jack Saul.</p></div>
+    <div class="para"><span class="ts">48:36</span><p class="text">A lot of us make big money resolutions in January, but by February, they&#x27;re history. Start this year feeling calm and confident about money with Monarch.</p></div>
+    <div class="para"><span class="ts">48:45</span><p class="text">Monarch is the all-in-one personal finance app that brings your accounts, investments, spendings, and savings together in one dashboard. Monarch just rolled out a major upgrade that works for you in the background by proactively finding money you could be leaving on the table, like cash that could be earning more, or simple switches to save on your subscriptions.</p></div>
+    <div class="para"><span class="ts">49:04</span><p class="text">Plus, Monarch just launched Year in Money. It&#x27;s like your music app&#x27;s recap, but for your finances. So you can look back on last year before you set goals for this one.</p></div>
+    <div class="para"><span class="ts">49:14</span><p class="text">See what you earned, spent, and saved in 2026 and discover your money persona. This year, let Monarch do the financial heavy lifting for you.</p></div>
+    <div class="para"><span class="ts">49:22</span><p class="text">Use code VOX at monarch.com/podcast to get your first year of Monarch Core half off at just $50. That&#x27;s 50 percent off your first year at monarch.com/podcast with code VOX.</p></div>
+    <div class="para"><span class="ts">49:37</span><p class="text">As soon as autumn rolls around and you swap your iced lattes for pumpkin spice, that&#x27;s your signal to start thinking about the holidays, the decor, the gifts, the shopping lists, but more importantly, the holiday treats, cheesecakes, cookies.</p></div>
+    <div class="para"><span class="ts">49:54</span><p class="text">Is there anything better? And when the recipe calls for cream cheese, there&#x27;s only one option, Philadelphia, the original cream cheese made with fresh milk and real cream.</p></div>
+    <div class="para"><span class="ts">50:08</span><p class="text">This holiday season, whether you&#x27;re going all out or keeping it simple, make it really, filly good. Find your favorite holiday recipe at creamcheese.com.</p></div>
+
+  </article>
+  <p class="hint">
+    Annotate with <a href="https://hypothes.is" target="_blank">Hypothesis</a> &mdash;
+    select any text to highlight or add a note. &middot;
+    <a href="index.html">← All transcripts</a>
+  </p>
+</body>
+</html>
