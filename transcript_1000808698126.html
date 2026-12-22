@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 relationship traps that lead to burnout | Eric Quintane (re-release)</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .para {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      align-items: start;
+    }
+    .ts {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--ts-bg);
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      text-align: center;
+      margin-top: 0.32rem;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">TED Talks Daily</p>
+    <h1>4 relationship traps that lead to burnout | Eric Quintane (re-release)</h1>
+    <p class="meta">21 Dec 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection shapes resilience, vulnerability and burnout.</p><p>(This episode originally aired on March 3, 2026)</p><p>Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/4-relationship-traps-that-lead-to-burnout-eric-quintane-re-release/id160904630?i=1000808698126" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
+  </header>
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">121 paragraphs &middot; 3,727 words</p>
+  </section>
+  <article>
+    <div class="para"><span class="ts">0:00</span><p class="text">If you enjoy TED Talks Daily, whether you&#x27;ve been with us for years, or this is your first episode, we would love to hear from you.</p></div>
+    <div class="para"><span class="ts">0:07</span><p class="text">Take a second to leave us a rating and review. Wherever you listen or watch, it really helps us make the show better, and it helps new listeners find us.</p></div>
+    <div class="para"><span class="ts">0:16</span><p class="text">It goes a long way, so thank you. Now, on to today&#x27;s episode. You&#x27;re listening to TED Talks Daily, where we bring you new ideas and conversations to spark your curiosity every day.</p></div>
+    <div class="para"><span class="ts">0:31</span><p class="text">I&#x27;m your host, Elise Hu. Having a good relationship with your work is crucial, and yet our jobs are often a source of burnout and exhaustion.</p></div>
+    <div class="para"><span class="ts">0:40</span><p class="text">A toxic work environment will typically cause burnout. That&#x27;s Eric Quintane, an organizational behavior researcher based in Melbourne. He draws on lessons learned from a widespread research project across industries that looks into the hidden traps that exist in our jobs.</p></div>
+    <div class="para"><span class="ts">0:57</span><p class="text">Now, what you need to realize is that these traps are not easy to identify. You can see that you have a bad boss.</p></div>
+    <div class="para"><span class="ts">1:05</span><p class="text">You can see that you have difficult co-workers, but it&#x27;s not easy to identify if you are part of those traps.</p></div>
+    <div class="para"><span class="ts">1:12</span><p class="text">In this talk, he shares what he&#x27;s learned, how we can break free to better connect, collaborate and care for ourselves in the workplace.</p></div>
+    <div class="para"><span class="ts">1:20</span><p class="text">We&#x27;ll dive into this talk right after a break. This is a paid partnership with Apple Card. The coolest flex at brunch these days is not the Bloody Mary with the bottomless gold flake caviar topping.</p></div>
+    <div class="para"><span class="ts">1:41</span><p class="text">It&#x27;s not whipping out your wallet to pay. It&#x27;s not having a wallet at all. Jack&#x27;s been an Apple Card user since 2019.</p></div>
+    <div class="para"><span class="ts">1:47</span><p class="text">That&#x27;s the same year he tossed his wallet in the trash. Because Apple Card holders earn 2% daily cash back on purchases made using Apple Pay, it&#x27;s the only credit card designed for the iPhone.</p></div>
+    <div class="para"><span class="ts">1:57</span><p class="text">I tap to pay with Apple Card at the grocery store, at the gas station, at restaurants. And yes, I use it at my second home, the farmer&#x27;s market.</p></div>
+    <div class="para"><span class="ts">2:04</span><p class="text">Jack tapping to pay with his Apple Card with Apple Pay is his favorite thing to do. And the pleasant vibration and chime sound means I just got 2% daily cash back on my latest purchase.</p></div>
+    <div class="para"><span class="ts">2:13</span><p class="text">Apply in the wallet app on your iPhone today. Subject to credit approval, Apple Card issued by Goldman Sachs Bank USA, Salt Lake City branch.</p></div>
+    <div class="para"><span class="ts">2:20</span><p class="text">Terms and more at applecard.com. This episode is sponsored by Pebble. Hiring fast is one thing. Hiring fast and staying compliant across different countries is where things get tricky, and Pebble helps solve that tension.</p></div>
+    <div class="para"><span class="ts">2:37</span><p class="text">It&#x27;s made for the way modern teams work. Instead of juggling separate tools for contracts, payroll benefits and compliance, Pebble brings it all together in one platform that works with the tools your team already uses.</p></div>
+    <div class="para"><span class="ts">2:50</span><p class="text">So hiring abroad takes minutes, not months. That frees founders and HR leaders to focus on what comes next for their business and where.</p></div>
+    <div class="para"><span class="ts">2:58</span><p class="text">With Pebble, anywhere is possible. Plans start at just $399 a month per employee, and for a limited time, they&#x27;re offering a special offer to our listeners.</p></div>
+    <div class="para"><span class="ts">3:08</span><p class="text">Go to highpebble.ai while it lasts. That&#x27;s highpebble.ai. Terms and conditions apply. This episode is brought to you by Walmart Business.</p></div>
+    <div class="para"><span class="ts">3:20</span><p class="text">The best leaders might tell you the work that moves an organization forward doesn&#x27;t happen in spreadsheets or supply chain emails.</p></div>
+    <div class="para"><span class="ts">3:27</span><p class="text">It happens when you have the space to think big. That&#x27;s the idea behind Walmart Business. It&#x27;s built to take the friction out of running an organization, so your team isn&#x27;t losing hours to procurement logistics, when they could just be focused on the problems that actually matter.</p></div>
+    <div class="para"><span class="ts">3:42</span><p class="text">With an ever-expanding business assortment, everyday low prices and fast, reliable shipping, Walmart Business keeps your operations running smoothly. Shop online, in-store or through the Walmart Business app, however works best for you.</p></div>
+    <div class="para"><span class="ts">3:57</span><p class="text">Simpler operations, smarter spending. It&#x27;s Walmart built for your business. Sign up for a free Walmart Business account at business.walmart.com.</p></div>
+    <div class="para"><span class="ts">4:11</span><p class="text">And now our TED Talk of the Day. I&#x27;m a Professor of Organizational Behavior. And as my students very well know, it means that I study people in organizations.</p></div>
+    <div class="para"><span class="ts">4:24</span><p class="text">Now, I study them with a very specific perspective. I focus on their relationships. I focus on networks, the pattern of relationships people build with each other inside organizations.</p></div>
+    <div class="para"><span class="ts">4:38</span><p class="text">And when we do that, we have a different image of organizations that start to appear in front of our eyes.</p></div>
+    <div class="para"><span class="ts">4:45</span><p class="text">So let me give you an example. This is an organization I&#x27;ve studied. People represented by circles, and their colors represent departments that they belong to.</p></div>
+    <div class="para"><span class="ts">4:56</span><p class="text">Now, when we apply this network perspective to this organization, we start to see another image of the organization that appears.</p></div>
+    <div class="para"><span class="ts">5:05</span><p class="text">We start to see some things that were not visible at first, and they become obvious. For example, these departments are much more interconnected than what we thought before.</p></div>
+    <div class="para"><span class="ts">5:14</span><p class="text">Or this purple department feels like it&#x27;s almost completely disconnected from the organization. Now, the network perspective gives us many more tools, mathematical, statistical tools to understand precisely the position of individuals in organizations, and how those positions, the network that surrounds them, actually affect how they think.</p></div>
+    <div class="para"><span class="ts">5:36</span><p class="text">This has been related in the world of organizations to many important outcomes like their performance, their creativity, their ability to be promoted, or whether they&#x27;re going to leave the organization.</p></div>
+    <div class="para"><span class="ts">5:50</span><p class="text">Over the last 30 years, we&#x27;ve accumulated a vast body of empirical evidence showing that these networks matter, and they matter across cultural context, matter across industries, across types of organizations.</p></div>
+    <div class="para"><span class="ts">6:05</span><p class="text">And we&#x27;ve learned that there are two typical network structures that particularly matter, and I&#x27;ll tell you a little bit more about them.</p></div>
+    <div class="para"><span class="ts">6:12</span><p class="text">Meet Kelly. Kelly is in what we call a cohesive network structure. That means Kelly has strong relationship with her colleagues, but also all of her colleagues know each other, they trust each other, they talk with each other frequently.</p></div>
+    <div class="para"><span class="ts">6:27</span><p class="text">And now without knowing anything else about Kelly or her colleagues, I can actually know a few things about her.</p></div>
+    <div class="para"><span class="ts">6:34</span><p class="text">We&#x27;ll know that she can rely on support from her coworkers. When there is a crisis, something goes wrong, she can count on them.</p></div>
+    <div class="para"><span class="ts">6:42</span><p class="text">And because people talk often, they exchange information about each other&#x27;s work, they actually have a lot of recognition at work and validation at work.</p></div>
+    <div class="para"><span class="ts">6:52</span><p class="text">We also know that they talk frequently. That means communication spreads quickly and effectively. It means that Kelly is able to coordinate quickly.</p></div>
+    <div class="para"><span class="ts">7:00</span><p class="text">She is able to solve problems fast, and she is able to implement her ideas pretty quickly as well. Alex is in a very different type of network structure.</p></div>
+    <div class="para"><span class="ts">7:12</span><p class="text">Alex is in an open network structure, which means that her colleagues don&#x27;t know each other. They don&#x27;t talk to each other.</p></div>
+    <div class="para"><span class="ts">7:19</span><p class="text">They have little awareness of each other. What we&#x27;ve learned is that this means, well, they come from different social groups, from different functions, from different departments in organizations that might work in different countries.</p></div>
+    <div class="para"><span class="ts">7:30</span><p class="text">And that&#x27;s important because what we&#x27;ve identified with this is that Alex is exposed to very different information, different perspectives, different ways to think about problems.</p></div>
+    <div class="para"><span class="ts">7:43</span><p class="text">What this gives Alex is source of information, but also it gives her skills that are developed over time about how to think differently about problems, how to translate a solution, an idea from one context to another.</p></div>
+    <div class="para"><span class="ts">7:57</span><p class="text">She has translation skills that are being developed. Alex also has control over that information, which gives her quite a lot of power.</p></div>
+    <div class="para"><span class="ts">8:06</span><p class="text">So with this network structure, we know that Alex tends to be recognized for creativity. She tends to be recognized because she brings different solutions to the table.</p></div>
+    <div class="para"><span class="ts">8:16</span><p class="text">She sees things from different perspectives and she&#x27;s able to combine them together. It&#x27;s a very powerful position. Now, as mentioned, we&#x27;ve learned a lot about those network structures and there&#x27;s a big body of work over the last three decades that has accumulated evidence, mine included, about all the positive benefits that we can get from belonging to some of those structures.</p></div>
+    <div class="para"><span class="ts">8:41</span><p class="text">But we have very little understanding of any negative outcomes, problems that can be associated with them. Now, it might find surprising, it&#x27;s not a big leap, you know, positive, negative, but it took us, or it took me years to realize we don&#x27;t know those negative aspects.</p></div>
+    <div class="para"><span class="ts">8:59</span><p class="text">In fact, and it&#x27;s interesting because there were a few seeds that were planted very early on, a long time ago when I was doing my PhD.</p></div>
+    <div class="para"><span class="ts">9:07</span><p class="text">And I did my PhD in management, but I did my PhD at the same time as my wife. And my wife did her PhD in domestic violence.</p></div>
+    <div class="para"><span class="ts">9:17</span><p class="text">She was studying victims of domestic violence. And unlike me, I&#x27;m a quantitative researcher. That means I use large data sets.</p></div>
+    <div class="para"><span class="ts">9:27</span><p class="text">I look at statistics, mathematics. My wife actually talks to people. She hears, she listens to the stories. And when she was telling me about some of the stories of victims of domestic violence, what struck me is that some of those victims will stay in abusive relationships for years, decades even.</p></div>
+    <div class="para"><span class="ts">9:53</span><p class="text">One of the main reasons was that the family and friends of the victims of domestic violence had strong views and particular views about what it means to be in a relationship, about what it means to be married.</p></div>
+    <div class="para"><span class="ts">10:08</span><p class="text">And they wouldn&#x27;t let the victims of domestic violence escape from the relationship and break free. Now, in the world of organizations, there are negative relationships.</p></div>
+    <div class="para"><span class="ts">10:20</span><p class="text">We can have a difficult co-worker, we can have a bad boss and we can identify them. But we don&#x27;t know or we did not know about the potential negative impacts of those network structures.</p></div>
+    <div class="para"><span class="ts">10:33</span><p class="text">About six years ago, there was a big rise in consciousness of burnout as the next epidemic in the workplace.</p></div>
+    <div class="para"><span class="ts">10:43</span><p class="text">In 2019, the World Health Organization recognized burnout as an occupational syndrome. It&#x27;s characterized by exhaustion, by cynicism, and it&#x27;s typically caused by excessive stress at work.</p></div>
+    <div class="para"><span class="ts">10:56</span><p class="text">There have been many surveys that have been conducted since then, that it&#x27;s a widespread phenomenon with 49 percent of employees in this survey done by McKinsey, reporting that they were experiencing some sort, some type of burnout.</p></div>
+    <div class="para"><span class="ts">11:10</span><p class="text">One interesting element is that they identify that a toxic work environment will typically cause this burnout. Now, what is a typical work environment?</p></div>
+    <div class="para"><span class="ts">11:23</span><p class="text">How do you measure it? What does it actually mean? That was vague. That was a bit ambiguous. It&#x27;s not very precise.</p></div>
+    <div class="para"><span class="ts">11:29</span><p class="text">And so that&#x27;s where I thought that network analysis with this ability to make visible things that are hidden, to characterize networks very precisely could be helpful.</p></div>
+    <div class="para"><span class="ts">11:40</span><p class="text">So I started research projects. And research projects for the last five to six years, we&#x27;ve been studying and working with seven organizations, different sizes, different industries, over 5,000 employees in total we&#x27;ve worked with.</p></div>
+    <div class="para"><span class="ts">11:55</span><p class="text">And we&#x27;ve been doing interviews, surveys to capture their experience of burnout, but also collecting e-mail traffic to understand their positions in social structures.</p></div>
+    <div class="para"><span class="ts">12:06</span><p class="text">And we&#x27;ve tried to associate that using predictive models with burnout. And we found that actually those network structures can predict the experience of burnout with a fair amount of precisions, over 80% precisions.</p></div>
+    <div class="para"><span class="ts">12:20</span><p class="text">Now this is still work in progress. Some papers have been published, but a lot of them have not, and I&#x27;m still working on them.</p></div>
+    <div class="para"><span class="ts">12:27</span><p class="text">But I wanted to highlight a few of the insights that we&#x27;ve already been able to identify. And these insights, I&#x27;m calling them now the four relational traps.</p></div>
+    <div class="para"><span class="ts">12:39</span><p class="text">So those four traps, they correspond to the two network structures that we discussed before. The cohesive network structure that Kelly is embedded in has the characteristics that people know each other.</p></div>
+    <div class="para"><span class="ts">12:51</span><p class="text">Kelly&#x27;s coworkers know each other, they talk with each other, they trust each other, which means that over time, norms of behavior start to emerge.</p></div>
+    <div class="para"><span class="ts">13:00</span><p class="text">And those norms of behavior, they start to say what is appropriate, what is not appropriate to do or to think, and the type of topics that you can raise in the context of the group.</p></div>
+    <div class="para"><span class="ts">13:12</span><p class="text">And when those norms become too strong, they can actually feel very binding. And this is the example of domestic violence I was giving before.</p></div>
+    <div class="para"><span class="ts">13:21</span><p class="text">These norms can become so strong that when the interests of the person diverge substantially from the interests of the group, it becomes very difficult to break free and to escape from those norms.</p></div>
+    <div class="para"><span class="ts">13:35</span><p class="text">The second trap is called emotional contagion, or we call it emotional contagion. And it&#x27;s based on the research projects I&#x27;m conducting right now with one of my former PhD students.</p></div>
+    <div class="para"><span class="ts">13:46</span><p class="text">And we&#x27;re studying communications and spread of emotions at the university. And what we find is that when people communicate frequently with each other, like in Kelly&#x27;s cohesive structure, well, they also share emotions.</p></div>
+    <div class="para"><span class="ts">14:01</span><p class="text">They share how they feel. And when they feel good, then everything&#x27;s fine, no problem. But when they start complaining, they feel frustration, they start to have negative thoughts about the organizations, then the cohesive structure acts like an echo chamber.</p></div>
+    <div class="para"><span class="ts">14:17</span><p class="text">It amplifies those negative emotion which generates stress, it generates a fair amount of exhaustion and burnout. So, the open structure is very different.</p></div>
+    <div class="para"><span class="ts">14:30</span><p class="text">You don&#x27;t have strong norms in an open structure. You don&#x27;t have an echo chamber in an open structure, but it&#x27;s still subject to a couple of those relational traps.</p></div>
+    <div class="para"><span class="ts">14:42</span><p class="text">The first one, we call it uncontrollable interdependencies. And it comes from a study we did with a former student in a hospital.</p></div>
+    <div class="para"><span class="ts">14:50</span><p class="text">In the hospital, we identified that nurses who were exposed or who had to rely on very different people in order to deliver their job, to deliver their care, will actually experience higher level of burnout.</p></div>
+    <div class="para"><span class="ts">15:05</span><p class="text">That means when they need to coordinate between the doctors, the radiologists, the legal experts, the administrative people, they will depend on so many people to deliver the care to the patients that they ended up having no control about the quality of their work or when they could do their work.</p></div>
+    <div class="para"><span class="ts">15:24</span><p class="text">And this led them to experience inordinate amount of stress which led to burnout. The last trap, we call it excessive demands.</p></div>
+    <div class="para"><span class="ts">15:34</span><p class="text">And the idea is that here is not that they depend on other people, but that many people depend on Alex.</p></div>
+    <div class="para"><span class="ts">15:42</span><p class="text">And if there are many people who depend on Alex in these open structures, that means they come from different perspectives, different departments, they have different requirements.</p></div>
+    <div class="para"><span class="ts">15:50</span><p class="text">And this increases the workload on Alex so much that it can become excessive. And we have a paper we just published based on a research project where we demonstrate that individuals who are placed in these positions where they are receiving those demands from disconnected, individuals, disconnected coworkers are significantly more likely to experience burnout.</p></div>
+    <div class="para"><span class="ts">16:18</span><p class="text">Now, what you need to realize is that these traps are not easy to identify. You can see that you have a bad boss, you can see that you have difficult coworkers, but it&#x27;s not easy to identify if you are part of those traps.</p></div>
+    <div class="para"><span class="ts">16:34</span><p class="text">It can feel comfortable to be in Kelly&#x27;s position surrounded by close colleagues. You feel well in this group until at some point, you start to feel that it&#x27;s constraining, that it&#x27;s a little bit too tight.</p></div>
+    <div class="para"><span class="ts">16:47</span><p class="text">When you are in Alex&#x27;s position, you actually feel great. It&#x27;s very exciting to be exposed to all those different perspectives, these different ideas.</p></div>
+    <div class="para"><span class="ts">16:56</span><p class="text">But at some point, you might feel that you stretch too thin, you&#x27;re pulled into different directions. And that&#x27;s at the moment where you might want to stop and think.</p></div>
+    <div class="para"><span class="ts">17:06</span><p class="text">So what can you do about it? Well, we have a simple recommendation, which will be a first step, to do a regular relationship health check every six months, for example.</p></div>
+    <div class="para"><span class="ts">17:19</span><p class="text">And in that check, you ask yourself very simple questions. If you want to identify trap one, do you actually learn from your coworkers?</p></div>
+    <div class="para"><span class="ts">17:28</span><p class="text">Are there new ideas that you&#x27;re getting from them? And importantly, can you discuss new ideas and perspective? Can you propose something new without fearing that you&#x27;re going to be rejected or dismissed too quickly?</p></div>
+    <div class="para"><span class="ts">17:40</span><p class="text">For trap two, you want to ask yourself, if people around you still energize you, if you feel that there is a vibe that you&#x27;re excited to go to work and to meet your colleagues.</p></div>
+    <div class="para"><span class="ts">17:52</span><p class="text">Or on the contrary, do you feel that you&#x27;re exhausted because there&#x27;s so much gossip, so much frustration that&#x27;s swirling around you?</p></div>
+    <div class="para"><span class="ts">18:00</span><p class="text">For trap three, the question is, are you still in control over your work? Or do you feel that your work depends on so many different people that you can&#x27;t ensure the quality or the timeliness of your outcomes?</p></div>
+    <div class="para"><span class="ts">18:13</span><p class="text">And for trap four, do you feel that you&#x27;re actually constantly pulled in different directions? Are you stretched too thin by all the demands and requests that come to your desk?</p></div>
+    <div class="para"><span class="ts">18:23</span><p class="text">Okay, so now, if you have identified those traps, the question is, what do you do about them? If you are in traps one or two, if you are like Kelly in that cohesive structure and you start to feel the pressure that&#x27;s coming to you, what you need to do is diversify your network.</p></div>
+    <div class="para"><span class="ts">18:41</span><p class="text">You need to identify new coworkers that you could interact with. Simply having lunch or coffee once per month with the new coworkers enough, it gives you a breath of fresh air, different perspectives that you can rely on.</p></div>
+    <div class="para"><span class="ts">18:54</span><p class="text">You can also try to reduce the interactions with your very close group of colleagues. When you are in traps three or four, in Alex&#x27;s position, you start to feel stretched too thin.</p></div>
+    <div class="para"><span class="ts">19:06</span><p class="text">Well, you need to refocus on your core group. You need to actually build support in your group. What this might mean is bringing those people together, creating opportunities that they meet each other, a lunch, an event where they can actually know each other and start to build those connections because that&#x27;s going to bypass you to some extent, but create synergies and where you&#x27;re not needed to satisfy their demands.</p></div>
+    <div class="para"><span class="ts">19:32</span><p class="text">So as a summary, networks are great. They&#x27;re really powerful. They&#x27;re really important. They have many strong benefits, but they&#x27;re also a negative side that you should be careful with.</p></div>
+    <div class="para"><span class="ts">19:47</span><p class="text">And if there are two things I want you to remember from this talk, it&#x27;s one, if you are in a position like Kelly, where you have a cohesive network and it&#x27;s starting to close in, you need to break free.</p></div>
+    <div class="para"><span class="ts">19:58</span><p class="text">You need actually to identify new people, create new connections. If you are in Alex position and you see that you have these disconnected contacts that start to pull you in different directions, bring them in, start to close and create a more cohesive network.</p></div>
+    <div class="para"><span class="ts">20:16</span><p class="text">For me, that&#x27;s not the end of the journey. I&#x27;m still, as I was when I started my PhD, fascinated and excited by everything we can learn about those networks.</p></div>
+    <div class="para"><span class="ts">20:27</span><p class="text">And I hope I share some of the excitement today with you. Thank you very much. Thank you. That was Eric Quintane at TEDx ESMT Berlin in 2025.</p></div>
+    <div class="para"><span class="ts">20:46</span><p class="text">If you&#x27;re curious about TED&#x27;s curation, find out more at ted.com/curationguidelines. And that&#x27;s it for today. TED Talks Daily is part of the TED Audio Collective.</p></div>
+    <div class="para"><span class="ts">20:56</span><p class="text">This talk was fact-checked by the TED research team and produced and edited by our team, Martha Estefanos, Oliver Friedman, Brian Greene, Lucy Little, and Tansika Sangmarnivong.</p></div>
+    <div class="para"><span class="ts">21:06</span><p class="text">This episode was mixed by Lucy Little. Additional support from Emma Tobner and Daniela Balarezzo. I&#x27;m Elise Hu. I&#x27;ll be back tomorrow with a fresh idea for your feed.</p></div>
+    <div class="para"><span class="ts">21:16</span><p class="text">Thanks for listening. This episode is brought to you by the Obama Foundation. Every day, people around the world are finding ways to make a difference in their communities, bringing people together, creating new opportunities, and tackling challenges close to home.</p></div>
+    <div class="para"><span class="ts">21:37</span><p class="text">The Obama Foundation helps them turn that commitment into action, giving people the tools, connections, and support they need to make change happen.</p></div>
+    <div class="para"><span class="ts">21:45</span><p class="text">Your gift helps make that work possible, expanding opportunities for girls through the Girls Opportunity Alliance, supporting boys and young men of color through the My Brother&#x27;s Keeper Alliance, empowering emerging leaders through the Obama Leaders Program, and so much more.</p></div>
+    <div class="para"><span class="ts">22:00</span><p class="text">Showing up together is what this season is already about. Make it count with a matched gift to the Obama Foundation before December 31st.</p></div>
+    <div class="para"><span class="ts">22:08</span><p class="text">Go to obama.org/ted to bring change home. Hi there, it&#x27;s Adam Grant from TED&#x27;s Rethinking Podcast, and this episode is brought to you by ServiceNow.</p></div>
+    <div class="para"><span class="ts">22:21</span><p class="text">I get to spend my days studying how people think and what it actually takes to change our minds. It&#x27;s work I find deeply meaningful.</p></div>
+    <div class="para"><span class="ts">22:27</span><p class="text">But even in meaningful work, there&#x27;s still busy work. The admin, the repetitive processes, the invisible load that pulls attention away from what really matters.</p></div>
+    <div class="para"><span class="ts">22:36</span><p class="text">That&#x27;s where ServiceNow&#x27;s AI specialists come in. They don&#x27;t just tell you what you should do about your busy work, they actually do it.</p></div>
+    <div class="para"><span class="ts">22:43</span><p class="text">Start to finish, cases closed, requests handled, no extra work for you. To learn how to put AI to work for people, visit servicenow.com.</p></div>
+    <div class="para"><span class="ts">22:52</span><p class="text">This is a paid partnership with Apple Card. The coolest flex at brunch these days is not the Bloody Mary with the bottomless gold flake caviar topping.</p></div>
+    <div class="para"><span class="ts">23:00</span><p class="text">It&#x27;s not whipping out your wallet to pay. It&#x27;s not having a wallet at all. Jack&#x27;s been an Apple Card user since 2019.</p></div>
+    <div class="para"><span class="ts">23:06</span><p class="text">That&#x27;s the same year he tossed his wallet in the trash. Because Apple Card holders earn 2% daily cash back on purchases made using Apple Pay.</p></div>
+    <div class="para"><span class="ts">23:13</span><p class="text">It&#x27;s the only credit card designed for the iPhone. I tap to pay with Apple Card at the grocery store, at the gas station, at restaurants.</p></div>
+    <div class="para"><span class="ts">23:19</span><p class="text">And yes, I use it at my second home, the farmer&#x27;s market. Jack tapping to pay with his Apple Card with Apple Pay is his favorite thing to do.</p></div>
+    <div class="para"><span class="ts">23:26</span><p class="text">And the pleasant vibration and chime sound means I just got 2% daily cash back on my latest purchase. Apply in the wallet app on your iPhone today.</p></div>
+    <div class="para"><span class="ts">23:34</span><p class="text">Subject to credit approval. Apple Card issued by Goldman Sachs Bank USA, Salt Lake City branch. Terms and more at applecard.com.</p></div>
+
+  </article>
+  <p class="hint">
+    Annotate with <a href="https://hypothes.is" target="_blank">Hypothesis</a> &mdash;
+    select any text to highlight or add a note. &middot;
+    <a href="index.html">← All transcripts</a>
+  </p>
+</body>
+</html>

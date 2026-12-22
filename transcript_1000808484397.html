@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .para {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      align-items: start;
+    }
+    .ts {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--ts-bg);
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      text-align: center;
+      margin-top: 0.32rem;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">TED Talks Daily</p>
+    <h1>Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant</h1>
+    <p class="meta">20 Dec 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam sits down with the dynamic duo at the World Economic Forum in Davos to discuss the lessons they’ve learned from watching each other live and work. Suleika gives advice on overcoming writer’s block, Jon reframes music as a restorative practice, and Adam challenges each of them to describe the other’s creative process. Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/sunday-pick-creative-collaboration-with-jon-batiste-and-suleika-jaouad-from-rethinking-with-adam-grant/id160904630?i=1000808484397" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
+  </header>
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">194 paragraphs &middot; 5,647 words</p>
+  </section>
+  <article>
+    <div class="para"><span class="ts">0:00</span><p class="text">If you enjoy TED Talks Daily, whether you&#x27;ve been with us for years or this is your first episode, we would love to hear from you.</p></div>
+    <div class="para"><span class="ts">0:07</span><p class="text">Take a second to leave us a rating and review. Wherever you listen or watch, it really helps us make the show better, and it helps new listeners find us.</p></div>
+    <div class="para"><span class="ts">0:16</span><p class="text">It goes a long way, so thank you. Now, on to today&#x27;s episode. Happy Sunday, y&#x27;all. Elise Hu here. We are bringing you a Sunday pick where we share an episode of another podcast from TED handpicked by us for you.</p></div>
+    <div class="para"><span class="ts">0:34</span><p class="text">Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership. It&#x27;s not just because they&#x27;re married.</p></div>
+    <div class="para"><span class="ts">0:43</span><p class="text">For this episode of ReThinking with Adam Grant, Adam sat down with the dynamic duo back in April, 2026 at the World Economic Forum in Davos, Switzerland.</p></div>
+    <div class="para"><span class="ts">0:53</span><p class="text">They discussed the lessons they&#x27;ve learned from watching each other live and work. Suleika gives advice on overcoming writer&#x27;s block.</p></div>
+    <div class="para"><span class="ts">1:00</span><p class="text">Jon reframes music as a restorative practice, and Adam challenges each of them to describe the other&#x27;s creative process. To hear more deep conversations, you can find ReThinking wherever you get your podcasts.</p></div>
+    <div class="para"><span class="ts">1:13</span><p class="text">Learn more about all of TED&#x27;s podcasts at podcasts.ted.com. Now, on to the episode right after a short break. This episode is sponsored by Pebble.</p></div>
+    <div class="para"><span class="ts">1:27</span><p class="text">Hiring fast is one thing, hiring fast and staying compliant across different countries is where things get tricky, and Pebble helps solve that tension.</p></div>
+    <div class="para"><span class="ts">1:36</span><p class="text">It&#x27;s made for the way modern teams work. Instead of juggling separate tools for contracts, payroll, benefits and compliance, Pebble brings it all together in one platform that works with the tools your team already uses.</p></div>
+    <div class="para"><span class="ts">1:49</span><p class="text">So hiring abroad takes minutes, not months. That frees founders and HR leaders to focus on what comes next for their business and where.</p></div>
+    <div class="para"><span class="ts">1:57</span><p class="text">With Pebble, anywhere is possible. Plans start at just $399 a month per employee, and for a limited time, they&#x27;re offering a special offer to our listeners.</p></div>
+    <div class="para"><span class="ts">2:06</span><p class="text">Go to highpebble.ai while it lasts. That&#x27;s highpebble.ai. Terms and conditions apply. This episode is brought to you by Walmart Business.</p></div>
+    <div class="para"><span class="ts">2:19</span><p class="text">The best leaders might tell you the work that moves an organization forward doesn&#x27;t happen in spreadsheets or supply chain emails.</p></div>
+    <div class="para"><span class="ts">2:26</span><p class="text">It happens when you have the space to think big. That&#x27;s the idea behind Walmart Business. It&#x27;s built to take the friction out of running an organization, so your team isn&#x27;t losing hours to procurement logistics, when they could just be focused on the problems that actually matter.</p></div>
+    <div class="para"><span class="ts">2:41</span><p class="text">With an ever-expanding business assortment, everyday low prices, and fast, reliable shipping, Walmart Business keeps your operations running smoothly. Shop online, in-store, or through the Walmart Business app, however works best for you.</p></div>
+    <div class="para"><span class="ts">2:56</span><p class="text">Simpler operations, smarter spending. It&#x27;s Walmart built for your business. Sign up for a free Walmart Business account at business.walmart.com.</p></div>
+    <div class="para"><span class="ts">3:08</span><p class="text">This episode is sponsored by Ethos. Planning for the what-ifs isn&#x27;t the fun part of parenting, but it matters. As a mom of three girls, I want to know they&#x27;ll have support no matter what.</p></div>
+    <div class="para"><span class="ts">3:18</span><p class="text">Life insurance is part of how I plan for that. If you&#x27;re looking into coverage for your family, check out Ethos.</p></div>
+    <div class="para"><span class="ts">3:23</span><p class="text">Ethos makes getting life insurance fast and easy, 100% online. There&#x27;s no medical exam. You just answer a few simple health questions.</p></div>
+    <div class="para"><span class="ts">3:31</span><p class="text">You can get up to $3 million in coverage with some policies below as $30 a month. Take 10 minutes to get covered today with life insurance through Ethos.</p></div>
+    <div class="para"><span class="ts">3:40</span><p class="text">Get your free quote at ethos.com/tedtalks. That&#x27;s ethos.com/tedtalks. Application times may vary. Rates may vary. I love the idea of thinking about music as energy and as frequency.</p></div>
+    <div class="para"><span class="ts">3:59</span><p class="text">There&#x27;s such an interesting cross-pollination when you collaborate with artists across different disciplines. So Jon, for example, will play me a list of songs and ask me how he should sequence them.</p></div>
+    <div class="para"><span class="ts">4:16</span><p class="text">And I&#x27;ll say, what is the narrative arc here? And I&#x27;m thinking of it from a writer&#x27;s mind. Sometimes I&#x27;ll show Jon a draft and he&#x27;ll say, the rhythm of this sentence isn&#x27;t landing.</p></div>
+    <div class="para"><span class="ts">4:30</span><p class="text">And that feedback is so eye-opening and expansive and has fundamentally changed the way that I think about how to write a sentence.</p></div>
+    <div class="para"><span class="ts">4:42</span><p class="text">Hey everyone, it&#x27;s Adam Grant. Welcome back to ReThinking, my podcast with Ted on the science of what makes us tick.</p></div>
+    <div class="para"><span class="ts">4:48</span><p class="text">I&#x27;m an organizational psychologist and I&#x27;m taking you inside the minds of fascinating people to explore new thoughts and new ways of thinking.</p></div>
+    <div class="para"><span class="ts">5:00</span><p class="text">Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a creative partnership unlike any other I&#x27;ve seen. It&#x27;s not just because they&#x27;re married and they&#x27;ve been friends since they were kids.</p></div>
+    <div class="para"><span class="ts">5:11</span><p class="text">As artists, their individual practices are in conversation with each other, and the structures and language of their mediums inform their work.</p></div>
+    <div class="para"><span class="ts">5:18</span><p class="text">Their ability to create and learn from each other has helped them through tough times like Suleika&#x27;s battle against cancer.</p></div>
+    <div class="para"><span class="ts">5:24</span><p class="text">We&#x27;ve talked about the notion of survival being its own kind of creative act. Figuring out how to paraphrase the poet GS.</p></div>
+    <div class="para"><span class="ts">5:35</span><p class="text">Eliot to find a still point in the spinning world when your life feels mired in chaos, that requires creativity.</p></div>
+    <div class="para"><span class="ts">5:44</span><p class="text">Their creativity has also sparked a sense of possibility. It&#x27;s so powerful to witness with what she&#x27;s going through. Every day, the possibilities of that in you are just, it makes me emotional just to think about witnessing it day in, day out, day in, day out.</p></div>
+    <div class="para"><span class="ts">6:02</span><p class="text">Both Jon and Suleika had been on rethinking before, but never together. So I&#x27;m delighted to share a conversation we all had on stage at the 2026 World Economic Forum in Davos.</p></div>
+    <div class="para"><span class="ts">6:11</span><p class="text">We talked about creative collaboration, how the arts play a much larger role in our lives than simply entertaining us.</p></div>
+    <div class="para"><span class="ts">6:18</span><p class="text">But first, I wanted to go back to the beginning of their story, as friends, partners, and each other&#x27;s muses.</p></div>
+    <div class="para"><span class="ts">6:27</span><p class="text">So excited for this conversation. Welcome Jon and Suleika. Hi, Adam. It&#x27;s always a joy to have an Emmy winner, a Grammy winner, and me on stage.</p></div>
+    <div class="para"><span class="ts">6:37</span><p class="text">Multiple Times, our New York Times bestselling author. Which one of these is not like the others. So stop redirecting.</p></div>
+    <div class="para"><span class="ts">6:44</span><p class="text">I&#x27;m in charge here, you two. Listen, I met the two of you, I think about a decade ago, did not know that you knew each other, let alone loved each other.</p></div>
+    <div class="para"><span class="ts">6:54</span><p class="text">The moment I found out that you were in love, it just made more sense than I think any relationship I&#x27;d seen in a long time.</p></div>
+    <div class="para"><span class="ts">7:01</span><p class="text">I think the audience needs to know how you met and fell in love. That&#x27;s easy. Two words, band camp.</p></div>
+    <div class="para"><span class="ts">7:10</span><p class="text">Band camp is an amazing thing. Just to let you all know, this is a veiled advertisement for band. We met, it was first sleepaway camp that I&#x27;d ever done in upstate New York.</p></div>
+    <div class="para"><span class="ts">7:26</span><p class="text">I&#x27;m coming from Louisiana, so I hadn&#x27;t seen snow and I hadn&#x27;t seen any of these landscapes and these people were very different to the people in my community.</p></div>
+    <div class="para"><span class="ts">7:38</span><p class="text">Then I see this girl and she&#x27;s carrying around a huge double base that&#x27;s about twice her size, and she&#x27;s wearing Birkenstocks.</p></div>
+    <div class="para"><span class="ts">7:48</span><p class="text">She has a bunch of books and is trekking through the woods. The Stratola Springs and the Skidmore campus, where the camp was, is just completely submerged in woods.</p></div>
+    <div class="para"><span class="ts">8:00</span><p class="text">I was like, where am I and who is that? It was also Jon&#x27;s first time ever seeing Birkenstocks, which he was very confounded by.</p></div>
+    <div class="para"><span class="ts">8:13</span><p class="text">How do you remember it? You know, Jon had been playing the piano for about a year or two. I think I was 13, you were 14.</p></div>
+    <div class="para"><span class="ts">8:24</span><p class="text">And it was immediately obvious to me and likely everyone else in the room that we were in the presence of Rare Genius.</p></div>
+    <div class="para"><span class="ts">8:38</span><p class="text">I also remember that you were incredibly awkward. I&#x27;m very, very shy. So the biggest source of surprise, I think to anyone who knew you back then is to see you gracing these stages with ease and confidence and comfort.</p></div>
+    <div class="para"><span class="ts">8:57</span><p class="text">But there&#x27;s a real beauty and humility to staying in touch with people that you know long before you arrive in rooms like this one.</p></div>
+    <div class="para"><span class="ts">9:10</span><p class="text">Well, I mean, this is relationship goals right here. Who has not wanted their partner to call them both a genius and extremely awkward in one sentence?</p></div>
+    <div class="para"><span class="ts">9:20</span><p class="text">Okay. So I want to talk about the genius of the two of you because you are both brilliant creatives.</p></div>
+    <div class="para"><span class="ts">9:26</span><p class="text">I actually love for the two of you to tell us about each other&#x27;s creative process. So Suleika, what have you learned from watching Jon make music?</p></div>
+    <div class="para"><span class="ts">9:34</span><p class="text">Jon, what have you learned from watching Suleika write and make art? So to describe Jon as a musician or an artist is reductive.</p></div>
+    <div class="para"><span class="ts">9:47</span><p class="text">Jon is a polymath. He is a voracious reader. Everywhere he goes, he has two or three books. He came with me last week to chemo at 7 AM and he had two books, one called The Great Pianist by The New York Times music reviewer Harold Schoenberger, and then the second was The Radical King, which was a collection of edited essays put together of Martin Luther King.</p></div>
+    <div class="para"><span class="ts">10:15</span><p class="text">Not my choice of 7 AM hospital waiting room reading, but he is someone who is a true genius, not just musically, not just when it comes to pattern recognition, not just when it comes to being a student of history.</p></div>
+    <div class="para"><span class="ts">10:38</span><p class="text">He&#x27;s also a brilliant writer. I call him a YouTube historian. Every night, he becomes obsessed with a moment in history, an individual, and I&#x27;ll wake up and find thousands of browser tabs open on my computer, which is evident of whatever late-night fascination he has.</p></div>
+    <div class="para"><span class="ts">11:01</span><p class="text">But your intellect, your ability to work across so many different mediums and to master them is nothing short of breathtaking.</p></div>
+    <div class="para"><span class="ts">11:14</span><p class="text">Okay. So you heard it here first. Your late-night YouTube binge is creatively stimulating. I love that. All right, Jon.</p></div>
+    <div class="para"><span class="ts">11:23</span><p class="text">A rabbit hole city. What have you learned from Suleika? Oh my goodness. Okay. So this could be the whole panel.</p></div>
+    <div class="para"><span class="ts">11:30</span><p class="text">I can express the depth of humanity of this individual in every choice that she makes, the integrity of every choice, the purity of the intention of every choice, and how it&#x27;s never forsaking the path to true north of the first intention, the pure intention of the world.</p></div>
+    <div class="para"><span class="ts">11:54</span><p class="text">It&#x27;s never forsaking it for money, for fame, for any sort of accolade or trend that could come and just disrupt the signal.</p></div>
+    <div class="para"><span class="ts">12:03</span><p class="text">It&#x27;s the most pure intention of anyone that I&#x27;ve ever seen create. And I&#x27;m talking about from legendary people who I&#x27;ve been in the room with, and any genre of creativity.</p></div>
+    <div class="para"><span class="ts">12:16</span><p class="text">Then there&#x27;s the craft. Talk about the rigor of the craft, that the toil of the craft that it takes to really know exactly what you&#x27;re saying, exactly what you&#x27;re doing, to know your stuff to the point where you just know it cold.</p></div>
+    <div class="para"><span class="ts">12:31</span><p class="text">Somebody wake you up cold 6 a.m. in the morning and say, break down to me the thesis of your latest work.</p></div>
+    <div class="para"><span class="ts">12:38</span><p class="text">Can you tell me the philosophy behind why this is interconnected with that and why it led you to this direction?</p></div>
+    <div class="para"><span class="ts">12:44</span><p class="text">Yeah, well, actually, Jon, this is a person who has done the work. Anything you see publicly, there&#x27;s been years of excavation and silent meditation and reading and research and development.</p></div>
+    <div class="para"><span class="ts">12:58</span><p class="text">And all of it&#x27;s just undergirded with the deepest integrity. So I find that to be an inspiration because it&#x27;s very easy if you have a gift to hone it.</p></div>
+    <div class="para"><span class="ts">13:09</span><p class="text">And I won&#x27;t even say it&#x27;s easy to get to a level where you&#x27;re able to express something that&#x27;s very original.</p></div>
+    <div class="para"><span class="ts">13:15</span><p class="text">But many of us in these rooms can do that. But to have the other piece, the humanity, I could count on a single hand.</p></div>
+    <div class="para"><span class="ts">13:29</span><p class="text">Support for today&#x27;s episode comes from WISE, the smart way to move the currencies you need around the globe. When you send money abroad for investments, gifts or family obligations, it&#x27;s easy to get fed up with losing out to pricey hidden fees.</p></div>
+    <div class="para"><span class="ts">13:44</span><p class="text">On each transfer, major banks can mark up the exchange rate, eating into your money before it&#x27;s even gotten where it needs to go.</p></div>
+    <div class="para"><span class="ts">13:52</span><p class="text">The WISE account offers an easy way to outsmart those sneaky fees. Whether you&#x27;re sending money back home or moving money between your accounts in different countries, WISE uses the exchange rate you&#x27;d usually find on Google, no hidden markups.</p></div>
+    <div class="para"><span class="ts">14:06</span><p class="text">Plus, you don&#x27;t need to stress out about where your money is in transit. Most transfers arrive before you can hit refresh in under 20 seconds.</p></div>
+    <div class="para"><span class="ts">14:14</span><p class="text">Join the 15 million people moving their money with WISE. Be smart, get WISE. Download the WISE app today. Terms and conditions apply.</p></div>
+    <div class="para"><span class="ts">14:25</span><p class="text">This episode is sponsored by Pebble. Hiring fast is one thing. Hiring fast and staying compliant across different countries is where things get tricky, and Pebble helps solve that tension.</p></div>
+    <div class="para"><span class="ts">14:36</span><p class="text">It&#x27;s made for the way modern teams work. Instead of juggling separate tools for contracts, payroll, benefits, and compliance, Pebble brings it all together in one platform that works with the tools your team already uses.</p></div>
+    <div class="para"><span class="ts">14:49</span><p class="text">So hiring abroad takes minutes, not months. That frees founders and HR leaders to focus on what comes next for their business and where.</p></div>
+    <div class="para"><span class="ts">14:57</span><p class="text">With Pebble, anywhere is possible. Plans start at just $399 a month per employee, and for a limited time, they&#x27;re offering a special offer to our listeners.</p></div>
+    <div class="para"><span class="ts">15:07</span><p class="text">Go to highpebble.ai while it lasts. That&#x27;s highpebl.ai. Terms and conditions apply. Given the reverence that you have for each other, what is it like to critique each other&#x27;s creative work?</p></div>
+    <div class="para"><span class="ts">15:25</span><p class="text">Do you wake up in the morning and say, I&#x27;m sorry, that&#x27;s actually bad, Suleika? Does Jon miss? Jon, do you have to tear apart any drafts?</p></div>
+    <div class="para"><span class="ts">15:37</span><p class="text">Notice the awkward pause here. I love it. Tell us what you really think of each other&#x27;s worst work. Jon is a workshopper.</p></div>
+    <div class="para"><span class="ts">15:45</span><p class="text">He loves to collect an array of different voices and feedback, and he&#x27;s able to ask questions and to pick and choose what matters to him.</p></div>
+    <div class="para"><span class="ts">15:58</span><p class="text">I&#x27;m a little bit more protective and moded around my first drafts. I show no one my work until I&#x27;ve taken it as far as I can.</p></div>
+    <div class="para"><span class="ts">16:08</span><p class="text">That has changed in recent years, in part because of Jon&#x27;s example. I think the challenge as an artist is to hold true to what it is that you&#x27;re trying to say, and to pick your first readers, and to pick your first listeners wisely.</p></div>
+    <div class="para"><span class="ts">16:29</span><p class="text">And Jon gives me advice and feedback all the time that I don&#x27;t like. What&#x27;s an example? Okay, so I have some.</p></div>
+    <div class="para"><span class="ts">16:41</span><p class="text">I think that you need to delegate more. Second, a lot more. Two versus one. I think that you can still transmit the care and the depth of the work that you&#x27;re doing and do less.</p></div>
+    <div class="para"><span class="ts">17:00</span><p class="text">But the result speaks for itself. On the other hand, I love the kind of advice that Suleika gives. And I seek out advice that&#x27;s very brutally honest and contrary to what I would think.</p></div>
+    <div class="para"><span class="ts">17:13</span><p class="text">Because a lot of times, I&#x27;m workshopping to see what I actually believe. And a good friend of mine, he&#x27;ll say that Jon asks a thousand people and listens to none of them.</p></div>
+    <div class="para"><span class="ts">17:26</span><p class="text">He explained that to me. And I didn&#x27;t know that it was like a mirror. I was like, oh wow.</p></div>
+    <div class="para"><span class="ts">17:30</span><p class="text">But I will say that I listen most to Suleika&#x27;s feedback because it&#x27;s just, it comes from a place where she knows, obviously me more than anybody, but she sees things in a way that it&#x27;s not clouded by a lot of things that ultimately become superficial in the final act of creation.</p></div>
+    <div class="para"><span class="ts">17:50</span><p class="text">Okay. Let&#x27;s level the playing field a little here. So Jon, you want Suleika to delegate more. Suleika, what&#x27;s your feedback for Jon?</p></div>
+    <div class="para"><span class="ts">17:57</span><p class="text">What does he need to work on creatively? I want Jon to focus his genius more. I&#x27;ll endorse that one too.</p></div>
+    <div class="para"><span class="ts">18:10</span><p class="text">The gifts of being able to master so many different genres and disciplines is that you do all of them.</p></div>
+    <div class="para"><span class="ts">18:19</span><p class="text">But I&#x27;d be really interested to know what would happen if Jon Batiste did one thing for an entire year.</p></div>
+    <div class="para"><span class="ts">18:28</span><p class="text">I don&#x27;t think I&#x27;ve ever done that before. You haven&#x27;t. And I love that this is on the record because now you&#x27;re both accountable for having to take each other&#x27;s advice.</p></div>
+    <div class="para"><span class="ts">18:38</span><p class="text">Okay. So I want to talk about healing. You both have been major forces for healing in the world. Suleika, literally, that&#x27;s when you rose to prominence, writing about the early stages of your experience with cancer.</p></div>
+    <div class="para"><span class="ts">18:52</span><p class="text">Jon, I think last night at the opening concert, one of the most frequent comments was, Jon is healing us, in part by making us dance together.</p></div>
+    <div class="para"><span class="ts">19:01</span><p class="text">Talk to me about the power of music to heal and the power of writing to heal. So I&#x27;ll give you one example that involves Jon.</p></div>
+    <div class="para"><span class="ts">19:14</span><p class="text">Three years ago, I had a recurrence. I went through a second bone marrow transplant, which involved multiple weeks in the hospital.</p></div>
+    <div class="para"><span class="ts">19:22</span><p class="text">And because of a surge in COVID and the infection risk, there was a period of time where Jon and I weren&#x27;t able to be in the same room, about a week or two.</p></div>
+    <div class="para"><span class="ts">19:36</span><p class="text">And Jon responded to that challenge by deciding to compose lullabies and sending me a lullaby every single day that I could listen to on loop as a way of enveloping me with his presence and his love.</p></div>
+    <div class="para"><span class="ts">19:58</span><p class="text">And of course, not everyone has a spouse who can compose them lullabies. That&#x27;s so unfair. But what struck me about that is how everything we do requires creativity and especially survival.</p></div>
+    <div class="para"><span class="ts">20:16</span><p class="text">Figuring out how to tap into your imagination when you&#x27;re confined to a hospital room or a cell, to move beyond the confines of whatever your space is that you find yourself in requires creativity.</p></div>
+    <div class="para"><span class="ts">20:33</span><p class="text">And so I think that small act for me, which was not public facing, there was no goal. It wasn&#x27;t part of some album project, has changed the way that I think of my own small creative acts outside of my creative work.</p></div>
+    <div class="para"><span class="ts">20:52</span><p class="text">When you asked the question, I started to recall our recent tour. We went on a tour together. This is the first time that we were on stage together last year.</p></div>
+    <div class="para"><span class="ts">21:03</span><p class="text">And we did this really, I didn&#x27;t know it was possible to bring your living room on tour. I think the closest thing that you could, it was basically the couch from our living room, the rug, some of the lamps, even some of the decor.</p></div>
+    <div class="para"><span class="ts">21:22</span><p class="text">And then we had books and Suleika&#x27;s been journaling since she was a kid and has trunks of journals. And the show was basically reading from the journals, reading from the book and us making music together.</p></div>
+    <div class="para"><span class="ts">21:35</span><p class="text">And that was, it felt like a creative church. The people that were in the audience were such a range of different experience, different generations, just a culmination of so many different life forces.</p></div>
+    <div class="para"><span class="ts">21:50</span><p class="text">And the energy of all the people being so focused and invested in something that feels super, it&#x27;s with the stakes of everything in the world today, us hanging out in our living room, it felt so consequential.</p></div>
+    <div class="para"><span class="ts">22:05</span><p class="text">It was so deep in a way that reminded me, and I&#x27;m reminded every time we get the blessing to play and perform.</p></div>
+    <div class="para"><span class="ts">22:12</span><p class="text">And as a musician, when I listen to all the musicians, my peers and also the greats who I admire, I&#x27;m always conscious of that.</p></div>
+    <div class="para"><span class="ts">22:19</span><p class="text">But this was a different, it was a soul cleansing. Everybody brought their souls and we all cleansed our souls together.</p></div>
+    <div class="para"><span class="ts">22:30</span><p class="text">And then we walked out and it was like, wow, we can just have moments like that. That was powerful.</p></div>
+    <div class="para"><span class="ts">22:35</span><p class="text">That&#x27;s to me what your question brought to mind. I don&#x27;t think I&#x27;ve ever heard the word soul in Davos before.</p></div>
+    <div class="para"><span class="ts">22:42</span><p class="text">You know, anyone who&#x27;s read something or listened to a song and felt less alone, more connected to anyone who&#x27;s been moved, then you know that the arts is more than entertainment.</p></div>
+    <div class="para"><span class="ts">23:02</span><p class="text">I think our artists are often translators of history, translators of the moment, torch bearers often of the future, and they&#x27;re able to synthesize the human experience, be it despair or heartbreak or great joy and success into something that doesn&#x27;t just make sense, but allows for meaning to be taken in and metabolized.</p></div>
+    <div class="para"><span class="ts">23:37</span><p class="text">This episode is sponsored by Defender. Summer is on its way and now is the time to start planning your next great outdoor adventure.</p></div>
+    <div class="para"><span class="ts">23:45</span><p class="text">If you&#x27;re setting your sights on higher peaks, deeper rivers and bigger dreams, embrace the impossible with Defender. Built with legendary capability and tested on some of the most difficult terrain, Defender brings the toughness you need in a vehicle to take you to faraway places with the comfort and smart tech that makes the journey feel luxurious.</p></div>
+    <div class="para"><span class="ts">24:06</span><p class="text">Choose between the sleek two-door Defender 90, the purposeful Defender 110, or the Defender 130 with seating up to eight people for bigger expeditions.</p></div>
+    <div class="para"><span class="ts">24:16</span><p class="text">Defender&#x27;s robust materials mean you can adventure without compromise, and innovative driving aids like clear site technology help you view the world around you in powerful new ways.</p></div>
+    <div class="para"><span class="ts">24:26</span><p class="text">With the available three models, you have the potential for up to 89 cubic feet of cargo space. This summer, adventure with confidence.</p></div>
+    <div class="para"><span class="ts">24:34</span><p class="text">Explore the full Defender lineup at landroverusa.com. This episode is sponsored by Pebble. Hiring fast is one thing, hiring fast and staying compliant across different countries is where things get tricky and Pebble helps solve that tension.</p></div>
+    <div class="para"><span class="ts">24:51</span><p class="text">It&#x27;s made for the way modern teams work. Instead of juggling separate tools for contracts, payroll, benefits, and compliance, Pebble brings it all together in one platform that works with the tools your team already uses.</p></div>
+    <div class="para"><span class="ts">25:05</span><p class="text">So hiring abroad takes minutes, not months. That frees founders and HR leaders to focus on what comes next for their business and where.</p></div>
+    <div class="para"><span class="ts">25:12</span><p class="text">With Pebble, anywhere is possible. Plans start at just $399 a month per employee, and for a limited time, they&#x27;re offering a special offer to our listeners.</p></div>
+    <div class="para"><span class="ts">25:22</span><p class="text">Go to highpebble.ai while it lasts. That&#x27;s highpebble.ai. Terms and conditions apply. This episode is sponsored by Ethos. Planning for the what ifs isn&#x27;t the fun part of parenting, but it matters.</p></div>
+    <div class="para"><span class="ts">25:39</span><p class="text">As a mom of three girls, I want to know they&#x27;ll have support no matter what. Life insurance is part of how I plan for that.</p></div>
+    <div class="para"><span class="ts">25:45</span><p class="text">If you&#x27;re looking into coverage for your family, check out Ethos. Ethos makes getting life insurance fast and easy, 100 percent online.</p></div>
+    <div class="para"><span class="ts">25:52</span><p class="text">There&#x27;s no medical exam. You just answer a few simple health questions. You can get up to $3 million in coverage with some policies, as low as $30 a month.</p></div>
+    <div class="para"><span class="ts">26:02</span><p class="text">Take 10 minutes to get covered today with life insurance through Ethos. Get your free quote at ethos.com/tedtalks. That&#x27;s ethos.com/tedtalks.</p></div>
+    <div class="para"><span class="ts">26:12</span><p class="text">Application times may vary, rates may vary. Okay. I have to pick up on the journaling theme. Jon, you mentioned that Suleika is an obsessive journaler.</p></div>
+    <div class="para"><span class="ts">26:23</span><p class="text">Truly, truly. And of course, we know that would mean that you also have to start journaling, but you have gone farther.</p></div>
+    <div class="para"><span class="ts">26:29</span><p class="text">The two of you have a shared journal. What in the world is that? I love the idea of communication lessons and learning how to communicate, learning how to be a better communicator.</p></div>
+    <div class="para"><span class="ts">26:46</span><p class="text">And for me, I&#x27;m oftentimes trying to think of ways to build my skill in that area. With music, ultimately, we&#x27;re trying to communicate.</p></div>
+    <div class="para"><span class="ts">26:55</span><p class="text">Even if it&#x27;s an instrumental song, we&#x27;re trying to communicate meaning-making. If it&#x27;s a conversation, we&#x27;re trying to communicate things that oftentimes are not possible to be fully transmitted in words, but through our inflections, through the way that we&#x27;re able to put our ideas together, our references, we can get closer.</p></div>
+    <div class="para"><span class="ts">27:18</span><p class="text">And in a relationship, we value that so much because there&#x27;s so much that&#x27;s on our soul, there&#x27;s so much on our spirit every day.</p></div>
+    <div class="para"><span class="ts">27:26</span><p class="text">How do we figure out how to communicate that in the bustle of life? When everything is moving, the pace of things is, it&#x27;s going.</p></div>
+    <div class="para"><span class="ts">27:34</span><p class="text">And there&#x27;s so many significant moments, there&#x27;s so many milestones, there&#x27;s so many hardships. Sometimes you can be at a loss for words.</p></div>
+    <div class="para"><span class="ts">27:42</span><p class="text">And I learned from Suleika that the journal, you know, it&#x27;s really a very sacred place, but it can also just be something that helps you to communicate.</p></div>
+    <div class="para"><span class="ts">27:52</span><p class="text">So we decided to start writing each other letters. Well, and I think, you know, the practice of writing letters is increasingly a lost art form.</p></div>
+    <div class="para"><span class="ts">28:06</span><p class="text">And there&#x27;s benefit, especially in romantic relationships, to having a lag between what you have to say and the response.</p></div>
+    <div class="para"><span class="ts">28:19</span><p class="text">I think of, you know, Rilka&#x27;s letters to a young poet. There&#x27;s a way in which when we&#x27;re in conversation, we&#x27;re not always able to say what it is that we want to say.</p></div>
+    <div class="para"><span class="ts">28:34</span><p class="text">Sometimes we don&#x27;t even know what it is that we want to say. And when you put pen to paper, I think there&#x27;s a more direct line between the subconscious, between the unsaid and what emerges.</p></div>
+    <div class="para"><span class="ts">28:48</span><p class="text">And so because we&#x27;re millennials, we weren&#x27;t actually mailing each other letters. I would write a letter to Jon in my journal.</p></div>
+    <div class="para"><span class="ts">28:57</span><p class="text">I&#x27;d snap a photo of it and text it to him. He would write a letter in his and text it back to me.</p></div>
+    <div class="para"><span class="ts">29:04</span><p class="text">But I think we had conversations that we never could have had on the phone or even in person. I don&#x27;t think our audience knew they were getting marriage advice today, let alone that it would be to become pen pals, your partner.</p></div>
+    <div class="para"><span class="ts">29:17</span><p class="text">But I think it&#x27;s time for audience questions. We can take a few. Alan Fleishman, Mike is coming to you.</p></div>
+    <div class="para"><span class="ts">29:25</span><p class="text">You guys are such beautiful couple. Have you thought about writing a book together? I love your book, I love your music.</p></div>
+    <div class="para"><span class="ts">29:32</span><p class="text">Have you thought about taking that collection and putting it to publication? We did start toying with the idea. I don&#x27;t know if it&#x27;s a book or a musical, but the title came to us called Band Camp.</p></div>
+    <div class="para"><span class="ts">29:47</span><p class="text">Because Band Camp, I feel like is such a fun playground for so many of the joys and challenges and the glorious awkwardness of coming of age.</p></div>
+    <div class="para"><span class="ts">30:04</span><p class="text">Yeah, Band Camp. Look out for it whenever it happens. I think that would be a dream of mine. I&#x27;m going to start with a book that I&#x27;m writing, and Suleika will help me because I&#x27;m going to need to help.</p></div>
+    <div class="para"><span class="ts">30:19</span><p class="text">And I&#x27;m excited about Band Camp because it is what we did on the tour, the blending of the mediums.</p></div>
+    <div class="para"><span class="ts">30:26</span><p class="text">It&#x27;s a cross translation. It&#x27;s a translation between mediums that I&#x27;m very interested in. And I think that our relationship, it really represents very well.</p></div>
+    <div class="para"><span class="ts">30:35</span><p class="text">Hand over here. Thank you. Mina Orabi from The National. You&#x27;re both incredibly talented, but all of us sometimes hit a block on creating, writing, expressing yourself.</p></div>
+    <div class="para"><span class="ts">30:47</span><p class="text">So how do you deal with it? I am someone who feels blocked more often than not. And the reason I think I&#x27;ve been an obsessive journaler my entire life is because it&#x27;s the writing that doesn&#x27;t count.</p></div>
+    <div class="para"><span class="ts">31:07</span><p class="text">It&#x27;s a rare space, especially in our world today, where there is no audience, unless you have a very nosy mother who&#x27;s reading your journals, where you get to show up as your most unedited, unvarnished self.</p></div>
+    <div class="para"><span class="ts">31:26</span><p class="text">And so often, when I don&#x27;t know what to say, I begin by writing I don&#x27;t want to write about, and then I write into that.</p></div>
+    <div class="para"><span class="ts">31:42</span><p class="text">And inevitably, it&#x27;s an indication of what I&#x27;m most curious about. I think also just refilling the well outside of whatever your discipline is.</p></div>
+    <div class="para"><span class="ts">31:56</span><p class="text">For me, it&#x27;s always what inspires me. Listening to music, reading poetry out loud, or going to an open mic night, rereading books that influenced me as a child, all of that inevitably sparks some idea or some little igniting moment that leads me to the next thing.</p></div>
+    <div class="para"><span class="ts">32:20</span><p class="text">And Jon, we want to hear how you get unblocked, but because Suleika is too modest. If you have not read her book of alchemy yet, it is the best guide to overcoming writer&#x27;s block and all kinds of creative blocks that I&#x27;ve encountered.</p></div>
+    <div class="para"><span class="ts">32:31</span><p class="text">Highly recommend. I was literally about to give that advice. I would just say read Suleika&#x27;s book. There&#x27;s so many great, great lessons, and I would highly recommend that.</p></div>
+    <div class="para"><span class="ts">32:48</span><p class="text">Jon, you&#x27;re a gamer. Do video games help you creatively at all? For sure. 100%. Before I left, I was sitting on the couch.</p></div>
+    <div class="para"><span class="ts">32:58</span><p class="text">We watched some films. And Suleika, when you went to sleep, I went and put on NBA 2K. I was Steph Curry because I love, I just love, I always would escape into a game, especially RPGs where you could become the person and live in the world through that person&#x27;s eyes.</p></div>
+    <div class="para"><span class="ts">33:18</span><p class="text">That was a beautiful thing. Something about that really is connected in some way to my music making. I couldn&#x27;t explain how though.</p></div>
+    <div class="para"><span class="ts">33:25</span><p class="text">All right, we have time for one more question right there. We&#x27;ll do it quickly. Hi Jon, I&#x27;m Vinicius. I&#x27;m Brazilian and I love, love, love my country.</p></div>
+    <div class="para"><span class="ts">33:34</span><p class="text">I love my culture. And you&#x27;ve been showing so much respect for Brazilian culture by bringing artists to the spotlight.</p></div>
+    <div class="para"><span class="ts">33:42</span><p class="text">And I want to ask you, nowadays I work with climate, and I would like to ask you about healing the world with sounds and words.</p></div>
+    <div class="para"><span class="ts">33:51</span><p class="text">How do you think that we&#x27;re saving the world through culture? In 30 seconds or less, go. Okay, well, so I think about that all the time.</p></div>
+    <div class="para"><span class="ts">34:00</span><p class="text">I love the idea of thinking about music as energy and as frequency. And frequency emits intention, and it also plants the seed of intention.</p></div>
+    <div class="para"><span class="ts">34:12</span><p class="text">And that intention sprouts in your subconscious, and then in your conscious mind is ideas. Ideas become things. If you look at, we know we had the birthday of the great Martin Luther King Jr. The civil rights movement and the music that preceded it was the soundtrack.</p></div>
+    <div class="para"><span class="ts">34:26</span><p class="text">And also one of the things that gave it a life force in a different way that it would not have had without that energy frequency permeating every moment, every march, every bus ride, every protest.</p></div>
+    <div class="para"><span class="ts">34:38</span><p class="text">All of this is important. And we have a superpower in music when we view it as not only entertainment, but as a spiritual practice.</p></div>
+    <div class="para"><span class="ts">34:47</span><p class="text">Well done. I would call the two of you a national treasure if we were in America, but we&#x27;re in Europe, you&#x27;re an international treasure.</p></div>
+    <div class="para"><span class="ts">34:53</span><p class="text">Thank you both. Thank you, Adam. Thank you. ReThinking is hosted by me, Adam Grant. The show is produced by TED with Cosmic Standard.</p></div>
+    <div class="para"><span class="ts">35:05</span><p class="text">Our producer is Jessica Glazer, our editor is Alejandra Salazar, our engineer is Asia Pilar-Simpson, our technical director is Jacob Winick, and our fact checker is Paul Durbin.</p></div>
+    <div class="para"><span class="ts">35:15</span><p class="text">Our team includes Eliza Smith, Roxanne Hylash, Ban Ban Chang, Julia Dickerson, Tansika Sengmanivong, and Whitney Pennington-Rogers. Original music by Hansdale Sioux and Allison Leighton Brown.</p></div>
+    <div class="para"><span class="ts">35:31</span><p class="text">Oh, it&#x27;s fitting because Jon was one of our first guests on the show. Was he? Okay, I have to go back and listen.</p></div>
+    <div class="para"><span class="ts">35:36</span><p class="text">No, I think you probably have better material from Jon than me talking to Jon. But I feel like every time we talk, I learn something new and I have so much fun and I need more Suleika and Jon in my life.</p></div>
+    <div class="para"><span class="ts">35:48</span><p class="text">I feel the same way. Let&#x27;s have a micro-retirement slash summer camp evening. I&#x27;m all in. Hi there, it&#x27;s Adam Grant from TED&#x27;s ReThinking Podcast.</p></div>
+    <div class="para"><span class="ts">36:07</span><p class="text">And this episode is brought to you by ServiceNow. I get to spend my days studying how people think and what it actually takes to change our minds.</p></div>
+    <div class="para"><span class="ts">36:14</span><p class="text">It&#x27;s work I find deeply meaningful. But even in meaningful work, there&#x27;s still busy work. The admin, the repetitive processes, the invisible load that pulls attention away from what really matters.</p></div>
+    <div class="para"><span class="ts">36:25</span><p class="text">That&#x27;s where ServiceNow&#x27;s AI specialists come in. They don&#x27;t just tell you what you should do about your busy work, they actually do it.</p></div>
+    <div class="para"><span class="ts">36:32</span><p class="text">Start to finish, cases closed, requests handled, no extra work for you. To learn how to put AI to work for people, visit servicenow.com.</p></div>
+    <div class="para"><span class="ts">36:42</span><p class="text">This is the story of the one. As a quality control engineer in a food processing plant, she sees what most don&#x27;t.</p></div>
+    <div class="para"><span class="ts">36:49</span><p class="text">Microscopic contaminants, hidden risks, small details that cost time and money. That&#x27;s why she relies on Grainger for professional-grade products and fast, dependable delivery.</p></div>
+    <div class="para"><span class="ts">36:59</span><p class="text">From testing supplies to protective apparel, Grainger helps her stay ahead and right on schedule. Call 1-800-GRAINGER, click grainger.com, or just stop by.</p></div>
+    <div class="para"><span class="ts">37:08</span><p class="text">Grainger, for the ones who get it done. This is a paid partnership with Apple Card. The coolest flex at brunch these days is not the Bloody Mary with the bottomless gold flake caviar topping.</p></div>
+    <div class="para"><span class="ts">37:19</span><p class="text">It&#x27;s not whipping out your wallet to pay. It&#x27;s not having a wallet at all. Jack&#x27;s been an Apple Card user since 2019.</p></div>
+    <div class="para"><span class="ts">37:25</span><p class="text">That&#x27;s the same year he tossed his wallet in the trash. Because Apple Card holders earn 2% daily cash back on purchases made using Apple Pay.</p></div>
+    <div class="para"><span class="ts">37:32</span><p class="text">It&#x27;s the only credit card designed for the iPhone. I tap to pay with Apple Card at the grocery store, at the gas station, at the restaurant.</p></div>
+    <div class="para"><span class="ts">37:38</span><p class="text">And yes, I use it at my second home, the farmer&#x27;s market. Jack tapping to pay with his Apple Card with Apple Pay is his favorite thing to do.</p></div>
+    <div class="para"><span class="ts">37:45</span><p class="text">And the pleasant vibration and chime sound means I just got 2% daily cash back on my latest purchase. Apply in the wallet app on your iPhone today.</p></div>
+    <div class="para"><span class="ts">37:53</span><p class="text">Subject to credit approval. Apple Card issued by Goldman Sachs Bank USA, Salt Lake City branch. Terms and more at applecard.com.</p></div>
+
+  </article>
+  <p class="hint">
+    Annotate with <a href="https://hypothes.is" target="_blank">Hypothesis</a> &mdash;
+    select any text to highlight or add a note. &middot;
+    <a href="index.html">← All transcripts</a>
+  </p>
+</body>
+</html>
