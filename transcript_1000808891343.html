@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My $60 million science experiment | Mark Rober (re-release)</title>
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:     #1c1917;
+      --muted:   #78716c;
+      --border:  #e7e5e4;
+      --bg:      #fdfcfb;
+      --accent:  #7c3aed;
+      --ts-bg:   #f5f3f0;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.75rem 8rem;
+    }
+
+    header { margin-bottom: 3rem; }
+
+    .eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+    .meta {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .divider {
+      border: none;
+      border-top: 1.5px solid var(--border);
+      margin: 2.5rem 0;
+    }
+    .hint {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+    .hint a { color: var(--accent); text-decoration: none; }
+    .hint a:hover { text-decoration: underline; }
+
+    .para {
+      display: grid;
+      grid-template-columns: 3.5rem 1fr;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      align-items: start;
+    }
+    .ts {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--ts-bg);
+      border-radius: 4px;
+      padding: 0.2rem 0.4rem;
+      text-align: center;
+      margin-top: 0.32rem;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .text { font-size: 19px; line-height: 1.8; }
+    /* ── Section 1: episode description (Apple's words) ── */
+    .notes {
+      margin-top: 2rem;
+      padding: 1.4rem 1.5rem 1.25rem;
+      background: #f7f4ff;
+      border: 1px solid #e9e2fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px 10px 10px 6px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #44403c;
+    }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .section-label .src {
+      letter-spacing: 0.02em;
+      text-transform: none;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .notes-body p { margin: 0 0 0.7rem; }
+    .notes-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e9e2fb;
+      font-size: 0.82rem;
+    }
+    .notes-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .notes-foot a:hover { text-decoration: underline; }
+
+    /* ── Section 2: transcript (the spoken words) ── */
+    .transcript-head {
+      margin: 3.25rem 0 2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .transcript-head .section-label { color: var(--muted); margin-bottom: 0.35rem; }
+    .transcript-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .transcript-head .meta { margin-top: 0.3rem; }
+    @media (max-width: 520px) {
+      .notes { padding: 1.1rem 1.1rem 1rem; }
+      .para { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ts { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">TED Talks Daily</p>
+    <h1>My $60 million science experiment | Mark Rober (re-release)</h1>
+    <p class="meta">22 Dec 2026</p>
+    <section class="notes" aria-label="Episode description">
+      <p class="section-label">Episode description <span class="src">&middot; from the show, via Apple Podcasts</span></p>
+      <div class="notes-body"><p>Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers. That&#x27;s why he&#x27;s spending 60 million dollars to build a STEM curriculum kids actually want. With squirrel obstacle courses, giant lasers and elephant toothpaste explosions, who wouldn&#x27;t want to learn from YouTube&#x27;s top engineer?</p><p>(This episode originally aired in May 2026.)</p><p>Hosted on Acast. See acast.com/privacy for more information.</p></div>
+      <div class="notes-foot"><a href="#transcript">Skip to transcript &darr;</a><a href="https://podcasts.apple.com/us/podcast/my-60-million-science-experiment-mark-rober-re-release/id160904630?i=1000808891343" target="_blank" rel="noopener">Open in Apple Podcasts &rarr;</a></div>
+    </section>
+  </header>
+  <section class="transcript-head" id="transcript">
+    <p class="section-label">Transcript <span class="src">&middot; what was said, automatically transcribed</span></p>
+    <h2>The conversation</h2>
+    <p class="meta">78 paragraphs &middot; 2,471 words</p>
+  </section>
+  <article>
+    <div class="para"><span class="ts">0:00</span><p class="text">As 2026 comes to a close, we are looking back at the many big ideas that got people talking this year.</p></div>
+    <div class="para"><span class="ts">0:06</span><p class="text">Through the end of December, we are bringing you 10 of the most popular TED Talks of 2026, one of them each day.</p></div>
+    <div class="para"><span class="ts">0:13</span><p class="text">You&#x27;ll hear about a $60 million science experiment, the trick to cultivating good luck, and consider whether AI is making all of us the same.</p></div>
+    <div class="para"><span class="ts">0:23</span><p class="text">Happy listening. What&#x27;s also really boring is memorizing an equation about terminal velocity. But what&#x27;s not boring is to point out that squirrels are one of the only mammals that can survive a fall from any height at their terminal velocity.</p></div>
+    <div class="para"><span class="ts">0:42</span><p class="text">You&#x27;re listening to TED Talks Daily, where we bring you new ideas to spark your curiosity every day. I&#x27;m your host, Elise Hu.</p></div>
+    <div class="para"><span class="ts">0:50</span><p class="text">Science educator Mark Rober has spent years cracking the code on how to teach a generation raised on social media.</p></div>
+    <div class="para"><span class="ts">0:56</span><p class="text">And don&#x27;t get me wrong, there is a time and a place for equations. For a generation that has grown up on TikTok and YouTube, you have to make it matter with something that gets them to lean forward in their seat.</p></div>
+    <div class="para"><span class="ts">1:08</span><p class="text">Something that ignites a little curiosity fire in their brain. We need that today more than ever. I like to call this style of teaching, hiding the vegetables.</p></div>
+    <div class="para"><span class="ts">1:19</span><p class="text">In his talk complete with live demos right on the TED stage, Mark takes us inside his approach to creating the world&#x27;s most exciting science lessons and debuts a new initiative to help teachers across the world do the same.</p></div>
+    <div class="para"><span class="ts">1:32</span><p class="text">Quick heads up, the talk begins with an explosion. It&#x27;s all coming up right after a short break. And now our TED Talk of the day.</p></div>
+    <div class="para"><span class="ts">1:47</span><p class="text">Want to start off tonight with a two-step experiment. For step one, I&#x27;ve got a two-liter bottle here. It&#x27;s half-filled with liquid nitrogen.</p></div>
+    <div class="para"><span class="ts">1:55</span><p class="text">That&#x27;s negative 320 degrees Fahrenheit. It&#x27;s violently boiling off into a gas. Just like boiling water does on a hot stove, because of this freezing cold liquid nitrogen, the nice, comfy air in this room is super hot.</p></div>
+    <div class="para"><span class="ts">2:08</span><p class="text">But here&#x27;s the catch. The gas form of nitrogen occupies 700 times the volume of the liquid. So you&#x27;ve got to be really careful as it&#x27;s turning into a gas.</p></div>
+    <div class="para"><span class="ts">2:18</span><p class="text">You don&#x27;t trap it in a small container, like if the lid was screwed on top here. So then for step two, I&#x27;m gonna go ahead and screw the lid on top.</p></div>
+    <div class="para"><span class="ts">2:27</span><p class="text">And when I do, if everything goes according to plan, the contents of this bottle should experience what we refer to at NASA as an energetic, spontaneous, rapid disassembly.</p></div>
+    <div class="para"><span class="ts">2:36</span><p class="text">Hey, y&#x27;all, Elise here to share what&#x27;s happening on stage. There are two large red plastic barrels on either side of Mark.</p></div>
+    <div class="para"><span class="ts">2:43</span><p class="text">He just put the plastic water bottle filled with liquid nitrogen into one of the red bins and then takes a second one full of hundreds of white ping pong balls and dumps them on top of the water bottle that he&#x27;s placed into one of them.</p></div>
+    <div class="para"><span class="ts">2:57</span><p class="text">But according to my calculations, things could get real interesting here in about three, two, one. One. One. I said one.</p></div>
+    <div class="para"><span class="ts">3:12</span><p class="text">I&#x27;m just kidding. It&#x27;s really impossible to actually calculate exactly... Let&#x27;s go! How&#x27;s your jet lag now? All right. My apologies to my friends in the front row.</p></div>
+    <div class="para"><span class="ts">3:33</span><p class="text">You should be warned, it will get worse before it gets better. I&#x27;m like Science Gallagher up here. A lot of people look at that and be like, oh, neat, the ping pong balls exploded.</p></div>
+    <div class="para"><span class="ts">3:45</span><p class="text">But what actually happened is so much cooler, because as more and more of that nitrogen turned into a gas, those gas molecules got more and more crowded as they pushed back on the plastic molecules comprising the walls of the two-liter bottle.</p></div>
+    <div class="para"><span class="ts">3:59</span><p class="text">And then eventually, the pressure got so great, it got so crowded, the walls of the two-liter bottle lost the game of molecular red rover, and all the gas came rushing out.</p></div>
+    <div class="para"><span class="ts">4:10</span><p class="text">But where could it go? Because it can&#x27;t go down or to the sides, trash can is too thick. Therefore, the only option is to go up.</p></div>
+    <div class="para"><span class="ts">4:20</span><p class="text">And since all the ping pong balls are in the way, they just happen to go along for the ride.</p></div>
+    <div class="para"><span class="ts">4:25</span><p class="text">But here&#x27;s the really cool part. This is exactly how cannons fire cannonballs. It&#x27;s how Nerf blasters fire Nerf darts.</p></div>
+    <div class="para"><span class="ts">4:36</span><p class="text">It&#x27;s how T-shirt cannons fire T-shirts. And for my friends in the front row, it&#x27;s how straws fire spitwats. I&#x27;m just kidding.</p></div>
+    <div class="para"><span class="ts">4:48</span><p class="text">The trick for all those is you simply build up enough pressure, you suddenly release it in one direction, and plop whatever you want in the way to go along for the ride.</p></div>
+    <div class="para"><span class="ts">4:57</span><p class="text">And I love when I get like that a-ha moment, when I understand the world around me with a new framework.</p></div>
+    <div class="para"><span class="ts">5:03</span><p class="text">But even more than that, I love giving that to other people. This is why for the last 15 years, once a month, I&#x27;ve uploaded a free science or engineering video to YouTube to my now 75 million subscribers who also have a taste for those a-ha moments.</p></div>
+    <div class="para"><span class="ts">5:19</span><p class="text">And the videos, thank you. The videos can range anywhere from an elephant-toothpaste volcano that sets a world record, to a satellite that&#x27;s orbiting above us right now that we built, that you can upload your picture to for free, and then it will display it on a screen, and then give you a selfie in space with the Earth photobombing you.</p></div>
+    <div class="para"><span class="ts">5:43</span><p class="text">Or even a soccer goalie moves back and forth at 40 miles an hour, and then we track your shots so effectively, not even the world&#x27;s greatest player.</p></div>
+    <div class="para"><span class="ts">5:53</span><p class="text">You can score on it. Sorry, Reinaldo. And 16 billion views later, what I&#x27;ve learned is I can&#x27;t teach you if I don&#x27;t have your attention.</p></div>
+    <div class="para"><span class="ts">6:05</span><p class="text">But if I can get your attention with something remarkable, well, now I suddenly have something to attach the learning to.</p></div>
+    <div class="para"><span class="ts">6:12</span><p class="text">This is why it kills me if someone&#x27;s like, oh, I don&#x27;t like science because it&#x27;s boring. But at the same time, I get it, because instead of learning about pressure, the way I did with these ping-pong balls, a lot of times it&#x27;s done like this, with curiosity, murdering phrases, like, consider a rigid container of volume V.</p></div>
+    <div class="para"><span class="ts">6:33</span><p class="text">It&#x27;s a frickin trash can, all right? And don&#x27;t get me wrong, there is a time and a place for equations.</p></div>
+    <div class="para"><span class="ts">6:40</span><p class="text">But for a generation that has grown up on TikTok and YouTube, you have to make it matter with something that gets them to lean forward in their seat, something that ignites a little curiosity fire in their brain.</p></div>
+    <div class="para"><span class="ts">6:53</span><p class="text">And we need that today more than ever. I like to call this style of teaching hiding the vegetables. For example, it&#x27;s really boring if you make a video about the scientific method, but what&#x27;s not boring is if you make a video about a 15-ton jello pool you can actually bellow-flop onto.</p></div>
+    <div class="para"><span class="ts">7:11</span><p class="text">And in the process, I&#x27;m going to sneak in all six steps of the scientific method. What&#x27;s also really boring is memorizing an equation about terminal velocity.</p></div>
+    <div class="para"><span class="ts">7:21</span><p class="text">But what&#x27;s not boring is if you point out that squirrels are one of the only mammals that can survive a fall from any height at their terminal velocity.</p></div>
+    <div class="para"><span class="ts">7:29</span><p class="text">And then in an effort to keep them from stealing all your bird seed, you set up an eight-part Ninja Warrior obstacle course in your backyard.</p></div>
+    <div class="para"><span class="ts">7:37</span><p class="text">And in the process, what you might find is they will voluntarily demonstrate this principle for you. It&#x27;s a very true story.</p></div>
+    <div class="para"><span class="ts">7:49</span><p class="text">There&#x27;s also a ton of super boring microcontroller tutorial videos online. So when someone came by and stole a package from my porch, I decided to dedicate a year of my life to making the world&#x27;s least boring microcontroller tutorial video.</p></div>
+    <div class="para"><span class="ts">8:04</span><p class="text">Step one, you make a bait package like this, and on the outside, you have something like a picture of headphones.</p></div>
+    <div class="para"><span class="ts">8:10</span><p class="text">But inside, instead of headphones, you have this contraption. And at the top there, there&#x27;s a cup that spins a pound of the world&#x27;s finest glitter.</p></div>
+    <div class="para"><span class="ts">8:17</span><p class="text">You have four phones that will record, then upload their footage to the cloud real time. And as the pièce de résistance, a very uncharitable amount of fart spray.</p></div>
+    <div class="para"><span class="ts">8:29</span><p class="text">That&#x27;s foreshadowing. And then step two, you have the thief come by and he lifts the lid, takes it home, of course, it sprays the glitter, followed by the fart spray.</p></div>
+    <div class="para"><span class="ts">8:40</span><p class="text">I should point out, by the way, this whole video was sort of a modern-day homage to the greatest film of a generation.</p></div>
+    <div class="para"><span class="ts">8:48</span><p class="text">I&#x27;m talking, of course, about Home Alone. And so the thief here, who&#x27;s pretending, is none other than my buddy Macaulay Culkin.</p></div>
+    <div class="para"><span class="ts">8:59</span><p class="text">And so then for step three, what you and Macaulay are going to do is you&#x27;re going to make 20 of these, you&#x27;re going to put them on porches all across America and it won&#x27;t take long before you start getting back some incredible footage like this.</p></div>
+    <div class="para"><span class="ts">9:11</span><p class="text">Here Mark shows us what he&#x27;s talking about. He plays a video of someone taking home the package, opening the box and then their reaction as they get hit with an explosion of glitter and fart spray.</p></div>
+    <div class="para"><span class="ts">9:24</span><p class="text">Whoa! Hello. You guys give up? Oh, yeah. I&#x27;m thirsty for more. Operation whoever smelt it, dealt it. Initiated. Operation butt trumpet, initiated.</p></div>
+    <div class="para"><span class="ts">9:54</span><p class="text">Oh, you f***. All right, all right, we f***ing get it. By the way, I was watching, and when that thief was about to lift the lid on the glitter bomb, not a single one of you was looking down or was on your phones.</p></div>
+    <div class="para"><span class="ts">10:21</span><p class="text">I had your undivided attention, and that makes for the most fertile brain soil, because learning is best when it&#x27;s attached to a visceral experience.</p></div>
+    <div class="para"><span class="ts">10:30</span><p class="text">This is why memorizing a boring equation is hard, but remembering that song you sang as a teenager that made you feel all those feels, that&#x27;s easy.</p></div>
+    <div class="para"><span class="ts">10:37</span><p class="text">And you remember every single lyric 30 years later. And to be fair, I didn&#x27;t come up with this style of teaching.</p></div>
+    <div class="para"><span class="ts">10:45</span><p class="text">All great teachers know this. For me, it was Mr. Malloy. He was my high school statistics teacher. Hello, Mr. Malloy, if you&#x27;re watching this.</p></div>
+    <div class="para"><span class="ts">10:53</span><p class="text">And he was great, not just because he had a killer doctor evil impression. He was great because he made it matter, like encouraging us to use what we learn in statistics to predict where our arch-rival soccer team was going to kick their penalty kicks.</p></div>
+    <div class="para"><span class="ts">11:07</span><p class="text">And it worked. He was so good at attaching emotions to learning. He was so good at hiding the vegetables.</p></div>
+    <div class="para"><span class="ts">11:16</span><p class="text">The thing is, with a really good teacher, their impact is immeasurable, just like Mr. Malloy impacted his students, and we&#x27;re in now, in turn, impacting the world.</p></div>
+    <div class="para"><span class="ts">11:24</span><p class="text">And that&#x27;s why I love teachers. I think they have the most important job on the planet. In fact, please.</p></div>
+    <div class="para"><span class="ts">11:34</span><p class="text">I&#x27;ve said for like a decade, my dream job is to be a middle school science teacher, and I will be, but until that time, and buckle up, because this is the first time the world is hearing about this, but for the last two and a half years, myself, with a team of about 50 people, including some of the best science teachers in the country, we&#x27;ve been secretly working on a full science curriculum, and it uses all the tricks I&#x27;ve learned for the past 15 years on how to hide the vegetables.</p></div>
+    <div class="para"><span class="ts">12:08</span><p class="text">And the reason we&#x27;re doing this is because it breaks my heart when I see teachers who get paid salaries as a society we should be ashamed of, spending their own money on resources that totally suck.</p></div>
+    <div class="para"><span class="ts">12:24</span><p class="text">So it&#x27;s got everything they&#x27;d need. From banger videos, the kids are going to beg to rewatch that demonstrate the science.</p></div>
+    <div class="para"><span class="ts">12:31</span><p class="text">Yes, that is a wrench and an MRI machine, because how else am I supposed to talk about the invisible magnetic fields all around us?</p></div>
+    <div class="para"><span class="ts">12:38</span><p class="text">It&#x27;s got ready-to-teach classroom slide decks that are super clean and easy to use. And then it&#x27;s got these really thought out, you know, curated science demos where the kids get to viscerally interact with the science that the teachers could make just with stuff they have lying around their classroom.</p></div>
+    <div class="para"><span class="ts">12:55</span><p class="text">And so the idea is that together we teach the classroom and the teacher becomes the hero as we engage the students in real science and engineering they actually care about.</p></div>
+    <div class="para"><span class="ts">13:05</span><p class="text">We&#x27;re starting with grades three through eight. It exceeds all the state science standards, but most importantly, it&#x27;s exactly what science class is meant to be.</p></div>
+    <div class="para"><span class="ts">13:15</span><p class="text">Super fricking fun. The world has evolved and teaching science is long overdue for disruption. I&#x27;m happy to report that of the teachers who are assigned to teach the pilot lessons to their students, because of our ability to explain complicated things simply and for our very unique experience in solving the science motivation gap for 15 years, 95 percent of the teachers said when we&#x27;re done they would want this to be their full science curriculum.</p></div>
+    <div class="para"><span class="ts">13:41</span><p class="text">And so the idea is you combine incredible teachers, incredible resources to get this explosive output, sort of like you expect to see if you combine this bucket of boiling water with this trash can of freezing cold liquid nitrogen.</p></div>
+    <div class="para"><span class="ts">13:55</span><p class="text">So all those teachers out there in the trenches want you to know reinforcements are on the way. In fact, a bunch of the videos and lessons are already available right now.</p></div>
+    <div class="para"><span class="ts">14:05</span><p class="text">We&#x27;ll finish the rest over the next four years because I know this will be the most important thing I do my whole life.</p></div>
+    <div class="para"><span class="ts">14:12</span><p class="text">And even though this is going to cost us $60 million to make, my official declaration tonight is every single lesson plan, every teacher training, every original class demo will cost exactly $0 and be 100 percent free for all teachers forever.</p></div>
+    <div class="para"><span class="ts">14:31</span><p class="text">As we work to ignite those brainfires of curiosity in the next generation of big problem solvers. Thank you so much.</p></div>
+    <div class="para"><span class="ts">14:44</span><p class="text">Thank you. Thank you. That was Mark Rober speaking at TED 2026. If you are curious about TED&#x27;s curation, please visit ted.com/curationguidelines.</p></div>
+    <div class="para"><span class="ts">15:02</span><p class="text">And that&#x27;s it for today. TED Talks Daily is a podcast from TED. This episode was fact checked by the TED research team and produced and edited by our team.</p></div>
+    <div class="para"><span class="ts">15:12</span><p class="text">Aspen Fitzgerald Dorsey, Oliver Friedman, Lucy Little, Shu Han Hu, Debbie Rolfe, Emma Tomner, Connor Titsworth, Tansika Sangmarnivong and Hannah Yu.</p></div>
+    <div class="para"><span class="ts">15:22</span><p class="text">Additional support from Isabella Aslerona, Daniela Ballarezzo, Valentina Bohannini, Ban Ban Chang, Christopher Fazy-Bogan, Cinnamon Horn, Lainey Lott, Matthew Polis and Yadi Vazquez.</p></div>
+    <div class="para"><span class="ts">15:36</span><p class="text">Learn more at podcasts.ted.com. I am Elise Hu. I&#x27;ll be back tomorrow with a fresh idea for your feed. Thanks for listening.</p></div>
+
+  </article>
+  <p class="hint">
+    Annotate with <a href="https://hypothes.is" target="_blank">Hypothesis</a> &mdash;
+    select any text to highlight or add a note. &middot;
+    <a href="index.html">← All transcripts</a>
+  </p>
+</body>
+</html>
